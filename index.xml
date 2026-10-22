@@ -1,4 +1,71 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/</link><description>Recent content on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><atom:link href="https://blog.tama.guru/index.xml" rel="self" type="application/rss+xml"/><item><title>以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare</title><link>https://blog.tama.guru/record/tutorial-dual-cdn-split-routing.html</link><pubDate>Thu, 03 Sep 2026 15:26:54 +0800</pubDate><guid>https://blog.tama.guru/record/tutorial-dual-cdn-split-routing.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare" />&lt;blockquote>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/</link><description>Recent content on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><atom:link href="https://blog.tama.guru/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261022.html</link><pubDate>Thu, 22 Oct 2026 17:13:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261022.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复" />&lt;p>这次更新主要围绕三件事：&lt;strong>站内通知&lt;/strong>、&lt;strong>箱主处理提问的效率&lt;/strong>、&lt;strong>主题外观&lt;/strong>。针对安全性问题，主要对于昨天晚上爆出的那些CVE漏洞做了针对性处理，然而我修完了忘记上线导致提问箱挂了11个小时，这波我的。&lt;/p>
+&lt;hr>
+&lt;h2 id="一站内公告重要通知不再靠口头相传">一、站内公告：重要通知不再靠口头相传
+&lt;/h2>&lt;p>页面顶部（导航栏下方）会多出一条浅色提示条，左边带一个小喇叭图标，用来发布维护、迁移、规则变更这类临时通知。&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>位置&lt;/strong>：全站每个页面的导航栏下方、正文上方，登录页和注册页也会有。&lt;/li>
+&lt;li>&lt;strong>内容&lt;/strong>：由站方统一填写。支持换行，内容里的网址会自动变成可点击的链接（新窗口打开）。&lt;/li>
+&lt;li>&lt;strong>时间&lt;/strong>：站方可以设定一个时间窗，到点自动出现、到点自动消失，不需要有人守着页面手动下线。&lt;/li>
+&lt;li>&lt;strong>没有公告时&lt;/strong>：整块不显示，不会在页面上留一条空白。&lt;/li>
+&lt;li>&lt;strong>风格&lt;/strong>：跟随你当前的主题与深色模式，不额外打断阅读。&lt;/li>
+&lt;/ul>
+&lt;p>公告只有文字，不支持图片和 HTML —— 这是刻意的：避免公告变成一个不受约束的富文本区块。&lt;/p>
+&lt;hr>
+&lt;h2 id="二箱主一条一条清空未读提问">二、箱主：一条一条清空未读提问
+&lt;/h2>&lt;p>单题页多了两个入口，专治「攒了几十条未读、不知道从哪条开始」：&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>「回答并进入下一条未读」&lt;/strong>：回答区「回答」按钮旁边。提交这条回答后，自动打开&lt;strong>最早的一条未读&lt;/strong>，不用再退回列表点开。&lt;/li>
+&lt;li>&lt;strong>页脚「下一条未读 ›」&lt;/strong>：不想回答、只想先把积压过一遍时用。它会把当前这条标记为已读，然后打开下一条未读。&lt;/li>
+&lt;/ol>
+&lt;p>几个细节：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>按时间先后排队&lt;/strong>，先来的先处理，不会因为反复点而跳过更早的提问。&lt;/li>
+&lt;li>&lt;strong>当前这条会同时标为已读&lt;/strong>（页脚那个入口），所以不会出现「一条没读、两条未读之间来回弹」的情况。&lt;/li>
+&lt;li>&lt;strong>全部读完了&lt;/strong>：会提示「没有未读提问了」，并留在当前页面，不会把你甩到别处。&lt;/li>
+&lt;li>&lt;strong>从「问题管理」列表进来时&lt;/strong>，页脚保留返回列表的入口，不必用浏览器后退。&lt;/li>
+&lt;/ul>
+&lt;p>这两个入口只对&lt;strong>箱主本人&lt;/strong>可见，访客和提问者看到的页面不变。
+按钮文案在简中 / 繁中 / 英文 / 日文四种界面下都已补齐。&lt;/p>
+&lt;hr>
+&lt;h2 id="三新主题新樱花">三、新主题「新·樱花」
+&lt;/h2>&lt;p>设置 → 主题外观里新增一套 &lt;strong>新·樱花&lt;/strong>（New Sakura / 新さくら），加上原来的樱花、Shiroko，一共三套彩色主题可选，也可以继续选「跟随站点默认」。&lt;/p>
+&lt;p>新的这套有几个特点：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>花枝从页面角落长出来&lt;/strong>，不是平铺的贴图；箱主页、单题页、后台、投票页用的是&lt;strong>不同的构图&lt;/strong>，每翻一页不会看到同一张图重复。&lt;/li>
+&lt;li>&lt;strong>纯样式实现，没有额外图片请求&lt;/strong>，换主题不会拖慢页面。压缩后只有几 KB。&lt;/li>
+&lt;li>&lt;strong>手机端不铺装饰&lt;/strong>：窄屏只保留一层很淡的底纹。这是刻意的 —— 小屏上把花枝塞进卡片边缘会黏成碎块，不如留干净。&lt;/li>
+&lt;li>&lt;strong>顶栏是半透明磨砂&lt;/strong>，能看到后面的花纹，但顶栏本身仍然有底色，导航文字不会糊在图案上。&lt;/li>
+&lt;/ul>
+&lt;p>主题只影响&lt;strong>你的提问箱页面、你发布的投票、以及你自己的后台&lt;/strong>；首页、探索这些站方页面保持站点默认外观，选主题不会改变别人访问你主页之外的地方。&lt;/p>
+&lt;hr>
+&lt;h2 id="四界面细节改进不需要操作打开就能看到">四、界面细节改进（不需要操作，打开就能看到）
+&lt;/h2>&lt;ul>
+&lt;li>&lt;strong>字号更统一&lt;/strong>：以前同一类文字在导航、设置页、列表里大小不一致（0.78 / 0.82 / 0.88 / 0.95rem 混用），现在归到五档统一阶梯，缩放窗口时文字不会忽大忽小。&lt;/li>
+&lt;li>&lt;strong>颜色对比度提升&lt;/strong>：主色（蓝色、粉色系按钮与链接）整体加深，正文小字在浅色底上的对比度达到 WCAG AA（≥ 4.5:1），弱光下更容易看清。&lt;/li>
+&lt;li>&lt;strong>深色模式的按钮改成「浅底深字」&lt;/strong>：深色模式下主色偏亮，原来的白字压在上面只有 2~3:1，现在换成深色文字，读起来更清楚。&lt;/li>
+&lt;li>&lt;strong>换主题后后台列表不再「透底」&lt;/strong>：提问管理页的条目补上了卡片底色，切换主题时内容不会直接铺在场景花纹上。&lt;/li>
+&lt;li>&lt;strong>主题色块恢复正常&lt;/strong>：设置页的主题选项之前会显示成一段奇怪字符（&lt;code>ZgotmplZ&lt;/code>），现在显示正常的渐变色块。&lt;/li>
+&lt;li>&lt;strong>Shiroko 主题的素材白边修好了&lt;/strong>：自行车、步枪图案之前带着一圈白底，现在抠干净了。&lt;/li>
+&lt;li>&lt;strong>手机上不再出现桌面版装饰&lt;/strong>：窄屏媒体查询之前被页面作用域的样式盖住，导致手机上仍然显示桌面尺寸的花枝，已修正。&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="五多语言">五、多语言
+&lt;/h2>&lt;p>新增功能的界面文案已同步到四种语言（简体中文、繁體中文、English、日本語），包括：&lt;/p>
+&lt;ul>
+&lt;li>「下一条未读」「回答并进入下一条未读」「没有未读提问了」&lt;/li>
+&lt;li>主题选择里的「新·樱花」&lt;/li>
+&lt;/ul>
+&lt;p>如果哪一处仍然显示成英文键名（形如 &lt;code>qitem.nextUnread&lt;/code>），说明该语言的词典漏了一条，反馈给站方即可。&lt;/p>
+&lt;hr>
+&lt;h2 id="常见问题">常见问题
+&lt;/h2>&lt;p>&lt;strong>Q：公告能关掉吗？&lt;/strong>
+目前不能，公告由站方按时间窗控制上下线。如果觉得占地方，可以在站内反馈里提，后续考虑加「本次不再显示」。&lt;/p>
+&lt;p>&lt;strong>Q：我选了新主题，别人访问我的提问箱也会看到吗？&lt;/strong>
+会。主题作用于你的提问箱页面（主页、单题、密码页、分享卡），访问者看到的是你选的外观。&lt;/p>
+&lt;p>&lt;strong>Q：手机上看不到樱花是不是坏了？&lt;/strong>
+不是。窄屏刻意只保留淡底纹，避免装饰压住卡片文字。&lt;/p>
+&lt;p>&lt;strong>Q：为什么「下一条未读」有时候不显示？&lt;/strong>
+两种情况：当前已没有别的未读提问；或者你正在以访客身份浏览（该入口只对箱主显示）。&lt;/p></description></item><item><title>以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare</title><link>https://blog.tama.guru/record/tutorial-dual-cdn-split-routing.html</link><pubDate>Thu, 03 Sep 2026 15:26:54 +0800</pubDate><guid>https://blog.tama.guru/record/tutorial-dual-cdn-split-routing.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare" />&lt;blockquote>
 &lt;p>&lt;strong>教程性质&lt;/strong>：
 本文以 狼的提问箱 项目为例，但所有原理与步骤对任何「不备案、有海外用户、想让境内/境外各走最优线路」的站点通用。&lt;/p>
 &lt;p>场景速览：域名权威 DNS 托管在 &lt;strong>DNSPod&lt;/strong>（免费版支持按「境内 / 境外 / 默认」线路返回不同解析结果）；境内线路 CNAME 到&lt;strong>腾讯 EdgeOne 国际站&lt;/strong>（免备案区域，大陆用户落到香港等最近节点，走腾讯跨境骨干，比 Cloudflare 免费版大陆绕行明显更快）；境外/默认线路 CNAME 到 &lt;strong>Cloudflare 优选 IP&lt;/strong>（经 Cloudflare for SaaS 自定义主机名识别流量，由既有 Cloudflare Tunnel 回源）。&lt;/p>&lt;/blockquote>
