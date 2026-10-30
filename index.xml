@@ -1,4 +1,28 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/</link><description>Recent content on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><atom:link href="https://blog.tama.guru/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261022.html</link><pubDate>Thu, 22 Oct 2026 17:13:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261022.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复" />&lt;p>这次更新主要围绕三件事：&lt;strong>站内通知&lt;/strong>、&lt;strong>箱主处理提问的效率&lt;/strong>、&lt;strong>主题外观&lt;/strong>。针对安全性问题，主要对于昨天晚上爆出的那些CVE漏洞做了针对性处理，然而我修完了忘记上线导致提问箱挂了11个小时，这波我的。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/</link><description>Recent content on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><atom:link href="https://blog.tama.guru/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化</title><link>https://blog.tama.guru/record/tamabox-update-20261030.html</link><pubDate>Fri, 30 Oct 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261030.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化" />&lt;h1 id="提问箱更新日志2026-10-30">提问箱更新日志（2026-10-30）
+&lt;/h1>&lt;p>这次更新带来了一些大家日常会用到的改进，挑几个重点说说。&lt;/p>
+&lt;h2 id="给每一位箱主">给每一位箱主
+&lt;/h2>&lt;p>** 新增「数据面板」**&lt;/p>
+&lt;p>在设置页里多了个「数据面板」入口。点进去能看见——有多少人打开过你的提问箱、你收到了多少提问、还有多少没处理。所有的数字都是匿名汇总的，不会暴露任何一位访客或提问者的身份。想看看自己的箱子最近火不火，来这里瞅一眼就行。&lt;/p>
+&lt;p>** 新增 Telegram 通知（目前仍在开发中）**&lt;/p>
+&lt;p>在设置页的「Telegram 通知」里填上你的 Chat ID（不知道怎么拿？给 @userinfobot 发条消息就行），之后有人给你发新提问或新投票，就会直接推送到你的 Telegram，不用一直盯着邮箱了。&lt;/p>
+&lt;p>** 能找回自己发过的提问了**&lt;/p>
+&lt;p>以前不填邮箱的话，提问发出去、页面一关，就再也找不到自己问过什么、有没有被回答。现在好了，你发过的提问会自动记在本机浏览器里，回到那个提问箱的页面就能看到「你有 N 条提问已被回答」的提示，点进去能翻回自己的提问。&lt;/p>
+&lt;h2 id="给来提问的你">给来提问的你
+&lt;/h2>&lt;p>** 发图快多了**&lt;/p>
+&lt;p>现在选图的时候会自动压缩，一张几 MB 的图会压到几十 KB 再上传，又快又省流量，画质基本看不出来差别。&lt;/p>
+&lt;p>** 不会再迷路了**&lt;/p>
+&lt;p>以前打错网址或者页面出问题，会莫名其妙跳回首页。现在会看到正常的「页面不存在」或报错页面，知道到底发生了什么。&lt;/p>
+&lt;p>** 验证码填错不再白打字**&lt;/p>
+&lt;p>以前辛辛苦苦打完一大段提问，验证码填错了，正文就没了，得重打一遍。现在填错了，你写的内容还在，改一下验证码就行。&lt;/p>
+&lt;p>** 私聊能看到完整记录了**&lt;/p>
+&lt;p>之前私聊超过 50 条，最早的消息就看不见了（其实还在，只是不显示）。现在整段对话都能正常翻看。&lt;/p>
+&lt;h2 id="其它">其它
+&lt;/h2>&lt;ul>
+&lt;li>投票结果页刷起来更顺了，人多的投票也不会卡。&lt;/li>
+&lt;li>全站数据统计页修了一些数字口径的小问题，数据更准了。&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>还是那句话，有什么问题或想法，随时通过提问箱或者邮件告诉我。感谢大家一直以来的支持。&lt;/p></description></item><item><title>狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261022.html</link><pubDate>Thu, 22 Oct 2026 17:13:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261022.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复" />&lt;p>这次更新主要围绕三件事：&lt;strong>站内通知&lt;/strong>、&lt;strong>箱主处理提问的效率&lt;/strong>、&lt;strong>主题外观&lt;/strong>。针对安全性问题，主要对于昨天晚上爆出的那些CVE漏洞做了针对性处理，然而我修完了忘记上线导致提问箱挂了11个小时，这波我的。&lt;/p>
 &lt;hr>
 &lt;h2 id="一站内公告重要通知不再靠口头相传">一、站内公告：重要通知不再靠口头相传
 &lt;/h2>&lt;p>页面顶部（导航栏下方）会多出一条浅色提示条，左边带一个小喇叭图标，用来发布维护、迁移、规则变更这类临时通知。&lt;/p>
