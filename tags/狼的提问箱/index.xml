@@ -1,4 +1,59 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>狼的提问箱 on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/tags/%E7%8B%BC%E7%9A%84%E6%8F%90%E9%97%AE%E7%AE%B1.html</link><description>Recent content in 狼的提问箱 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 30 Oct 2026 17:43:10 +0800</lastBuildDate><atom:link href="https://blog.tama.guru/tags/%E7%8B%BC%E7%9A%84%E6%8F%90%E9%97%AE%E7%AE%B1/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化</title><link>https://blog.tama.guru/record/tamabox-update-20261030.html</link><pubDate>Fri, 30 Oct 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261030.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化" />&lt;h1 id="提问箱更新日志2026-10-30">提问箱更新日志（2026-10-30）
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>狼的提问箱 on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/tags/%E7%8B%BC%E7%9A%84%E6%8F%90%E9%97%AE%E7%AE%B1.html</link><description>Recent content in 狼的提问箱 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 04 Dec 2026 19:19:38 +0800</lastBuildDate><atom:link href="https://blog.tama.guru/tags/%E7%8B%BC%E7%9A%84%E6%8F%90%E9%97%AE%E7%AE%B1/index.xml" rel="self" type="application/rss+xml"/><item><title>提问箱更新日志（2026 年 12 月）：前端优化、功能性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261204.html</link><pubDate>Fri, 04 Dec 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261204.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 提问箱更新日志（2026 年 12 月）：前端优化、功能性修复" />&lt;h1 id="提问箱更新日志2026-年-12-月">提问箱更新日志（2026 年 12 月）
+&lt;/h1>&lt;p>这一段时间我们做了不少事：把整站的界面换成了更清爽的「编辑式」排版，修好了二维码扫不出来的问题，让首页和提问更有条理，也让页面打开得更快。下面挑大家最关心的说说。&lt;/p>
+&lt;h2 id="给每一位箱主">给每一位箱主
+&lt;/h2>&lt;p>** 你的提问箱换上了新的排版**&lt;/p>
+&lt;p>箱主页、单题页、管理后台、统计页、探索页，都换成了同一种风格：大标题、编号小节、左边标签右边内容，去掉了一层套一层的白卡片，看起来更像一本翻开的本子，而不是一堆卡片堆在一起。提问框也做成了「纸条」的样子。&lt;/p>
+&lt;p>有几点是大家反馈后专门改的：&lt;/p>
+&lt;ul>
+&lt;li>二维码回到了箱主页第一屏，不用往下翻就能看到。&lt;/li>
+&lt;li>封面和头像重新对齐了，手机上名字不会再被挤到一边；之前那版「两行排列」把名字和头像拉得太远，已经退掉。&lt;/li>
+&lt;li>箱主的操作按钮恢复成原来的左右布局，「分享此提问」在左、「更新回答」在右，手机上也不会挤成一团。&lt;/li>
+&lt;li>已读提示重新居中，不再贴在边角上。&lt;/li>
+&lt;/ul>
+&lt;p>** 二维码更好扫了，也终于能「看懂」为什么扫不出来**&lt;/p>
+&lt;p>二维码是很多人第一眼看到你提问箱的地方，这次把它认真修了一遍：&lt;/p>
+&lt;ul>
+&lt;li>新注册的箱子不再用橙底米白点，改成黑白，默认就能扫。&lt;/li>
+&lt;li>老账号里「从没自己调过二维码颜色」的，启动时会被一次性调成黑白；自己调过配色的账号完全不受影响。&lt;/li>
+&lt;li>设置页二维码下面新增了体检提示：哪些颜色太暗、背景图盖住了码点、点太小，会一条条告诉你，并提供「套用推荐值」按钮。按钮只帮你把数值填好，保不保存由你自己决定，不会偷偷改你的配置。&lt;/li>
+&lt;li>二维码中间的头像是刻意保留的（很多箱主喜欢），但尺寸和留白做了限制，配合更合理的码点密度，各种大小下都更容易扫出来。&lt;/li>
+&lt;li>主题下的白色封面块、深色模式发亮的矩形、二维码中心头像加载失败导致的破图，都一并修掉了。&lt;/li>
+&lt;/ul>
+&lt;p>** 主题选择不会再「神秘消失」**&lt;/p>
+&lt;p>以前如果站点配置里漏写主题白名单，设置页的主题选项会整块不见，箱主会以为功能被删了。现在留空时会自动列出已发布的主题。需要「一个都不提供」的站点，也可以显式关掉。&lt;/p>
+&lt;p>** 数据面板的数字不再自相矛盾**&lt;/p>
+&lt;p>之前有箱主发现「今日提问 35 条，累计提问才 27 条」这种明显不对的数字。现在提问、回答、私密切换、删除之后，全站统计和首页小卡片会立刻失效重算，不再出现对不上的情况。&lt;/p>
+&lt;h2 id="给来提问的你">给来提问的你
+&lt;/h2>&lt;p>** 首页不再只有中文**&lt;/p>
+&lt;p>首页的全部文案都做了四种语言（简体中文、繁体中文、英文、日文），切换语言后整页都会跟着变，包括公告、提醒和近期更新。以前英文界面下 homepage 还是一整屏中文，现在没有了。&lt;/p>
+&lt;p>** 提问页面更好读了**&lt;/p>
+&lt;ul>
+&lt;li>单题页的标签和正文对齐到同一条线上，回答图片不会把页面撑破。&lt;/li>
+&lt;li>长代码行、宽表格会在框内横向滚动，不再把整栏撑宽。&lt;/li>
+&lt;li>正文里 &lt;code>*斜体*&lt;/code> 这类 Markdown 写法对中文生效了（中文没有空格，之前一直被当成普通文字）；上标 &lt;code>^2^&lt;/code>、下标 &lt;code>~x~&lt;/code>、任务清单 &lt;code>[x]&lt;/code>、定义列表也都能正常显示。&lt;/li>
+&lt;li>复制粘贴过来的多行文字，行尾不再影响 Markdown 的横线、表格和列表识别。&lt;/li>
+&lt;/ul>
+&lt;p>** 提示语换成了细线便签**&lt;/p>
+&lt;p>全站的成功、警告、错误提示从大色块改成细线便签：左边一条语义色竖线，配淡底。四种提示在亮色、深色和不同主题下都能看清。弹窗的圆角、边框和内边距也统一了。&lt;/p>
+&lt;p>** 首页的站况栏和评论更稳**&lt;/p>
+&lt;p>站况数字取不到时整栏不显示，不会硬凑出一片 0；评论组件加载失败时也不会留下空栏目。&lt;/p>
+&lt;h2 id="用起来更顺的地方">用起来更顺的地方
+&lt;/h2>&lt;ul>
+&lt;li>&lt;strong>箱主页打开更快了&lt;/strong>：之前每打开一次箱主页都要做好几趟查询，现在合并成更少的操作；箱主刚发布或改了内容，页面上的数字会立刻更新，不会看到旧数据。&lt;/li>
+&lt;li>&lt;strong>发图更快、更省流量&lt;/strong>：选图后先在浏览器里缩到合适尺寸再上传，一张手机照片从几 MB 降到几百 KB，画质基本看不出差别。&lt;/li>
+&lt;li>&lt;strong>验证码太频繁时会好好说话&lt;/strong>：以前请求太频繁只会显示「加载失败」，现在会告诉你「请稍后再试」，也不会反复自动刷新把锁定期越拖越长。&lt;/li>
+&lt;li>&lt;strong>不喜欢动画可以关掉&lt;/strong>：系统开启「减少动态效果」后，全站的过渡和动画都会自动安静下来。&lt;/li>
+&lt;li>&lt;strong>页面切换更轻快&lt;/strong>：样式和脚本改成了独立文件，下次打开不用重新下载。&lt;/li>
+&lt;/ul>
+&lt;h2 id="可靠性">可靠性
+&lt;/h2>&lt;ul>
+&lt;li>找回密码时如果站点没配邮件，会直接告诉你发送失败，不会签发一个永远收不到信的令牌，也不会一直显示「已发送」。&lt;/li>
+&lt;li>邮箱回执确认、处置通知邮件也是同样的口径：没配邮件就不会留下永远用不上的待确认记录。&lt;/li>
+&lt;li>投票改标题、改成私密、改结束时间后，箱主页上的展示会立刻更新。&lt;/li>
+&lt;li>点「套用推荐值」只填表单不保存，箱主始终握着最后的决定权。&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>还是那句话，用着哪里别扭，或者有新想法，随时通过提问箱或者邮件告诉我。谢谢大家的反馈，这一版的很多改动就是照着你们说的改的。&lt;/p></description></item><item><title>狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化</title><link>https://blog.tama.guru/record/tamabox-update-20261030.html</link><pubDate>Fri, 30 Oct 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261030.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化" />&lt;h1 id="提问箱更新日志2026-10-30">提问箱更新日志（2026-10-30）
 &lt;/h1>&lt;p>这次更新带来了一些大家日常会用到的改进，挑几个重点说说。&lt;/p>
 &lt;h2 id="给每一位箱主">给每一位箱主
 &lt;/h2>&lt;p>** 新增「数据面板」**&lt;/p>
