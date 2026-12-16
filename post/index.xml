@@ -1,4 +1,291 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/post.html</link><description>Recent content in Posts on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 04 Dec 2026 11:19:47 +0000</lastBuildDate><atom:link href="https://blog.tama.guru/post/index.xml" rel="self" type="application/rss+xml"/><item><title>提问箱更新日志（2026 年 12 月）：前端优化、功能性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261204.html</link><pubDate>Fri, 04 Dec 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261204.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 提问箱更新日志（2026 年 12 月）：前端优化、功能性修复" />&lt;h1 id="提问箱更新日志2026-年-12-月">提问箱更新日志（2026 年 12 月）
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/post.html</link><description>Recent content in Posts on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Wed, 16 Dec 2026 02:43:19 +0000</lastBuildDate><atom:link href="https://blog.tama.guru/post/index.xml" rel="self" type="application/rss+xml"/><item><title>荣耀手机安装器广告与安装拦截解决教程</title><link>https://blog.tama.guru/record/honor-installer-remove.html</link><pubDate>Wed, 16 Dec 2026 10:41:54 +0800</pubDate><guid>https://blog.tama.guru/record/honor-installer-remove.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 荣耀手机安装器广告与安装拦截解决教程" />&lt;blockquote>
+&lt;p>适用：荣耀手机 / 平板，MagicOS 各版本（重点覆盖 MagicOS）
+核心思路：先关系统自带推广，再用 ShizukuX + 第三方安装器从根上绕开系统安装器。&lt;/p>&lt;/blockquote>
+&lt;hr>
+&lt;p>为什么要做这个事情，是因为荣耀的软件安装器实在是太恶心了。即时把所有的选项关掉，它还是会不厌其烦的每次诱导你用它的应用市场安装软件（仅针对国内正常软件）和打开它的安全模式，要是碰上那些自开发的应用，除了上述流程之外还要你按指纹确认，就差签字画押了。至于那些它认为不健康的软件，则是直接不让安装，除非断网。我之前一加换荣耀就是被ColorOS的这一套做法恶心，没想到荣耀现在是变本加厉，你是多缺这几分钱啊荣耀？所以我决定换个安装器，这样减少直接冻结系统应用造成无法进入系统的可能性。需要注意的是，Shizuku已经几年没更新了，实际测试中Shizuku弹出授权确认之后实际也没有权限，建议换用还在更新的ShizukuX。
+另外，Shizuku本质是授予app一些较高的adb权限，使用需要谨慎。&lt;/p>
+&lt;h2 id="一主要影响因素">一、主要影响因素
+&lt;/h2>&lt;p>荣耀的安装体验被三层机制叠加影响，要分开对付：&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>层级&lt;/th>
+&lt;th>现象&lt;/th>
+&lt;th>应对方式&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>① 系统安装器里的推广&lt;/td>
+&lt;td>安装完成页推荐 App、诱导开启&amp;quot;安全模式&amp;quot;、提示&amp;quot;去荣耀市场下载&amp;quot;&lt;/td>
+&lt;td>系统设置里关推荐，或直接停用系统安装器服务&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>② 外部来源弹窗&lt;/td>
+&lt;td>&amp;ldquo;非荣耀市场下载的应用&amp;rdquo;、风险提示、&amp;ldquo;允许本次安装&amp;rdquo;&lt;/td>
+&lt;td>打开&amp;quot;外部来源应用下载&amp;quot;和应用级安装权限&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>③ 云端反诈拦截&lt;/td>
+&lt;td>判定&amp;quot;涉诈/高危&amp;quot;，直接禁止安装；断网就能装&lt;/td>
+&lt;td>关反诈/病毒联网，或换第三方安装器绕过&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;blockquote>
+&lt;p>注：荣耀官方客服口径是&amp;quot;荣耀没有华为那种纯净模式&amp;quot;，对应功能叫 &lt;strong>&amp;ldquo;外部来源应用下载&amp;rdquo; + &amp;ldquo;安装外部来源应用&amp;rdquo;&lt;/strong>&lt;/p>&lt;/blockquote>
+&lt;hr>
+&lt;h2 id="二不用-shizuku-也能做的先试这些这些不关掉广告更多">二、不用 Shizuku 也能做的（先试这些，这些不关掉广告更多）
+&lt;/h2>&lt;h3 id="21-在安装界面里直接关推广">2.1 在安装界面里直接关推广
+&lt;/h3>&lt;p>点开任意 APK 进入安装界面后：&lt;/p>
+&lt;ol>
+&lt;li>点 &lt;strong>右上角齿轮/设置&lt;/strong> 进入设置页&lt;/li>
+&lt;li>点底部 &lt;strong>关于&lt;/strong> → 进 &lt;strong>扩展功能&lt;/strong>&lt;/li>
+&lt;li>关掉 &lt;strong>&amp;ldquo;改进计划&amp;rdquo;&lt;/strong> 和 &lt;strong>&amp;ldquo;个性化推荐&amp;rdquo;&lt;/strong> 两个开关&lt;/li>
+&lt;li>同一区域若有 &lt;strong>&amp;ldquo;安全模式&amp;rdquo;&lt;/strong> 开关，一并关掉（就是诱导你开的那项）&lt;/li>
+&lt;li>想更彻底：直接点 &lt;strong>&amp;ldquo;停用&amp;rdquo;&lt;/strong>，把 &lt;strong>软件包安装程序服务&lt;/strong> 停掉&lt;/li>
+&lt;/ol>
+&lt;p>社区反馈：停用后&amp;quot;不影响正常安装软件，安装界面会变得很简洁&amp;quot;&amp;ldquo;想装啥装啥，没有二次确认或提示&amp;rdquo;。&lt;/p>
+&lt;p>⚠️ 代价：失去安装前的安全扫描和风险提醒，来源不明的包要自己把关。&lt;/p>
+&lt;h3 id="22-放行外部来源">2.2 放行&amp;quot;外部来源&amp;quot;
+&lt;/h3>&lt;p>荣耀官方标准路径：&lt;/p>
+&lt;ol>
+&lt;li>设置 → &lt;strong>安全 / 隐私和安全&lt;/strong> → &lt;strong>更多安全设置&lt;/strong> → &lt;strong>外部来源应用下载&lt;/strong>：开&lt;/li>
+&lt;li>同页 → &lt;strong>安装外部来源应用&lt;/strong> → 找到你用来下载的应用（浏览器、QQ、文件管理等）→ 打开 &lt;strong>允许安装应用&lt;/strong>&lt;/li>
+&lt;/ol>
+&lt;blockquote>
+&lt;p>MagicOS 11 里&amp;quot;更多安全设置&amp;quot;可能被折叠，直接在设置顶部搜索 &lt;strong>&amp;ldquo;外部来源应用下载&amp;rdquo;&lt;/strong> 最快。&lt;/p>&lt;/blockquote>
+&lt;h3 id="23-对付直接禁止安装">2.3 对付&amp;quot;直接禁止安装&amp;quot;
+&lt;/h3>&lt;p>如果系统提示&amp;quot;涉诈/高危&amp;quot;、完全不让装：&lt;/p>
+&lt;ul>
+&lt;li>安装弹窗里找蓝色小字 &lt;strong>&amp;ldquo;允许本次安装&amp;rdquo;&lt;/strong> / &lt;strong>&amp;ldquo;点击授权本次安装&amp;rdquo;&lt;/strong>&lt;/li>
+&lt;li>已安装但被管控：系统管家 → 病毒查杀 → &lt;strong>已管控风险应用&lt;/strong> → 把该应用的 &lt;strong>连接网络、隐私权限、后台弹窗、通知&lt;/strong> 四个开关全部打开&lt;/li>
+&lt;li>隐私设置里关 &lt;strong>&amp;ldquo;超级反诈中心&amp;rdquo;&lt;/strong>，或限制&amp;quot;病毒查杀&amp;quot;联网（断网能装就是绕的这个云检测）&lt;/li>
+&lt;li>提示&amp;quot;安全策略禁止从该安装源安装&amp;quot;：设置搜 &lt;strong>设备管理器&lt;/strong>，关掉已激活的可疑应用&lt;/li>
+&lt;/ul>
+&lt;h3 id="24-顺手清掉其他广告源">2.4 顺手清掉其他广告源
+&lt;/h3>&lt;ul>
+&lt;li>应用市场 → 我的 → 设置 → 关 &lt;strong>个性化推荐 / 营销推荐&lt;/strong>&lt;/li>
+&lt;li>桌面文件夹右上角 → 关 &lt;strong>文件夹智能推荐&lt;/strong>&lt;/li>
+&lt;li>负一屏、锁屏画报、智慧服务里的资讯推荐也一并关掉&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="三shizukux-方案">三、ShizukuX 方案
+&lt;/h2>&lt;p>ShizukuX 本身不能去广告，它是&lt;strong>免 root 授权桥&lt;/strong>，配合对的工具才能接管安装。&lt;/p>
+&lt;h3 id="31-关键前提关掉监控-adb-安装应用">3.1 关键前提：关掉&amp;quot;监控 ADB 安装应用&amp;quot;
+&lt;/h3>&lt;p>&lt;strong>荣耀机型必做&lt;/strong>：开发者选项 → 关掉 &lt;strong>&amp;ldquo;监控 ADB 安装应用&amp;rdquo;&lt;/strong>，否则 Shizuku 安装会卡住。这是荣耀的专门坑位点，关掉后第三方安装器才能正常工作。&lt;/p>
+&lt;h3 id="32-方案-ainstallerx-revived-接管默认安装器推荐">3.2 方案 A：InstallerX Revived 接管默认安装器（推荐）
+&lt;/h3>&lt;blockquote>
+&lt;p>项目地址：https://github.com/wxxsfxyzm/InstallerX-Revived&lt;/p>&lt;/blockquote>
+&lt;h4 id="配置步骤">配置步骤
+&lt;/h4>&lt;ol>
+&lt;li>确认 ShizukuX 正在运行（无线调试或 USB 授权都可以）&lt;/li>
+&lt;li>开发者选项 → &lt;strong>关闭&amp;quot;监控 ADB 安装应用&amp;quot;&lt;/strong>（见 3.1）&lt;/li>
+&lt;li>在 ShizukuX 里给 &lt;strong>InstallerX Revived&lt;/strong> 授权&lt;/li>
+&lt;li>InstallerX 设置里：
+&lt;ul>
+&lt;li>安装器设置 → 授权器选 &lt;strong>Shizuku&lt;/strong>&lt;/li>
+&lt;li>安装方式选 &lt;strong>对话框自动&lt;/strong> 或 &lt;strong>通知栏安装&lt;/strong>&lt;/li>
+&lt;li>开 &lt;strong>停用系统安装验证&lt;/strong>&lt;/li>
+&lt;li>开 &lt;strong>自动锁定安装器 / 设为默认安装器并锁定&lt;/strong>&lt;/li>
+&lt;li>预设安装来源包名（如 &lt;code>com.android.fileexplorer&lt;/code> 或你的浏览器）&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>之后点任何 APK 都走 InstallerX，不再弹荣耀安装器的广告和检测页&lt;/li>
+&lt;/ol>
+&lt;h4 id="为什么推荐它荣耀场景">为什么推荐它（荣耀场景）
+&lt;/h4>&lt;ul>
+&lt;li>有明确的荣耀适配记录和教程（MagicOS 11 绕过教程：ShizukuX + InstallerX Revived）&lt;/li>
+&lt;li>更新日志专门写了&amp;quot;荣耀机型需关闭监控 ADB 安装应用&amp;quot;，适配到位&lt;/li>
+&lt;li>&amp;ldquo;自动锁定安装器&amp;quot;能防止荣耀把默认安装器悄悄抢回去&lt;/li>
+&lt;li>可按来源定制规则，正好治&amp;quot;非荣耀市场下载&amp;quot;弹窗&lt;/li>
+&lt;li>中文社区资料多，升级失效后好找解法&lt;/li>
+&lt;/ul>
+&lt;h3 id="33-方案-buniversal-installer更现代的选择">3.3 方案 B：Universal Installer（更现代的选择）
+&lt;/h3>&lt;blockquote>
+&lt;p>项目地址：https://github.com/pass-with-high-score/universal-installer
+包名：&lt;code>app.pwhs.universalinstaller&lt;/code>&lt;/p>&lt;/blockquote>
+&lt;h4 id="特点">特点
+&lt;/h4>&lt;ul>
+&lt;li>Material 3 Expressive 界面，动画丝滑，橙色主题&lt;/li>
+&lt;li>支持 APK / APKS / APKM / XAPK，&lt;strong>OBB 数据包自动归档&lt;/strong>&lt;/li>
+&lt;li>安装前可查毒（VirusTotal，需自己的 API Key）&lt;/li>
+&lt;li>局域网传包、URL 直装、批量管理、安装源伪装&lt;/li>
+&lt;li>支持 ShizukuX / Root / Dhizuku 三种后端&lt;/li>
+&lt;/ul>
+&lt;h4 id="适合谁">适合谁
+&lt;/h4>&lt;ul>
+&lt;li>经常装带 OBB 数据包的游戏&lt;/li>
+&lt;li>想要局域网传包、粘贴链接直接装、VirusTotal 查毒&lt;/li>
+&lt;li>更看重界面质感&lt;/li>
+&lt;/ul>
+&lt;h4 id="劣势荣耀场景">劣势（荣耀场景）
+&lt;/h4>&lt;ul>
+&lt;li>2026 年新项目，对荣耀&amp;quot;抢默认安装器&amp;quot;的针对性不如 InstallerX&lt;/li>
+&lt;li>&amp;ldquo;锁定默认安装器&amp;quot;的明确性弱一些&lt;/li>
+&lt;/ul>
+&lt;h3 id="34-方案-cdhizuku权限常驻不用每次开无线调试">3.4 方案 C：Dhizuku（权限常驻，不用每次开无线调试）
+&lt;/h3>&lt;p>Dhizuku 走**设备所有者（Device Owner）**权限，授权后常驻不掉，支持后台静默安装。&lt;/p>
+&lt;p>MagicOS 11 完整组合拳教程：&lt;/p>
+&lt;ol>
+&lt;li>ShizukuX 一键启动 → 设置 → 启动与行为 → 权限等级 → &lt;strong>DO 管理 → 直连启动&lt;/strong>&lt;/li>
+&lt;li>星耀工具箱 → 高级 → 启动服务，勾选&amp;quot;无 WiFi 自动启动&amp;quot;&amp;ldquo;开机自动恢复连接&amp;rdquo;&lt;/li>
+&lt;li>星耀工具箱 → 高级 → 禁止软件联网 → 显示系统应用 → 勾选&amp;quot;软件包安装程序&amp;rdquo;→ 禁止联网&lt;/li>
+&lt;li>InstallerX → 可用特权 → 勾 &lt;strong>dhizuku&lt;/strong> → 设为默认安装器 → 锁定&lt;/li>
+&lt;/ol>
+&lt;p>⚠️ 缺点：设备所有者权限激活较麻烦（要求设备上无账户），且只能授权给一个 App。&lt;/p>
+&lt;p>教程参考：https://www.bybk.cc/zh-tw/9236.html&lt;/p>
+&lt;h3 id="35-方案-dcanta--雹--appops-权限管控清推广组件和权限">3.5 方案 D：Canta / 雹 + AppOps 权限管控（清推广组件和权限）
+&lt;/h3>&lt;h4 id="351-canta--雹冻结推广组件">3.5.1 Canta / 雹：冻结推广组件
+&lt;/h4>&lt;ul>
+&lt;li>&lt;strong>Canta / 雹&lt;/strong>（Shizuku 模式）：冻结或卸载系统推广组件，如荣耀应用市场、快应用引擎、YOYO 建议、资源库推广等。建议先冻结别卸载，出问题能恢复（ADB：&lt;code>adb shell cmd package install-existing 包名&lt;/code>）。&lt;/li>
+&lt;/ul>
+&lt;h4 id="352-appops-权限管控注意老工具已失效">3.5.2 AppOps 权限管控：注意老工具已失效
+&lt;/h4>&lt;p>⚠️ &lt;strong>不要用多年未更新的老版 AppOps / AppOpsX&lt;/strong>：在 Android 15/16 和新版 MagicOS 上，它们调用被收紧的隐藏 API 会直接报错闪退。需要用仍在活跃维护、支持 Shizuku 的替代品：&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>工具&lt;/th>
+&lt;th>状态&lt;/th>
+&lt;th>后端&lt;/th>
+&lt;th>说明&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>AppOpsNext&lt;/strong>（推荐）&lt;/td>
+&lt;td>2026 年活跃更新，v1.7.1&lt;/td>
+&lt;td>Shizuku 13+ / Root&lt;/td>
+&lt;td>专为 Android 15+ 设计，有中文界面，支持权限模板、批量修改、访问记录、设置守卫；要求 ARM64 设备&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Permission Manager X&lt;/strong>&lt;/td>
+&lt;td>活跃更新（2026-12）&lt;/td>
+&lt;td>Root / 网络 ADB&lt;/td>
+&lt;td>同时管 Manifest 权限和 AppOps，测试到 Android 7-17；&lt;strong>不走 Shizuku&lt;/strong>，需开网络 ADB，高度定制 ROM 上可能有异常&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>App Manager&lt;/strong>&lt;/td>
+&lt;td>活跃更新（2026-11）&lt;/td>
+&lt;td>Shizuku / ADB / Root&lt;/td>
+&lt;td>功能很全的应用管理器，改 AppOps 只是其中一项；偏重、上手成本高&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;blockquote>
+&lt;p>说明：Rikka 官方的 &lt;strong>App Ops&lt;/strong>（appops.rikka.app）本身仍在更新，如果报&amp;quot;无法运行&amp;rdquo;，多半是装到了第三方老版本，或 Hidden API 被系统拦截。优先换成上表中的新工具。&lt;/p>&lt;/blockquote>
+&lt;p>&lt;strong>AppOpsNext 地址&lt;/strong>：https://github.com/1zumiii/AppOpsNext （从 GitHub Releases 下官方 APK，别用第三方源）&lt;/p>
+&lt;p>&lt;strong>典型用途&lt;/strong>（对治广告和诱导）：&lt;/p>
+&lt;ul>
+&lt;li>把不相干 App 的 &lt;strong>读取剪贴板（READ_CLIPBOARD）&lt;/strong> 设为&amp;quot;忽略&amp;quot;&lt;/li>
+&lt;li>把 &lt;strong>传感器 / 摇晃（SENSOR）&lt;/strong> 设为&amp;quot;忽略&amp;quot;，治摇一摇跳转广告&lt;/li>
+&lt;li>关掉 &lt;strong>后台弹窗 / 自动启动&lt;/strong> 等系统不提供开关的操作项&lt;/li>
+&lt;li>用&amp;quot;权限模板&amp;quot;批量套用到多个 App，新装 App 可自动应用&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>纯命令行方案&lt;/strong>（不想装 App、或上面都报错时，最稳）：&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-sh" data-lang="sh">&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># 在电脑上用 adb（或用 Shizuku 的 rish / LADB 在本机执行）&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">adb shell appops &lt;span class="nb">set&lt;/span> 包名 READ_CLIPBOARD ignore
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">adb shell appops &lt;span class="nb">set&lt;/span> 包名 SENSOR ignore
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">adb shell appops &lt;span class="nb">set&lt;/span> 包名 SYSTEM_ALERT_WINDOW ignore &lt;span class="c1"># 后台弹窗&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">adb shell appops get 包名 &lt;span class="c1"># 查看当前状态&lt;/span>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;code>ignore&lt;/code> = 返回空数据（App 以为拿到了权限但拿不到真实数据，通常不会闪退）；&lt;code>deny&lt;/code> = 直接拒绝（部分 App 会崩，优先用 ignore）。荣耀社区早期那篇&amp;quot;禁止读取剪贴板&amp;quot;的教程用的就是这个方法。&lt;/p>
+&lt;hr>
+&lt;h2 id="四installerx-revived-vs-universal-installer-对比表">四、InstallerX Revived vs Universal Installer 对比表
+&lt;/h2>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>维度&lt;/th>
+&lt;th>InstallerX Revived&lt;/th>
+&lt;th>Universal Installer&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>定位&lt;/td>
+&lt;td>控制安装过程本身，玩机向&lt;/td>
+&lt;td>把包装进去就行，体验向&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>荣耀适配&lt;/td>
+&lt;td>✅ 有专门坑位说明和教程，更稳&lt;/td>
+&lt;td>通用 Shizuku，无专门荣耀记录&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>锁定默认安装器&lt;/td>
+&lt;td>✅ 自动锁定，防系统抢回&lt;/td>
+&lt;td>可替换默认，锁定明确性弱一些&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>安装来源伪装&lt;/td>
+&lt;td>✅ 预设安装者/来源包名&lt;/td>
+&lt;td>✅ 伪装成 Play 商店等&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>支持格式&lt;/td>
+&lt;td>APK/APKS/APKM/XAPK、ZIP 内 APK、批量&lt;/td>
+&lt;td>APK/APKS/APKM/XAPK、OBB 自动归档&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>高级功能&lt;/td>
+&lt;td>Install Flags、Dex 优化、降级、装完删包、配置文件&lt;/td>
+&lt;td>应用管理、批量卸载、局域网传包、URL 直装、VirusTotal、生物验证&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>界面&lt;/td>
+&lt;td>Material 3 / 类 HyperOS 风格可切换&lt;/td>
+&lt;td>Material 3 Expressive，动画丝滑&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>成熟度&lt;/td>
+&lt;td>更老牌，中文教程多&lt;/td>
+&lt;td>2026 年新项目，迭代快&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>隐私&lt;/td>
+&lt;td>无账号无广告&lt;/td>
+&lt;td>GitHub 版无统计；Play 版有匿名统计&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>&lt;strong>结论&lt;/strong>：荣耀 + Shizuku + 已关&amp;quot;监控 ADB 安装应用&amp;quot;→ 优先 InstallerX Revived。两个都能装，但默认安装器只能一个，切换后记得重新锁定。&lt;/p>
+&lt;hr>
+&lt;h2 id="五风险与注意事项">五、风险与注意事项
+&lt;/h2>&lt;ul>
+&lt;li>&lt;strong>绕过系统安装器 = 自己承担恶意软件风险&lt;/strong>，只装可信来源的包；别拿来硬装被判涉诈的未知 App。&lt;/li>
+&lt;li>&lt;strong>系统大版本更新可能重置&lt;/strong>默认安装器和推广组件开关，升级后需要重设一遍。&lt;/li>
+&lt;li>MagicOS 11 的 125 版本之后系统强化了安装检测，第三方安装器方案未来版本可能失效，以实测为准。&lt;/li>
+&lt;li>&lt;strong>别装来路不明的&amp;quot;一键去广告&amp;quot;App&lt;/strong>，很多本身就是广告软件。&lt;/li>
+&lt;li>&amp;ldquo;监控 ADB 安装应用&amp;quot;关掉后安全性略降，只装可信来源即可。&lt;/li>
+&lt;li>两个安装器可以共存，但&lt;strong>默认安装器只能有一个&lt;/strong>；切换后记得重新锁定。&lt;/li>
+&lt;li>&lt;strong>权限管理别用多年未更新的老工具&lt;/strong>（如老版 AppOps / AppOpsX），新版 Android/MagicOS 上会因隐藏 API 收紧而闪退；改用 AppOpsNext / Permission Manager X，或直接用 &lt;code>appops set&lt;/code> 命令。&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="六快速决策树">六、快速决策树
+&lt;/h2>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">只是偶尔装一个包、不想折腾
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> └─ 安装界面关推广 + 停用&amp;#34;软件包安装程序服务&amp;#34; + 断网
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">经常装、想长期清爽 → Shizuku 方案
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> ├─ 追求荣耀适配稳定 → InstallerX Revived（推荐）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> ├─ 追求界面/OBB/查毒/局域网 → Universal Installer
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> └─ 想权限常驻不折腾 → Dhizuku 方案
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">被&amp;#34;涉诈/高危&amp;#34;拦着不让装 → 关超级反诈中心 / 病毒查杀联网，或换第三方安装器绕过
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;hr>
+&lt;h2 id="七参考来源">七、参考来源
+&lt;/h2>&lt;ul>
+&lt;li>荣耀官方 - 无法安装应用排查：https://www.honor.com/cn/support/content/zh-cn00406756/&lt;/li>
+&lt;li>荣耀官方 - 风险应用解除管控：https://www.honor.com/cn/support/content/zh-cn00459943/&lt;/li>
+&lt;li>荣耀俱乐部 - 关闭安装界面广告：https://club.honor.com/thread-30143190-1-1.html&lt;/li>
+&lt;li>荣耀俱乐部 - 关于应用安装的问题：https://club.honor.com/thread-30247241-1-1.html&lt;/li>
+&lt;li>荣耀俱乐部 - MagicOS 11 安装不了软件讨论：https://club-api.c.honor.com/cn/thread-30453937-1-1.html&lt;/li>
+&lt;li>MagicOS 11 第三方安装器教程（ShizukuX + 星耀工具箱 + InstallerX）：https://www.bybk.cc/zh-tw/9236.html&lt;/li>
+&lt;li>InstallerX Revived：https://github.com/wxxsfxyzm/InstallerX-Revived&lt;/li>
+&lt;li>Universal Installer：https://github.com/pass-with-high-score/universal-installer&lt;/li>
+&lt;li>AppOpsNext（新版 MagicOS 上的 AppOps 替代品）：https://github.com/1zumiii/AppOpsNext&lt;/li>
+&lt;li>Permission Manager X：https://github.com/mirfatif/PermissionManagerX&lt;/li>
+&lt;li>App Manager：https://github.com/MuntashirAkon/AppManager&lt;/li>
+&lt;li>荣耀俱乐部 - 禁用读取剪贴板/传感器减少广告（命令行方案）：https://club.honor.com/cn/cn/thread-29195108-1-1.html&lt;/li>
+&lt;/ul></description></item><item><title>提问箱更新日志（2026 年 12 月）：前端优化、功能性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261204.html</link><pubDate>Fri, 04 Dec 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261204.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 提问箱更新日志（2026 年 12 月）：前端优化、功能性修复" />&lt;h1 id="提问箱更新日志2026-年-12-月">提问箱更新日志（2026 年 12 月）
 &lt;/h1>&lt;p>这一段时间我们做了不少事：把整站的界面换成了更清爽的「编辑式」排版，修好了二维码扫不出来的问题，让首页和提问更有条理，也让页面打开得更快。下面挑大家最关心的说说。&lt;/p>
 &lt;h2 id="给每一位箱主">给每一位箱主
 &lt;/h2>&lt;p>** 你的提问箱换上了新的排版**&lt;/p>
