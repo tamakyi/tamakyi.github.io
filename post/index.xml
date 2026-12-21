@@ -1,34 +1,48 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/post.html</link><description>Recent content in Posts on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Thu, 17 Dec 2026 02:33:42 +0000</lastBuildDate><atom:link href="https://blog.tama.guru/post/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱桌面客户端上线了</title><link>https://blog.tama.guru/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱桌面客户端上线了" />&lt;p>之所以做这个项目是因为有用户提交一个需求：希望偶尔登录的时候不用再输入密码。经多方考量，决定以客户端的形式实现，客户从网页端导出一个密钥文件后导入到客户端，一定时间内客户端内使用无需再次验证（暂定一年），常驻后台时通过系统弹窗等方式可以实现实时接受、实时回复，可作为邮件提醒之外的补充形式。&lt;br>
-它是装在 Windows 电脑上的提问箱。登录一次就一直挂在托盘里，有人给你提问，电脑右下角直接弹通知，点一下就跳到那条提问——不用再专门开着浏览器盯后台了。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/post.html</link><description>Recent content in Posts on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Mon, 21 Dec 2026 10:27:48 +0000</lastBuildDate><atom:link href="https://blog.tama.guru/post/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端上线了：Windows 桌面版与 Android 版</title><link>https://blog.tama.guru/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端上线了：Windows 桌面版与 Android 版" />&lt;p>之所以做这个项目是因为有用户提交一个需求：希望偶尔登录的时候不用再输入密码。经多方考量，决定以客户端的形式实现，客户从网页端导出一个密钥文件后导入到客户端，一定时间内客户端内使用无需再次验证（暂定一年），常驻后台时通过系统弹窗等方式可以实现实时接受、实时回复，可作为邮件提醒之外的补充形式。&lt;br>
+现在 Windows 桌面版和 Android 版都已经上线了。&lt;strong>Windows 版&lt;/strong>装在电脑上，登录一次就一直挂在系统托盘里；&lt;strong>Android 版&lt;/strong>装在手机上，在通知栏常驻监听。有人给你提问，直接弹通知，点一下就跳到那条提问——不用再专门开着浏览器盯后台了。&lt;/p>
 &lt;h2 id="它能帮你做什么">它能帮你做什么
 &lt;/h2>&lt;ul>
 &lt;li>&lt;strong>不用反复登录&lt;/strong>：登录一次，之后打开就是你的后台，不用每次输密码。&lt;/li>
-&lt;li>&lt;strong>新提问弹通知&lt;/strong>：有人提问就提醒你，哪怕窗口收起来了也照常弹，点通知直达那条提问。&lt;/li>
-&lt;li>&lt;strong>收起不算退出&lt;/strong>：点窗口的关闭按钮只是缩到托盘，程序还在跑、通知还会弹。真要关掉，右键托盘图标选「退出」。&lt;/li>
-&lt;li>&lt;strong>管好几个箱主站点&lt;/strong>：你有多个提问箱的话，都能加进来，随时切换。&lt;/li>
+&lt;li>&lt;strong>新提问弹通知&lt;/strong>：有人提问就提醒你，哪怕窗口收起来了也照常弹，点通知直达那条提问。Windows 弹在电脑右下角；Android 弹在通知栏和锁屏，锁屏时可以只显示「收到新提问」，不露出正文和站点名。&lt;/li>
+&lt;li>&lt;strong>收起不算退出&lt;/strong>：Windows 点窗口的关闭按钮只是缩到托盘，程序还在跑、通知还会弹，真要关掉就右键托盘图标选「退出」。Android 可以在「客户端设置 → 后台监听新提问」里开关，开启时通知栏会常驻一条「正在监听新提问」保持实时提醒；关闭后不再发新提问通知，也更省电。开着监听但被系统限制后台时，系统会每 15 分钟调度一次兜底检查，提醒可能延迟。&lt;/li>
+&lt;li>&lt;strong>管好几个箱主站点&lt;/strong>：你有多个提问箱的话，都能加进来，随时切换。Android 在「客户端设置 → 站点管理 / 添加站点」。&lt;/li>
+&lt;li>&lt;strong>分享就能提问（Android）&lt;/strong>：在别的应用里看到想说的话或图片，点「分享」选「狼的提问箱」；或在任意应用里选中一段文字，点菜单里的「匿名提问」。选好站点后会打开提问页并自动填入提问框，确认无误再提交。一次只带一张图片，分享多张时用第一张。&lt;/li>
+&lt;li>&lt;strong>扫码直达（Android）&lt;/strong>：首次启动或设置里的「扫码打开提问箱」，用相机扫箱子二维码就能直接进站；别处发来的提问箱 / 题目链接在站点启用 App Links 后也能直接用客户端打开，没登录过的站点会先提示你登录，不会乱跳。&lt;/li>
+&lt;li>&lt;strong>应用锁和防截屏（Android）&lt;/strong>：设置里可以开「应用锁」——打开应用或切到后台超过 30 秒回来，要验证指纹 / 人脸 / 锁屏密码；也可以开「禁止截屏与最近任务预览」，截屏录屏是黑屏、最近任务里显示空白卡片。&lt;/li>
 &lt;/ul>
 &lt;h2 id="怎么开始用">怎么开始用
-&lt;/h2>&lt;p>&lt;strong>第一步，下载。&lt;/strong>
-打开这个地址，下来就是最新版，以后不用换链接：&lt;/p>
+&lt;/h2>&lt;p>&lt;strong>第一步，下载。&lt;/strong> 两个平台都是固定链接，以后不用换地址。&lt;/p>
+&lt;p>Windows 客户端：&lt;/p>
 &lt;p>&lt;code>https://github.com/tamakyi/tamabox-client/releases/latest/download/tamabox-client-latest.exe&lt;/code>&lt;/p>
-&lt;p>同目录有个 &lt;code>.sha256&lt;/code> 文件，想核对下载包有没有被篡改，可以在命令行用 &lt;code>certutil -hashfile tamabox-client-latest.exe SHA256&lt;/code> 对比一下。一般用户跳过这步也没关系。&lt;/p>
-&lt;p>如果双击打不开，多半是电脑缺 WebView2 运行库，装一下就好（多数 Windows 10/11 已经自带，客户端打不开时也会提示你）。&lt;/p>
+&lt;p>Android 客户端（APK，要求 Android 8.0 及以上）：&lt;/p>
+&lt;p>&lt;code>https://github.com/tamakyi/tamabox-client-android/releases/latest/download/tamabox-client-android-latest.apk&lt;/code>&lt;/p>
+&lt;p>两个地址同目录都有 &lt;code>.sha256&lt;/code> 文件。想核对下载包有没有被篡改，可以在命令行用 &lt;code>certutil -hashfile 文件名 SHA256&lt;/code> 对比一下（Android 包就把文件名换成 &lt;code>tamabox-client-android-latest.apk&lt;/code>）。一般用户跳过这步也没关系。&lt;/p>
+&lt;p>Windows 上如果双击打不开，多半是电脑缺 WebView2 运行库，装一下就好（多数 Windows 10/11 已经自带，客户端打不开时也会提示你）。Android 首次安装 APK 时系统会让你允许「安装未知应用」，按提示打开就行；装好后如果页面样式不对劲，通常是系统 WebView 内核低于 111，去应用商店更新一下 Android System WebView 或 Chrome。&lt;/p>
 &lt;p>&lt;strong>第二步，登录。第一次启动会让你选一种方式：&lt;/strong>&lt;/p>
+&lt;p>Windows：&lt;/p>
 &lt;ul>
 &lt;li>&lt;strong>导入密钥文件&lt;/strong>：去网页后台 →「防护设置」→「客户端登录」→ 填个设备名、输入当前密码（开了两步验证的话还要填动态码）→ 点「导出客户端密钥文件」。把下下来的 &lt;code>.tbkey&lt;/code> 文件拖进客户端，就自动登录了。&lt;/li>
 &lt;li>&lt;strong>扫码&lt;/strong>：在客户端里填你的站点地址，点「扫码登录」，用已经登录着的手机或浏览器扫一下、点确认。&lt;/li>
 &lt;/ul>
-&lt;p>两种任选其一，效果一样。进去以后就跟平时用网页后台一样。&lt;/p>
+&lt;p>Android：先填站点地址（例如 &lt;code>https://box.shiroko.one&lt;/code>），然后任选一种：&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>网页登录并导出密钥（推荐）&lt;/strong>：点这个按钮会在客户端里打开站点登录页；登录后进「防护设置 → 客户端登录」，像平时一样点「导出客户端密钥」，客户端会自动接住保存，不用管下载的文件。&lt;/li>
+&lt;li>&lt;strong>导入 &lt;code>.tbkey&lt;/code> 密钥文件&lt;/strong>：点按钮选文件；也可以从文件管理器把 &lt;code>.tbkey&lt;/code> 直接分享给「狼的提问箱」。&lt;/li>
+&lt;li>&lt;strong>扫码授权登录&lt;/strong>：点它后客户端会显示二维码，用已经登录本站的另一台设备扫一下并确认；只有这一台设备时，也可以点「在浏览器打开确认页」用本机浏览器登录后确认。&lt;/li>
+&lt;/ul>
+&lt;p>每种方式效果都一样。Windows 进去以后就跟平时用网页后台一样；Android 登录后，在站点「防护设置 → 客户端登录」那里会多出一个「客户端设置（后台提醒 / 更新 / 站点管理）」按钮，点开可以开关后台监听、锁屏隐藏通知、应用锁、防截屏，查看后台保活状态，以及检查和安装更新、管理站点。&lt;/p>
 &lt;h2 id="用之前有几件事得说清楚">用之前，有几件事得说清楚
 &lt;/h2>&lt;ul>
 &lt;li>&lt;strong>密钥文件就等于你的登录密码。&lt;/strong> 谁拿到它谁就能进你后台。导入完记得把下载目录里那份 &lt;code>.tbkey&lt;/code> 删掉，别发给别人，也别丢在共享盘里。&lt;/li>
 &lt;li>&lt;strong>一个账号最多 10 个设备，密钥有效期一年。&lt;/strong> 到期了去后台重新导出一次就行。&lt;/li>
 &lt;li>&lt;strong>设备丢了、不用了，记得撤销。&lt;/strong> 后台「防护设置 → 客户端登录」里能看到所有已授权设备，点「撤销」后，那台设备立刻就登不进来了。这一步很关键，别嫌麻烦。&lt;/li>
-&lt;li>&lt;strong>密钥跟这台电脑、这个 Windows 账号绑死了。&lt;/strong> 拷到别的电脑或换个账号用不了——这是故意的，为了防别人偷你的密钥。&lt;/li>
-&lt;li>&lt;strong>通知只提醒你当前切到的那个站点。&lt;/strong> 加了多个箱主站点的话，现在切到哪个就提醒哪个，其他站点暂时不弹。&lt;/li>
+&lt;li>&lt;strong>密钥跟这台设备绑死了。&lt;/strong> Windows 上跟这台电脑、这个 Windows 账号绑定；Android 上的密钥用系统密钥库加密保存，只在这台手机上有效。拷到别的电脑、别的手机，或换个账号用不了——这是故意的，为了防别人偷你的密钥。Android 换手机或卸载重装后，需要重新导出或登录。&lt;/li>
+&lt;li>&lt;strong>通知只提醒你当前切到的那个站点。&lt;/strong> 加了多个箱主站点的话，现在切到哪个就提醒哪个，其他站点暂时不弹。Android 每个站点有独立通知渠道（「新提问 · 站点名」），也可以在系统通知设置里单独静音某个站点。&lt;/li>
 &lt;li>&lt;strong>站点地址要 https 开头&lt;/strong>（本地测试地址除外）。不然密钥在网络上就是明文传的，不安全。&lt;/li>
+&lt;li>&lt;strong>Android 想稳定收到提醒，记得给足权限。&lt;/strong> Android 13 及以上首次会申请通知权限，请允许；再到「客户端设置 → 后台保活」里点「关闭电池优化」，如果还被系统杀后台，去「应用信息 → 耗电管理 / 自启动」允许后台运行（不同厂商名称不一样）。&lt;/li>
+&lt;li>&lt;strong>Android 更新&lt;/strong>：在「客户端设置 → 客户端更新」点「检查更新」，有新版本直接下载并校验 SHA-256，再点「安装更新」；第一次安装更新时系统可能要求允许「安装未知应用」。直连 GitHub 慢的时候会自动切换镜像。&lt;/li>
 &lt;/ul>
-&lt;p>就这些。有问题先看后台「防护设置 → 客户端登录」那一段，常见的情况那里都有说明。&lt;/p></description></item><item><title>荣耀手机安装器广告与安装拦截解决教程</title><link>https://blog.tama.guru/record/honor-installer-remove.html</link><pubDate>Wed, 16 Dec 2026 10:41:54 +0800</pubDate><guid>https://blog.tama.guru/record/honor-installer-remove.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 荣耀手机安装器广告与安装拦截解决教程" />&lt;blockquote>
+&lt;p>就这些。有问题先看后台「防护设置 → 客户端登录」那一段，或 Android 客户端里的「客户端设置」，常见的情况那里都有说明。&lt;/p></description></item><item><title>荣耀手机安装器广告与安装拦截解决教程</title><link>https://blog.tama.guru/record/honor-installer-remove.html</link><pubDate>Wed, 16 Dec 2026 10:41:54 +0800</pubDate><guid>https://blog.tama.guru/record/honor-installer-remove.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 荣耀手机安装器广告与安装拦截解决教程" />&lt;blockquote>
 &lt;p>适用：荣耀手机 / 平板，MagicOS 各版本（重点覆盖 MagicOS）
 核心思路：先关系统自带推广，再用 ShizukuX + 第三方安装器从根上绕开系统安装器。&lt;/p>&lt;/blockquote>
 &lt;hr>
