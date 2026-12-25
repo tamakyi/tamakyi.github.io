@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>桌面通知 on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/tags/%E6%A1%8C%E9%9D%A2%E9%80%9A%E7%9F%A5.html</link><description>Recent content in 桌面通知 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 16:01:10 +0800</lastBuildDate><atom:link href="https://blog.tama.guru/tags/%E6%A1%8C%E9%9D%A2%E9%80%9A%E7%9F%A5/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.tama.guru/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>桌面通知 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E6%A1%8C%E9%9D%A2%E9%80%9A%E7%9F%A5.html</link><description>Recent content in 桌面通知 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 16:01:10 +0800</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E6%A1%8C%E9%9D%A2%E9%80%9A%E7%9F%A5/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.shiroko.one/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
 &lt;p>经过这一轮的大规模调整，现在 &lt;strong>Windows 桌面版、Android 原生版和 iPhone / iPad（PWA）&lt;/strong> 都能用了。三端共用同一个服务端和账号：&lt;strong>Windows&lt;/strong> 常驻系统托盘，&lt;strong>Android&lt;/strong> 常驻通知栏，&lt;strong>iPhone / iPad&lt;/strong> 不用装安装包，用 Safari 把站点“添加到主屏幕”就能像 App 一样使用。&lt;/p>
 &lt;p>
 &lt;div class="post-img-view">
@@ -6,7 +6,7 @@
 &lt;img src="./images/01-overview.png" alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/01-overview.png"
+&lt;img src="https://blog.shiroko.one/images/01-overview.png"
 loading="lazy"
 alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad"
 >&lt;/p>
@@ -87,7 +87,7 @@ alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad"
 &lt;img src="./images/windows-workspace.png" alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中在一个窗口" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/windows-workspace.png"
+&lt;img src="https://blog.shiroko.one/images/windows-workspace.png"
 loading="lazy"
 alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中在一个窗口"
 >&lt;/p>
@@ -116,7 +116,7 @@ alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中�
 &lt;img src="./images/03-ios-install.png" alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → 允许通知" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/03-ios-install.png"
+&lt;img src="https://blog.shiroko.one/images/03-ios-install.png"
 loading="lazy"
 alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → 允许通知"
 >&lt;/p>
@@ -129,7 +129,7 @@ alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → �
 &lt;img src="./images/02-login-flow.png" alt="首次使用流程：Windows、Android 与 iPhone/iPad" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/02-login-flow.png"
+&lt;img src="https://blog.shiroko.one/images/02-login-flow.png"
 loading="lazy"
 alt="首次使用流程：Windows、Android 与 iPhone/iPad"
 >&lt;/p>
@@ -232,7 +232,7 @@ alt="首次使用流程：Windows、Android 与 iPhone/iPad"
 &lt;img src="./images/04-sync-conflict.png" alt="多端同步与编辑冲突提示：覆盖、加载最新或取消" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/04-sync-conflict.png"
+&lt;img src="https://blog.shiroko.one/images/04-sync-conflict.png"
 loading="lazy"
 alt="多端同步与编辑冲突提示：覆盖、加载最新或取消"
 >&lt;/p>

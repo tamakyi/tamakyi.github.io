@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/post.html</link><description>Recent content in Posts on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 08:01:36 +0000</lastBuildDate><atom:link href="https://blog.tama.guru/post/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.tama.guru/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/post.html</link><description>Recent content in Posts on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:46 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/post/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.shiroko.one/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
 &lt;p>经过这一轮的大规模调整，现在 &lt;strong>Windows 桌面版、Android 原生版和 iPhone / iPad（PWA）&lt;/strong> 都能用了。三端共用同一个服务端和账号：&lt;strong>Windows&lt;/strong> 常驻系统托盘，&lt;strong>Android&lt;/strong> 常驻通知栏，&lt;strong>iPhone / iPad&lt;/strong> 不用装安装包，用 Safari 把站点“添加到主屏幕”就能像 App 一样使用。&lt;/p>
 &lt;p>
 &lt;div class="post-img-view">
@@ -6,7 +6,7 @@
 &lt;img src="./images/01-overview.png" alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/01-overview.png"
+&lt;img src="https://blog.shiroko.one/images/01-overview.png"
 loading="lazy"
 alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad"
 >&lt;/p>
@@ -87,7 +87,7 @@ alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad"
 &lt;img src="./images/windows-workspace.png" alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中在一个窗口" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/windows-workspace.png"
+&lt;img src="https://blog.shiroko.one/images/windows-workspace.png"
 loading="lazy"
 alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中在一个窗口"
 >&lt;/p>
@@ -116,7 +116,7 @@ alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中�
 &lt;img src="./images/03-ios-install.png" alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → 允许通知" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/03-ios-install.png"
+&lt;img src="https://blog.shiroko.one/images/03-ios-install.png"
 loading="lazy"
 alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → 允许通知"
 >&lt;/p>
@@ -129,7 +129,7 @@ alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → �
 &lt;img src="./images/02-login-flow.png" alt="首次使用流程：Windows、Android 与 iPhone/iPad" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/02-login-flow.png"
+&lt;img src="https://blog.shiroko.one/images/02-login-flow.png"
 loading="lazy"
 alt="首次使用流程：Windows、Android 与 iPhone/iPad"
 >&lt;/p>
@@ -232,7 +232,7 @@ alt="首次使用流程：Windows、Android 与 iPhone/iPad"
 &lt;img src="./images/04-sync-conflict.png" alt="多端同步与编辑冲突提示：覆盖、加载最新或取消" />
 &lt;/a>
 &lt;/div>
-&lt;img src="https://blog.tama.guru/images/04-sync-conflict.png"
+&lt;img src="https://blog.shiroko.one/images/04-sync-conflict.png"
 loading="lazy"
 alt="多端同步与编辑冲突提示：覆盖、加载最新或取消"
 >&lt;/p>
@@ -303,7 +303,7 @@ Windows：确认程序仍在系统托盘运行（关闭窗口不等于退出）�
 &lt;p>&lt;strong>本地备份会包含密钥吗？&lt;/strong>&lt;br>
 Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验证密钥，但包含提问、私聊、回答和投票等内容原文，请只保存在自己信任的位置；如果部分 CSV 未导出成功，界面会明确提示备份不完整。&lt;/p>
 &lt;hr>
-&lt;p>有问题可以先看网页后台「设置 → 防护设置 → 客户端登录」和 Android 客户端里的「我的 → 通知与隐私 / 关于与更新」；大多数常见情况在那里都有说明。&lt;/p></description></item><item><title>荣耀手机安装器广告与安装拦截解决教程</title><link>https://blog.tama.guru/record/honor-installer-remove.html</link><pubDate>Wed, 16 Dec 2026 10:41:54 +0800</pubDate><guid>https://blog.tama.guru/record/honor-installer-remove.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 荣耀手机安装器广告与安装拦截解决教程" />&lt;blockquote>
+&lt;p>有问题可以先看网页后台「设置 → 防护设置 → 客户端登录」和 Android 客户端里的「我的 → 通知与隐私 / 关于与更新」；大多数常见情况在那里都有说明。&lt;/p></description></item><item><title>荣耀手机安装器广告与安装拦截解决教程</title><link>https://blog.shiroko.one/record/honor-installer-remove.html</link><pubDate>Wed, 16 Dec 2026 10:41:54 +0800</pubDate><guid>https://blog.shiroko.one/record/honor-installer-remove.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 荣耀手机安装器广告与安装拦截解决教程" />&lt;blockquote>
 &lt;p>适用：荣耀手机 / 平板，MagicOS 各版本（重点覆盖 MagicOS）
 核心思路：先关系统自带推广，再用 ShizukuX + 第三方安装器从根上绕开系统安装器。&lt;/p>&lt;/blockquote>
 &lt;hr>
@@ -590,7 +590,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;li>Permission Manager X：https://github.com/mirfatif/PermissionManagerX&lt;/li>
 &lt;li>App Manager：https://github.com/MuntashirAkon/AppManager&lt;/li>
 &lt;li>荣耀俱乐部 - 禁用读取剪贴板/传感器减少广告（命令行方案）：https://club.honor.com/cn/cn/thread-29195108-1-1.html&lt;/li>
-&lt;/ul></description></item><item><title>提问箱更新日志（2026 年 12 月）：前端优化、功能性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261204.html</link><pubDate>Fri, 04 Dec 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261204.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 提问箱更新日志（2026 年 12 月）：前端优化、功能性修复" />&lt;h1 id="提问箱更新日志2026-年-12-月">提问箱更新日志（2026 年 12 月）
+&lt;/ul></description></item><item><title>提问箱更新日志（2026 年 12 月）：前端优化、功能性修复</title><link>https://blog.shiroko.one/record/tamabox-update-20261204.html</link><pubDate>Fri, 04 Dec 2026 17:42:11 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-update-20261204.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 提问箱更新日志（2026 年 12 月）：前端优化、功能性修复" />&lt;h1 id="提问箱更新日志2026-年-12-月">提问箱更新日志（2026 年 12 月）
 &lt;/h1>&lt;p>这一段时间我们做了不少事：把整站的界面换成了更清爽的「编辑式」排版，修好了二维码扫不出来的问题，让首页和提问更有条理，也让页面打开得更快。下面挑大家最关心的说说。&lt;/p>
 &lt;h2 id="给每一位箱主">给每一位箱主
 &lt;/h2>&lt;p>** 你的提问箱换上了新的排版**&lt;/p>
@@ -645,7 +645,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;li>点「套用推荐值」只填表单不保存，箱主始终握着最后的决定权。&lt;/li>
 &lt;/ul>
 &lt;hr>
-&lt;p>还是那句话，用着哪里别扭，或者有新想法，随时通过提问箱或者邮件告诉我。谢谢大家的反馈，这一版的很多改动就是照着你们说的改的。&lt;/p></description></item><item><title>狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化</title><link>https://blog.tama.guru/record/tamabox-update-20261030.html</link><pubDate>Fri, 30 Oct 2026 17:42:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261030.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化" />&lt;h1 id="提问箱更新日志2026-10-30">提问箱更新日志（2026-10-30）
+&lt;p>还是那句话，用着哪里别扭，或者有新想法，随时通过提问箱或者邮件告诉我。谢谢大家的反馈，这一版的很多改动就是照着你们说的改的。&lt;/p></description></item><item><title>狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化</title><link>https://blog.shiroko.one/record/tamabox-update-20261030.html</link><pubDate>Fri, 30 Oct 2026 17:42:11 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-update-20261030.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：个人看板、提问本地缓存和提问流程优化" />&lt;h1 id="提问箱更新日志2026-10-30">提问箱更新日志（2026-10-30）
 &lt;/h1>&lt;p>这次更新带来了一些大家日常会用到的改进，挑几个重点说说。&lt;/p>
 &lt;h2 id="给每一位箱主">给每一位箱主
 &lt;/h2>&lt;p>** 新增「数据面板」**&lt;/p>
@@ -669,7 +669,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;li>全站数据统计页修了一些数字口径的小问题，数据更准了。&lt;/li>
 &lt;/ul>
 &lt;hr>
-&lt;p>还是那句话，有什么问题或想法，随时通过提问箱或者邮件告诉我。感谢大家一直以来的支持。&lt;/p></description></item><item><title>狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复</title><link>https://blog.tama.guru/record/tamabox-update-20261022.html</link><pubDate>Thu, 22 Oct 2026 17:13:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20261022.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复" />&lt;p>这次更新主要围绕三件事：&lt;strong>站内通知&lt;/strong>、&lt;strong>箱主处理提问的效率&lt;/strong>、&lt;strong>主题外观&lt;/strong>。针对安全性问题，主要对于昨天晚上爆出的那些CVE漏洞做了针对性处理，然而我修完了忘记上线导致提问箱挂了11个小时，这波我的。&lt;/p>
+&lt;p>还是那句话，有什么问题或想法，随时通过提问箱或者邮件告诉我。感谢大家一直以来的支持。&lt;/p></description></item><item><title>狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复</title><link>https://blog.shiroko.one/record/tamabox-update-20261022.html</link><pubDate>Thu, 22 Oct 2026 17:13:11 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-update-20261022.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱新增功能：主题、站内通知、下一条未读以及安全性修复" />&lt;p>这次更新主要围绕三件事：&lt;strong>站内通知&lt;/strong>、&lt;strong>箱主处理提问的效率&lt;/strong>、&lt;strong>主题外观&lt;/strong>。针对安全性问题，主要对于昨天晚上爆出的那些CVE漏洞做了针对性处理，然而我修完了忘记上线导致提问箱挂了11个小时，这波我的。&lt;/p>
 &lt;hr>
 &lt;h2 id="一站内公告重要通知不再靠口头相传">一、站内公告：重要通知不再靠口头相传
 &lt;/h2>&lt;p>页面顶部（导航栏下方）会多出一条浅色提示条，左边带一个小喇叭图标，用来发布维护、迁移、规则变更这类临时通知。&lt;/p>
@@ -736,7 +736,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;p>&lt;strong>Q：手机上看不到樱花是不是坏了？&lt;/strong>
 不是。窄屏刻意只保留淡底纹，避免装饰压住卡片文字。&lt;/p>
 &lt;p>&lt;strong>Q：为什么「下一条未读」有时候不显示？&lt;/strong>
-两种情况：当前已没有别的未读提问；或者你正在以访客身份浏览（该入口只对箱主显示）。&lt;/p></description></item><item><title>以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare</title><link>https://blog.tama.guru/record/tutorial-dual-cdn-split-routing.html</link><pubDate>Thu, 03 Sep 2026 15:26:54 +0800</pubDate><guid>https://blog.tama.guru/record/tutorial-dual-cdn-split-routing.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare" />&lt;blockquote>
+两种情况：当前已没有别的未读提问；或者你正在以访客身份浏览（该入口只对箱主显示）。&lt;/p></description></item><item><title>以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare</title><link>https://blog.shiroko.one/record/tutorial-dual-cdn-split-routing.html</link><pubDate>Thu, 03 Sep 2026 15:26:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tutorial-dual-cdn-split-routing.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 以狼的提问箱为例-免备案双 CDN 分流实战教程：境内走 EdgeOne、境外走 Cloudflare" />&lt;blockquote>
 &lt;p>&lt;strong>教程性质&lt;/strong>：
 本文以 狼的提问箱 项目为例，但所有原理与步骤对任何「不备案、有海外用户、想让境内/境外各走最优线路」的站点通用。&lt;/p>
 &lt;p>场景速览：域名权威 DNS 托管在 &lt;strong>DNSPod&lt;/strong>（免费版支持按「境内 / 境外 / 默认」线路返回不同解析结果）；境内线路 CNAME 到&lt;strong>腾讯 EdgeOne 国际站&lt;/strong>（免备案区域，大陆用户落到香港等最近节点，走腾讯跨境骨干，比 Cloudflare 免费版大陆绕行明显更快）；境外/默认线路 CNAME 到 &lt;strong>Cloudflare 优选 IP&lt;/strong>（经 Cloudflare for SaaS 自定义主机名识别流量，由既有 Cloudflare Tunnel 回源）。&lt;/p>&lt;/blockquote>
@@ -1043,7 +1043,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">EO 客户端头: EO-Client-IP（手动开启，头名固定 EO-Client-IP）
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">源站: TamaBox 直监听 0.0.0.0:高位端口（无 nginx）；iptables+ipset 白名单
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">应用信任: trust_proxy=true；ResolveClientIP 信任 CF-Connecting-IP → EO-Client-IP → RemoteAddr
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>狼的提问箱 功能与修复变更记录 - 功能开关和全局屏蔽词</title><link>https://blog.tama.guru/record/tamabox_changelog_20260903.html</link><pubDate>Thu, 03 Sep 2026 00:26:54 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox_changelog_20260903.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 功能与修复变更记录 - 功能开关和全局屏蔽词" />&lt;hr>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>狼的提问箱 功能与修复变更记录 - 功能开关和全局屏蔽词</title><link>https://blog.shiroko.one/record/tamabox_changelog_20260903.html</link><pubDate>Thu, 03 Sep 2026 00:26:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox_changelog_20260903.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 功能与修复变更记录 - 功能开关和全局屏蔽词" />&lt;hr>
 &lt;h1 id="近期更新速览9-月-1-日--9-月-2-日">近期更新速览（9 月 1 日 — 9 月 2 日）
 &lt;/h1>&lt;blockquote>
 &lt;p>面向站点使用者的简要更新说明，已省略技术细节。
@@ -1081,7 +1081,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;li>屏蔽词现在对提问、私聊（对方发来的消息）与投票的自定义内容&lt;strong>同时生效&lt;/strong>；提问 / 私聊 / 投票三个设置面板展示同一份屏蔽词，改一处即全局同步。&lt;/li>
 &lt;li>精简后台投票设置页，移除重复的「投票内容管理」入口（投票列表仍可从顶栏进入）。&lt;/li>
 &lt;li>多项安全与稳定性加固（细节略）。&lt;/li>
-&lt;/ul></description></item><item><title>狼的提问箱 新增投票功能 20260825</title><link>https://blog.tama.guru/record/tamabox_changelog_20260825.html</link><pubDate>Tue, 25 Aug 2026 18:40:54 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox_changelog_20260825.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 新增投票功能 20260825" />&lt;hr>
+&lt;/ul></description></item><item><title>狼的提问箱 新增投票功能 20260825</title><link>https://blog.shiroko.one/record/tamabox_changelog_20260825.html</link><pubDate>Tue, 25 Aug 2026 18:40:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox_changelog_20260825.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 新增投票功能 20260825" />&lt;hr>
 &lt;h2 id="一投票功能能做什么">一、投票功能能做什么
 &lt;/h2>&lt;p>TamaBox 投票让你在自己的提问箱里发起各种投票或问卷，参与者打开链接就能投，完全不需要注册（也可以设置仅注册用户可投）。从简单的&amp;quot;大家更喜欢哪个选项&amp;quot;，到一份多题的结构化问卷，都能做。&lt;/p>
 &lt;p>适合的场景举例：&lt;/p>
@@ -1177,7 +1177,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;p>&lt;strong>Q：补充的自定义选项会算进预置选项的票数吗？&lt;/strong>
 不会。预置选项各自计票，补充内容单独归类展示，互不干扰。&lt;/p>
 &lt;hr>
-&lt;p>&lt;em>如需了解本次更新的技术细节，可参考项目内开发文档。&lt;/em>&lt;/p></description></item><item><title>狼的提问箱 重大更新：多语言、追问、搜索、深色模式等一系列功能实装</title><link>https://blog.tama.guru/record/tamabox_changelog_20260813.html</link><pubDate>Thu, 13 Aug 2026 01:08:54 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox_changelog_20260813.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 重大更新：多语言、追问、搜索、深色模式等一系列功能实装" />&lt;hr>
+&lt;p>&lt;em>如需了解本次更新的技术细节，可参考项目内开发文档。&lt;/em>&lt;/p></description></item><item><title>狼的提问箱 重大更新：多语言、追问、搜索、深色模式等一系列功能实装</title><link>https://blog.shiroko.one/record/tamabox_changelog_20260813.html</link><pubDate>Thu, 13 Aug 2026 01:08:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox_changelog_20260813.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 重大更新：多语言、追问、搜索、深色模式等一系列功能实装" />&lt;hr>
 &lt;h2 id="一新增功能">一、新增功能
 &lt;/h2>&lt;table>
 &lt;thead>
@@ -1312,7 +1312,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;td>内网后端自签名证书时跳过校验&lt;/td>
 &lt;/tr>
 &lt;/tbody>
-&lt;/table></description></item><item><title>狼的提问箱 新增功能：私聊和提问箱分享</title><link>https://blog.tama.guru/record/tamabox-update-20260513.html</link><pubDate>Wed, 13 May 2026 23:13:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-update-20260513.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 新增功能：私聊和提问箱分享" />&lt;p>各位好，狼的提问箱断断续续运营至今已将近三年，并获得将近三百位用户,也算是有了一些流量。我也会时不时根据用户的反馈对提问箱进行调整和改进。近期一位用户反馈“可不可以实现提问后继续回复被提问者的功能，就像在同一层聊天一样；”其实这类建议并不是第一次被提到，趁着这两天有空，我姑且把功能的雏形做了出来。&lt;br>
+&lt;/table></description></item><item><title>狼的提问箱 新增功能：私聊和提问箱分享</title><link>https://blog.shiroko.one/record/tamabox-update-20260513.html</link><pubDate>Wed, 13 May 2026 23:13:11 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-update-20260513.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱 新增功能：私聊和提问箱分享" />&lt;p>各位好，狼的提问箱断断续续运营至今已将近三年，并获得将近三百位用户,也算是有了一些流量。我也会时不时根据用户的反馈对提问箱进行调整和改进。近期一位用户反馈“可不可以实现提问后继续回复被提问者的功能，就像在同一层聊天一样；”其实这类建议并不是第一次被提到，趁着这两天有空，我姑且把功能的雏形做了出来。&lt;br>
 首先说一下提问箱分享，就是在个人主页会有一个“分享提问箱”的按钮，执行会生成一张1280*720大小的图片，图上包含头像、签名、社交信息以及访问二维码和链接，个人感觉比直接截图好看，且图片尺寸也更适合分享。&lt;br>
 接下来重点说一下私聊功能：&lt;br>
 &lt;strong>功能介绍&lt;/strong>&lt;br>
@@ -1331,7 +1331,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;p>&lt;strong>下一步改进计划&lt;/strong>&lt;/p>
 &lt;ul>
 &lt;li>增加私聊中的图片回复功能。&lt;/li>
-&lt;/ul></description></item><item><title>关于我不小心更新一加13被塞了防降级后退到含ARB的ColorOS15并Root导致黑砖的那些事</title><link>https://blog.tama.guru/record/oneplus13-arb-and-root.html</link><pubDate>Thu, 12 Mar 2026 18:57:11 +0800</pubDate><guid>https://blog.tama.guru/record/oneplus13-arb-and-root.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 关于我不小心更新一加13被塞了防降级后退到含ARB的ColorOS15并Root导致黑砖的那些事" />&lt;p>标题基本上已经把昨晚上我的经历全部说清楚了。从COS16版本16.0.3.501开始，一加就偷偷往更新包里面加料阻止用户进行降级，即所谓的防回滚保护机制（Anti-Rollback，简称 ARB），如果是喜欢更新体验最新系统的用户，完全就在不知不觉中中招，如果正巧升级后有降级需求，恭喜，喜提黑砖一台。ARB使用户无法将系统降级至16.0.3.501之前的任何版本，硬刷就会直接黑砖，据称即使找售后也只能换主板，完全无法修复。&lt;br>
+&lt;/ul></description></item><item><title>关于我不小心更新一加13被塞了防降级后退到含ARB的ColorOS15并Root导致黑砖的那些事</title><link>https://blog.shiroko.one/record/oneplus13-arb-and-root.html</link><pubDate>Thu, 12 Mar 2026 18:57:11 +0800</pubDate><guid>https://blog.shiroko.one/record/oneplus13-arb-and-root.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 关于我不小心更新一加13被塞了防降级后退到含ARB的ColorOS15并Root导致黑砖的那些事" />&lt;p>标题基本上已经把昨晚上我的经历全部说清楚了。从COS16版本16.0.3.501开始，一加就偷偷往更新包里面加料阻止用户进行降级，即所谓的防回滚保护机制（Anti-Rollback，简称 ARB），如果是喜欢更新体验最新系统的用户，完全就在不知不觉中中招，如果正巧升级后有降级需求，恭喜，喜提黑砖一台。ARB使用户无法将系统降级至16.0.3.501之前的任何版本，硬刷就会直接黑砖，据称即使找售后也只能换主板，完全无法修复。&lt;br>
 而我的运气还是比较好，在更新到502之后觉得系统的安装器广告实在太多了，本来想直接降级，但感觉降下去之后广告还是一样多，不如去XDA看看有没有好用的第三方ROM推荐，实在不行还可以切换到OOS。然后就看到了这条帖子： 。初略的看一下就是在说一加偷偷塞ARB不是人做的事什么的，以及因为OOS一直以来更新都会相对COS晚一些，目前还没有中招，但不久之后估计也会一样（后面确实也往OOS塞ARB了）。另外就是因为之前的大部分第三方ROM都是基于旧版本的固件改的，如果已经更新到501之后的版本想要刷到第三方固件也是一样的结果。&lt;br>
 目前官方放出了一个带ARB的COS15固件，可以去下载OPPO官方的ColorOS助手并使用其中的固件降级功能，它会自动检查能够适用于当前手机固件版本的降级包并下载安装，目前的版本号是15.0.0.862。降级也很简单，在手机上打开开发者设置和USB调试，然后数据线连接电脑并选择传输文件模式，这样ColorOS助手就能识别到手机，然后按步骤操作即可。需要注意的是降级也是需要格机的，所以需要&lt;strong>提前做好数据备份&lt;/strong>。&lt;br>
 因为ColorOS有些地方的广告实在是让人难以忍受，我这次选择降级之后直接Root了，方便后续系统再作妖的时候我能够做一些反击。看到很多人推荐使用KernelSU，我还以为和Magisk差不多，直接从ColorOS助手下载的降级包（顺带一提，这个ozip格式的降级包其实和一般的刷机包没有什么差异）提取了boot.img，然后在手机上安装KernelSU做修补，再用&lt;code>fastboot flash boot kernelsuxxx.img&lt;/code>写到手机去，结果发现KernelSU还是提示未安装，我还以为操作有问题就再反复操作一次，还是提示未安装。然后我就根据KernelSU的教程去下载了系统内核同版本的img固件（6.6.66），并把这个boot.img刷进手机里，悲剧便发生了。系统重启之后5秒会直接黑屏，一段时间后系统会检测到手机但是设备管理器提示900e错误，重启到bootloader我再用降级包原来的boot.img刷进去，重启之后还是原来的问题，这个时候我已经有点慌了。当想到还有Recovery模式的时候，我重启进去却发现只有格式化、重启、关机三个选项&amp;hellip;连sideload都没有。这时候我已经在思考要去哪里找售后了，但就在XDA上随便翻翻的时候，我看到一个OrangeFox的第三方Recovery项目（原谅我只知道TWRP，而且24年之后TWRP就没有更新了，我还以为没有第三方Recovery支持。），下载了他的Recovery镜像然后在bootloader下刷入:&lt;code>fastboot flash recovery OrangeFoxRecovery固件&lt;/code>然后重启到Recovery模式，发现能正常使用。因为图方便我想着用sideload的方式把降级包刷进去，结果直接报错了，还以为这个包只能用电脑刷&amp;hellip;最后我用OrangeFox把MTP打开把降级包固件复制到手机里，再执行安装zip，发现居然成功了（ozip的后缀不需要改，能够识别），再次重启发现已经能够进入系统初始化界面了。&lt;br>
@@ -1342,7 +1342,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;li>有刷机需求的及时准备像OrangeFox这样的第三方Recovery。&lt;/li>
 &lt;li>kernelsu修补的镜像和传统magisk不一样，乱刷会导致系统无法启动并掉入900e模式。&lt;/li>
 &lt;/ul>
-&lt;p>好久好在解了bl锁的一加不容易死，不然真要跑售后了。&lt;/p></description></item><item><title>自托管密码柜 - 自建vaultwarden密码管理服务</title><link>https://blog.tama.guru/record/vaultwarden-selfhost.html</link><pubDate>Fri, 27 Feb 2026 16:55:00 +0800</pubDate><guid>https://blog.tama.guru/record/vaultwarden-selfhost.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 自托管密码柜 - 自建vaultwarden密码管理服务" />&lt;h3 id="前言">前言
+&lt;p>好久好在解了bl锁的一加不容易死，不然真要跑售后了。&lt;/p></description></item><item><title>自托管密码柜 - 自建vaultwarden密码管理服务</title><link>https://blog.shiroko.one/record/vaultwarden-selfhost.html</link><pubDate>Fri, 27 Feb 2026 16:55:00 +0800</pubDate><guid>https://blog.shiroko.one/record/vaultwarden-selfhost.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 自托管密码柜 - 自建vaultwarden密码管理服务" />&lt;h3 id="前言">前言
 &lt;/h3>&lt;p>原来我好多两步验证服务都是托管在微软的Authenticator上，一开始我以为这玩意带云同步功能，就算换手机了只要重新登入微软账号就能把两步验证也同步过去，但实践之后的惨痛的代价告诉我这样行不通（现在还有几个设置了两步验证的网站上不去，人工客服也爱理不理，感觉要凉），但看看同类的软件无非就是谷歌验证器之类那几个，以下是D老师做的对比：&lt;/p>
 &lt;h4 id="同类软件对比">同类软件对比
 &lt;/h4>&lt;table>
@@ -1506,14 +1506,14 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;p>因为我使用的编译环境是Ubuntu22.04，glibc版本是2.35，如果系统glibc版本低于2.35的就建议自己编译吧，不然是执行不了的。查询系统glibc版本：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">$ ldd --version
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">ldd &lt;span class="o">(&lt;/span>GNU libc&lt;span class="o">)&lt;/span> 2.36
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>狼的公告板功能更新：探索和标签</title><link>https://blog.tama.guru/record/tamabox-tags.html</link><pubDate>Thu, 26 Feb 2026 18:00:00 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-tags.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的公告板功能更新：探索和标签" />&lt;h4 id="前言">前言
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>狼的公告板功能更新：探索和标签</title><link>https://blog.shiroko.one/record/tamabox-tags.html</link><pubDate>Thu, 26 Feb 2026 18:00:00 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-tags.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的公告板功能更新：探索和标签" />&lt;h4 id="前言">前言
 &lt;/h4>&lt;p>新年好！2026年给提问箱加了点小功能，最开始是我想起来曾经有一位水友在群里问我，我开通了提问箱，为啥没有人给我提问？对于NekoBox这个项目来说，最开始的时候往外分享出去的方式只有链接，再后来我结合现有资源弄了个二维码并不断优化。（但是对于大多数人来说，扫码工具无非就是微信和QQ，而这俩东西是带白名单机制的，本站域名因为不在白名单内，经常是需要扫码完再手动复制链接到浏览器访问，还是有点复杂。）而无论是链接访问还是扫码访问，这都需要提问箱的箱主主动去分享，上面这个水友则是想要一种被动得到提问的形式，所以我选择添加这个探索的功能。&lt;/p>
 &lt;h4 id="如何使用">如何使用
 &lt;/h4>&lt;p>登录后在用户设置页面底部的标签设置模块，目前我设置的是允许给自己写下五个标签，每个标签五个字之内，可以写任何东西，这里可以写一些希望大家知道你特长的板块，这样你的主页就会在探索页面展现出来。当然这个功能是默认关闭的，如果不开启“在首页展示我的标签”则不会显示。探索页面位于：&lt;a href="https://box.tama.guru/explore">探索用户&lt;/a>。&lt;/p>
 &lt;p>&lt;img src="https://cloudpaste.0c99c40b475a65b393abaca3ca91731b.r2.cloudflarestorage.com/tags-setting.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=b63a8e64f5981e223ca1fe95c25d4dcd%2F20260226%2Fapac%2Fs3%2Faws4_request&amp;X-Amz-Date=20260226T102324Z&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=1d0544918db9970d9166d637e18f67d973d6e2c2322e954e3d945f7d86ce740f&amp;X-Amz-SignedHeaders=host&amp;response-content-disposition=attachment%3B%20filename%3D%22tags-setting.png%22&amp;response-content-type=image%2Fpng&amp;x-id=GetObject" alt="image" />&lt;br>&lt;/p>
 &lt;p>&lt;img src="https://cloudpaste.0c99c40b475a65b393abaca3ca91731b.r2.cloudflarestorage.com/explore.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;X-Amz-Credential=b63a8e64f5981e223ca1fe95c25d4dcd%2F20260226%2Fapac%2Fs3%2Faws4_request&amp;X-Amz-Date=20260226T102504Z&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=4bc84c2d837c0de9cfc668f70f4f33818d63144bf097d7de0cdc13f7109bf7f7&amp;X-Amz-SignedHeaders=host&amp;response-content-disposition=attachment%3B%20filename%3D%22explore.png%22&amp;response-content-type=image%2Fpng&amp;x-id=GetObject" alt="image" />&lt;br>&lt;/p>
 &lt;p>如果大家有什么新的想法可以提出来，我尽量修改。
-欢迎大家注册使用：&lt;a href="https://box.tama.guru">狼的提问箱&lt;/a>。&lt;/p></description></item><item><title>狼的提问箱数据库已迁移至PostgreSQL</title><link>https://blog.tama.guru/record/tamabox-database-move-to-postgres.html</link><pubDate>Tue, 30 Dec 2025 17:32:11 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox-database-move-to-postgres.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱数据库已迁移至PostgreSQL" />&lt;p>其实原作者很早之前就写好了打通PostgreSQL的代码，只是我一直没啥时间弄，最近趁着年末最忙的时候想找点乐子释放下压力，就干脆把数据库迁移过来了。
+欢迎大家注册使用：&lt;a href="https://box.tama.guru">狼的提问箱&lt;/a>。&lt;/p></description></item><item><title>狼的提问箱数据库已迁移至PostgreSQL</title><link>https://blog.shiroko.one/record/tamabox-database-move-to-postgres.html</link><pubDate>Tue, 30 Dec 2025 17:32:11 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-database-move-to-postgres.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱数据库已迁移至PostgreSQL" />&lt;p>其实原作者很早之前就写好了打通PostgreSQL的代码，只是我一直没啥时间弄，最近趁着年末最忙的时候想找点乐子释放下压力，就干脆把数据库迁移过来了。
 迁移到PostgreSQL算是大势所趋吧，目前还在运行的几个项目中基本上都在使用这个数据库（之前还有部分部署在vercel上因为无法访问的原因也一并迁移到本地部署，而MySQL上就还存着提问箱的数据没别的东西了，对于服务器资源紧张的现状来说为了提问箱单独跑个MySQL也有点多余。&lt;/p>
 &lt;p>我有尝试过使用pgloader一类的工具来迁移，但过程并不顺利，最后是使用navicat进行迁移的，写下这篇记录的时候数据库已迁移两个小时，在本地测试一切功能正常直接就放上线了。操作也很简单，大部分步骤参照原作者博客中的内容：&lt;a class="link" href="https://github.red/nekobox-refactor/" target="_blank" rel="noopener"
 >再看 NekoBox：迁移、重构、展望 - Light Cube&lt;/a>，再根据我迁移过程中碰到的问题整理而成。&lt;br>
@@ -1548,7 +1548,7 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;/span>&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>6.因为更新之后的源码已经不需要&lt;code>content_censor_pass&lt;/code>和&lt;code>answer_censor_pass&lt;/code>的数据，还需要手动删除：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-SQL" data-lang="SQL">&lt;span class="line">&lt;span class="cl">&lt;span class="k">ALTER&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">TABLE&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="n">questions&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">DROP&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">COLUMN&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">IF&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">EXISTS&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="n">content_censor_pass&lt;/span>&lt;span class="p">;&lt;/span>&lt;span class="w">
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="w">&lt;/span>&lt;span class="k">ALTER&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">TABLE&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="n">questions&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">DROP&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">COLUMN&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">IF&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="k">EXISTS&lt;/span>&lt;span class="w"> &lt;/span>&lt;span class="n">answer_censor_pass&lt;/span>&lt;span class="p">;&lt;/span>&lt;span class="w">
-&lt;/span>&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>修改完以上内容之后，clone源码到本地重新编译就正常运行了。&lt;/p></description></item><item><title>记录一些使用CloudFlare CNAME优选加速碰到的问题</title><link>https://blog.tama.guru/record/cloudflare-cname-issus.html</link><pubDate>Fri, 21 Nov 2025 15:35:11 +0800</pubDate><guid>https://blog.tama.guru/record/cloudflare-cname-issus.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 记录一些使用CloudFlare CNAME优选加速碰到的问题" />&lt;p>本站多数服务都是通过CloudFlare提供的CDN服务实现加&lt;del>减&lt;/del>速，默认配置在多数情况下对于我提供的轻量服务也基本够用，一些比较重的资源比如自建图床、静态资源挂在阿里云OSS上，但前几天CloudFlare全球大面积崩溃导致部分服务无法使用（控制台都上不去，想切出来都切不了），在服务恢复后我对现存的几个服务做比较分析，发现之前使用CNAME优选加速的提问箱整体速度要比公告板和分享盘要快很多，而后两者一个是通过CloudFlare Pages的默认CNAME，一个是直接点开小云朵加速，于是我决定花点时间将所有的服务都切换使用CNAME优选加速，在过程中碰到的些许问题在此记录。&lt;/p>
+&lt;/span>&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>修改完以上内容之后，clone源码到本地重新编译就正常运行了。&lt;/p></description></item><item><title>记录一些使用CloudFlare CNAME优选加速碰到的问题</title><link>https://blog.shiroko.one/record/cloudflare-cname-issus.html</link><pubDate>Fri, 21 Nov 2025 15:35:11 +0800</pubDate><guid>https://blog.shiroko.one/record/cloudflare-cname-issus.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 记录一些使用CloudFlare CNAME优选加速碰到的问题" />&lt;p>本站多数服务都是通过CloudFlare提供的CDN服务实现加&lt;del>减&lt;/del>速，默认配置在多数情况下对于我提供的轻量服务也基本够用，一些比较重的资源比如自建图床、静态资源挂在阿里云OSS上，但前几天CloudFlare全球大面积崩溃导致部分服务无法使用（控制台都上不去，想切出来都切不了），在服务恢复后我对现存的几个服务做比较分析，发现之前使用CNAME优选加速的提问箱整体速度要比公告板和分享盘要快很多，而后两者一个是通过CloudFlare Pages的默认CNAME，一个是直接点开小云朵加速，于是我决定花点时间将所有的服务都切换使用CNAME优选加速，在过程中碰到的些许问题在此记录。&lt;/p>
 &lt;h4 id="通用加速前提">通用加速前提
 &lt;/h4>&lt;p>前提就是要有两个域名，一个需要绑定在CloudFlare上，另一个可以放在其他类似腾讯云的平台，方便做分线路解析。以我自己为例，我绑定在CloudFlare上的域名是337845818.best，先在域名下的&lt;code>DNS &amp;gt; 记录&lt;/code>下新增一个用作回退源的解析，比如我设置如下：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">&lt;span class="nv">类型&lt;/span>&lt;span class="o">=&lt;/span>A
@@ -1619,7 +1619,7 @@ A：到DNSPOD检查一下是否有增加目标域名解析，比如自定义主�
 &lt;p>Q：自定义主机名提示&lt;code>The custom origin hostname you specified is a gray clouded DNS record. Please update the record to be proxied.&lt;/code>&lt;br>
 A:CloudFlare不支持没有代理的目标域名做自定义主机源，需要到CloudFlare的DNS解析中找到对应的域名把&lt;code>仅DNS&lt;/code>改成&lt;code>代理&lt;/code>。&lt;/p>
 &lt;p>Q：访问代理网站提示&lt;code>ERR_TOO_MANY_REDIRECTS&lt;/code>&lt;br>
-A：检查CloudFlare上域名的&lt;code>SSL/TLS &amp;gt; 概览&lt;/code>中SSL/TLS加密方式，确保为自动SSL/TLS（默认）或者完全模式。&lt;/p></description></item><item><title>自用的windows+archlinux双系统安装过程（在gpd win mini 2024上验证通过）</title><link>https://blog.tama.guru/record/dual-system-on-gpd-win-mini.html</link><pubDate>Tue, 11 Nov 2025 11:11:11 +0800</pubDate><guid>https://blog.tama.guru/record/dual-system-on-gpd-win-mini.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 自用的windows+archlinux双系统安装过程（在gpd win mini 2024上验证通过）" />&lt;p>如果是全新安装双系统，个人建议还是先安装linux部分再安装windows，因为这样可以直接调整efi分区大小，如果先安装windows系统就会出现efi分区只有100M的情况，对于动辄几十兆的linux内核来说属实是不够的，还需要进PE系统使用diskgeniues之类的工具重建efi，有可能会导致无法启动。&lt;/p>
+A：检查CloudFlare上域名的&lt;code>SSL/TLS &amp;gt; 概览&lt;/code>中SSL/TLS加密方式，确保为自动SSL/TLS（默认）或者完全模式。&lt;/p></description></item><item><title>自用的windows+archlinux双系统安装过程（在gpd win mini 2024上验证通过）</title><link>https://blog.shiroko.one/record/dual-system-on-gpd-win-mini.html</link><pubDate>Tue, 11 Nov 2025 11:11:11 +0800</pubDate><guid>https://blog.shiroko.one/record/dual-system-on-gpd-win-mini.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 自用的windows+archlinux双系统安装过程（在gpd win mini 2024上验证通过）" />&lt;p>如果是全新安装双系统，个人建议还是先安装linux部分再安装windows，因为这样可以直接调整efi分区大小，如果先安装windows系统就会出现efi分区只有100M的情况，对于动辄几十兆的linux内核来说属实是不够的，还需要进PE系统使用diskgeniues之类的工具重建efi，有可能会导致无法启动。&lt;/p>
 &lt;h4 id="archlinux安装">Archlinux安装
 &lt;/h4>&lt;p>首先是使用rufus刻录到U盘，直接使用默认的配置dd写入即可，如果使用ventoy的方式安装的话可能会出现找不到init导致安装无法进行。&lt;/p>
 &lt;h5 id="连接网络并同步时间">连接网络并同步时间
@@ -1782,7 +1782,7 @@ A：检查CloudFlare上域名的&lt;code>SSL/TLS &amp;gt; 概览&lt;/code>中SSL
 &lt;h6 id="注意amd-drtm-boot-driver驱动问题">注意AMD DRTM Boot Driver驱动问题
 &lt;/h6>&lt;p>未安装驱动中有一项（一般是最后一项）显示是未知设备的，详细信息中设备实例路径是&lt;code>ACPI\DRTM00001\0&lt;/code>，实际是叫&lt;code>AMD DRTM Boot Driver&lt;/code>的东西，如果使用AMD Chipset Drivers安装驱动会默认把这一项一起安装，千万要记得到设备管理器里面卸载这一项的驱动并且停用这个设备。&lt;br>
 这个驱动貌似和安全启动相关，但是无论我开启安全启动还是关闭安全启动，只要安装这个就会在下次重启无法进入系统，具体症状就是开机后使用Windows Boot Manager不能进入系统加载（就是转圈圈），然后黑屏自动重启，多次之后掉到自动修复但是修复提示失败；如果使用refind或者grub的启动项进去会提示&lt;code>0xc0000001&lt;/code>启动失败，具体原因目前我也找不到资料，所以建议是千万不要去动这个东西。一开始我还以为是系统问题，但是无论是官方的固件还是最新WIN11、LTSC都有复现，所以从更新的角度去考虑，我进PE用dism++把安装的驱动一项项排除发现只要把系统设备下的amddrtm.inf删掉问题就解决了，所以很明显就是这个&lt;code>AMD DRTM Boot Driver&lt;/code>的问题。&lt;br>
-所以在安装好系统后，一是停用设备，二是避免安装这个驱动。最好就是针对性的屏蔽这个设备的驱动安装，先在设备管理器里右键这个设备找到详细信息&amp;gt;类Guid，这是一个用{}包括起来的值，右键复制，然后到组策略的&lt;code>计算机配置&amp;gt;管理模版&amp;gt;系统&amp;gt;设备安装&amp;gt;设备安装限制&lt;/code>，找到&lt;code>阻止使用与下列设备安装程序类相匹配的驱动程序安装设备&lt;/code>，切换到已启用，并在下方的显示中把上面的类Guid复制进去并应用，之后应用即可，之后再安装这个设备驱动就会报错提示系统策略禁止安装。目前这么操作几天之后没有发现其他问题。&lt;/p></description></item><item><title>在GPD Win2上装Win11和archlinux双系统的那些事</title><link>https://blog.tama.guru/record/multi-system-on-win2.html</link><pubDate>Tue, 14 Oct 2025 11:09:11 +0800</pubDate><guid>https://blog.tama.guru/record/multi-system-on-win2.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 在GPD Win2上装Win11和archlinux双系统的那些事" />&lt;p>[TOC]&lt;/p>
+所以在安装好系统后，一是停用设备，二是避免安装这个驱动。最好就是针对性的屏蔽这个设备的驱动安装，先在设备管理器里右键这个设备找到详细信息&amp;gt;类Guid，这是一个用{}包括起来的值，右键复制，然后到组策略的&lt;code>计算机配置&amp;gt;管理模版&amp;gt;系统&amp;gt;设备安装&amp;gt;设备安装限制&lt;/code>，找到&lt;code>阻止使用与下列设备安装程序类相匹配的驱动程序安装设备&lt;/code>，切换到已启用，并在下方的显示中把上面的类Guid复制进去并应用，之后应用即可，之后再安装这个设备驱动就会报错提示系统策略禁止安装。目前这么操作几天之后没有发现其他问题。&lt;/p></description></item><item><title>在GPD Win2上装Win11和archlinux双系统的那些事</title><link>https://blog.shiroko.one/record/multi-system-on-win2.html</link><pubDate>Tue, 14 Oct 2025 11:09:11 +0800</pubDate><guid>https://blog.shiroko.one/record/multi-system-on-win2.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 在GPD Win2上装Win11和archlinux双系统的那些事" />&lt;p>[TOC]&lt;/p>
 &lt;h4 id="前言">前言
 &lt;/h4>&lt;p>我一直很想找个足够小且带屏幕、满足基本输入方式的X86设备，最早的时候是因为接触到诺基亚的N900，这玩意能够跑linux且自带侧滑键盘，是我理想的形态，但无奈的是硬件性能实在跟不上，且很多软件已经没有维护，最终也只能当个玩具。在这之后，我接触到Steamdeck、N305带屏小主机甚至是刷WIN10改运存的小米平板2，但每个都有不满意的地方，steamdeck屏幕不大但是整体体积很大，而且是为游戏设计的，操作对我来说有点别扭；带屏小主机算是一段时间内我带出门的主力设备，机身接口丰富且整体尺寸控制不错，但是缺少触屏之外的输入方式，也就是真要干活就得自带鼠标键盘；至于小米平板2，小是够小而且可以加装超薄的键盘皮套，但是atom的性能摆在那里，就只能当个玩具玩玩。所以在我发现win2屏幕只有6寸的时候是真的震惊了，而且是翻盖全功能键盘，cpu也是8100y而不是那一众atom，还能加装固态，唯一的问题就是价格离谱，去年前年刚看到的时候一个要千五千八，最近刚看已经降到千元出头，最后找到个九百多乱改过散热和电池导致有点鼓包的。&lt;/p>
 &lt;h4 id="上手">上手
@@ -1841,7 +1841,7 @@ A：检查CloudFlare上域名的&lt;code>SSL/TLS &amp;gt; 概览&lt;/code>中SSL
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">sudo rm -rf /etc/sddm.conf.d/ ~/.config/sddm/
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>然后重启SDDM服务：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">sudo systemctl restart sddm
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>如果发现SDDM界面变回初始主题但是能正常使用，那就说明原来的主题或者配置文件异常冲突了。&lt;/p></description></item><item><title>狼的小卖部 - 基于 Flask + Jinja2 的进销存与销售管理系统</title><link>https://blog.tama.guru/record/simple_sales_system.html</link><pubDate>Fri, 19 Sep 2025 15:09:11 +0800</pubDate><guid>https://blog.tama.guru/record/simple_sales_system.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的小卖部 - 基于 Flask + Jinja2 的进销存与销售管理系统" />&lt;p>[TOC]&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>如果发现SDDM界面变回初始主题但是能正常使用，那就说明原来的主题或者配置文件异常冲突了。&lt;/p></description></item><item><title>狼的小卖部 - 基于 Flask + Jinja2 的进销存与销售管理系统</title><link>https://blog.shiroko.one/record/simple_sales_system.html</link><pubDate>Fri, 19 Sep 2025 15:09:11 +0800</pubDate><guid>https://blog.shiroko.one/record/simple_sales_system.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的小卖部 - 基于 Flask + Jinja2 的进销存与销售管理系统" />&lt;p>[TOC]&lt;/p>
 &lt;h2 id="简介">简介
 &lt;/h2>&lt;p>我就是感觉这样一个东西应该会有，但是一直找不到，所以干脆自己写个&amp;hellip;一个使用Python的简约销售管理系统，支持商品、分类、库存、销售流水、用户权限、批量导入、统计报表、仪表盘等功能。适合小规模使用，数据支持sqlite或mysql存储，可能会在某些情况下有用处。
 项目地址：https://github.com/tamakyi/simple-sales-system&lt;/p>
@@ -1919,7 +1919,7 @@ A：检查CloudFlare上域名的&lt;code>SSL/TLS &amp;gt; 概览&lt;/code>中SSL
 &lt;h2 id="测试">测试
 &lt;/h2>&lt;ul>
 &lt;li>当前已在Debian12 + conda python 3.11 下测试通过。&lt;/li>
-&lt;/ul></description></item><item><title>使用Alpine linux在爱快中作为虚拟机运行Docker</title><link>https://blog.tama.guru/record/alpine_docker_on_ikuai.html</link><pubDate>Tue, 09 Sep 2025 15:09:11 +0800</pubDate><guid>https://blog.tama.guru/record/alpine_docker_on_ikuai.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 使用Alpine linux在爱快中作为虚拟机运行Docker" />&lt;p>[TOC]&lt;/p>
+&lt;/ul></description></item><item><title>使用Alpine linux在爱快中作为虚拟机运行Docker</title><link>https://blog.shiroko.one/record/alpine_docker_on_ikuai.html</link><pubDate>Tue, 09 Sep 2025 15:09:11 +0800</pubDate><guid>https://blog.shiroko.one/record/alpine_docker_on_ikuai.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 使用Alpine linux在爱快中作为虚拟机运行Docker" />&lt;p>[TOC]&lt;/p>
 &lt;h4 id="前言">前言
 &lt;/h4>&lt;p>  自从爱快添加Docker插件之后我有第一时间就安装，使用一段时间后感觉这玩意问题蛮多的，首先就是功能残废，系统提供的界面只能实现修改镜像源、配置存储位置这些基础功能（修改镜像源还是最近几个版本才添加，原来直连官方国内已经无法访问）；然后就是访问异常，我使用Chromium内核的浏览器（包括但不限于Chrome、Edge）访问Docker的管理页面，总是会莫名其妙的跳出来，每点一下就跳一次，拉个镜像配置完参数硬是要花我几分钟时间。而且Docker功能需要到云服务端去手动开启，一直搞不懂为什么要这样。&lt;br>
   但是现在多个路子，就是通过自带的虚拟机虚拟linux环境专门来跑docker，听说它自带的虚拟机也有一些问题，长期使用会影响到宿主系统的性能，但是我使用一段时间之后并没有感觉，日常使用占用CPU最多也就跑到40%，内存我限制了1G，感觉基本够用了。
@@ -2041,7 +2041,7 @@ A：检查CloudFlare上域名的&lt;code>SSL/TLS &amp;gt; 概览&lt;/code>中SSL
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">localhost:~# apk add shadow &lt;span class="c1">#因为alpine默认没有usermod，需要手动安装&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">localhost:~# usermod -aG docker alpine &lt;span class="c1">#alpine换成实际用户名&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">localhost:~# newgrp docker &lt;span class="c1">#重新登录用户，也可以直接注销会话再登录&lt;/span>
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>行程记录类软件分享 - 那些记录旅行和日常点点滴滴的小工具</title><link>https://blog.tama.guru/travel/travel-record-tools.html</link><pubDate>Mon, 25 Aug 2025 10:19:11 +0800</pubDate><guid>https://blog.tama.guru/travel/travel-record-tools.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 行程记录类软件分享 - 那些记录旅行和日常点点滴滴的小工具" />&lt;h4 id="前言">前言
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>行程记录类软件分享 - 那些记录旅行和日常点点滴滴的小工具</title><link>https://blog.shiroko.one/travel/travel-record-tools.html</link><pubDate>Mon, 25 Aug 2025 10:19:11 +0800</pubDate><guid>https://blog.shiroko.one/travel/travel-record-tools.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 行程记录类软件分享 - 那些记录旅行和日常点点滴滴的小工具" />&lt;h4 id="前言">前言
 &lt;/h4>&lt;p>&lt;strong>注意：以下软件均在iOS环境下使用，如使用其他平台相同软件也可能有功能上的差异。&lt;/strong>
 其实我很久之前就想到处走走，就是感觉走完什么都没能留下，也许像之前那样每到一个地方到处拍拍照回来的时候记下笔记写到博客里是个好办法，但基本都是对着照片回想，很容易疏忽一些琐碎的事情，所以我很需要一个软件来辅助记录行程。&lt;br>
 对于软件的功能要求，主要有以下几点：&lt;/p>
@@ -2112,7 +2112,7 @@ rond可以直接在国区购买，日常价就是128，我等了很久都没降�
 &lt;li>交通方式识别问题，我默认的交通方式是电动车，走路的时候能正常识别，但是我坐个时速350的高铁你也识别做电动车我感觉很难绷。&lt;/li>
 &lt;li>地图显示问题，有时候定位不准需要手动选择点，但是我感觉这个地图的交互模式很奇怪，而且有部分店铺是找不到的，最后只能凭借记忆手动标记，不是很友好。&lt;/li>
 &lt;li>导出时间轴分享的时候每次都分享出两张一样的图片，莫名其妙的。&lt;/li>
-&lt;/ul></description></item><item><title>[好软推荐] Cloudpaste-开源在线文本/文件分享平台</title><link>https://blog.tama.guru/record/cloudpaste.html</link><pubDate>Fri, 18 Jul 2025 10:21:11 +0800</pubDate><guid>https://blog.tama.guru/record/cloudpaste.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post [好软推荐] Cloudpaste-开源在线文本/文件分享平台" />&lt;p>之前看到有人推荐了&lt;a class="link" href="https://github.com/ling-drag0n/CloudPaste" target="_blank" rel="noopener"
+&lt;/ul></description></item><item><title>[好软推荐] Cloudpaste-开源在线文本/文件分享平台</title><link>https://blog.shiroko.one/record/cloudpaste.html</link><pubDate>Fri, 18 Jul 2025 10:21:11 +0800</pubDate><guid>https://blog.shiroko.one/record/cloudpaste.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post [好软推荐] Cloudpaste-开源在线文本/文件分享平台" />&lt;p>之前看到有人推荐了&lt;a class="link" href="https://github.com/ling-drag0n/CloudPaste" target="_blank" rel="noopener"
 >cloudpaste&lt;/a>这个项目，主要作用是能够提供简单的文本及文件分享服务，前后端部分使用GitHub Action+Cloudflare Worker，存储桶部分使用Cloudflare R2等免费服务，即可实现免费使用。除了在国内因为众所周知的原因Worker域名无法访问，需要自行配置域名。&lt;/p>
 &lt;p>前后端配置基本可以直接参照项目内文档：&lt;/p>
 &lt;h5 id="github-仓库fork和后端配置">GitHub 仓库fork和后端配置
@@ -2162,15 +2162,15 @@ D1和R2都有免费额度，可以大胆使用。&lt;/p>
 &lt;/h6>&lt;p>我以七牛云作为兼容S3标准的代表，在七牛云的对象存储中选择空间管理-新建空间，存储空间名称和R2中存储桶名称意义一致，我填写的是&lt;code>cloudpaste-qiniu&lt;/code>，存储区域选择国外任意地点（选择国内需要实名），我选择北美-洛杉矶，访问控制选择为私有。还需要配置CORS规则，点进&lt;code>cloudpaste-qiniu&lt;/code>这个桶的&lt;code>空间设置&lt;/code>，&lt;code>跨域设置&lt;/code>内&lt;code>新增规则&lt;/code>，&lt;code>来源&lt;/code>填写我们的&lt;code>前端域名https://frontend.tama.guru&lt;/code>，&lt;code>允许 Methods&lt;/code>我全勾选了，然后保存。
 七牛云并没有针对存储桶有单独的API密钥，需要到&lt;code>个人中心&lt;/code>中的&lt;code>密钥管理&lt;/code>，打开&lt;code>密钥访问权限&lt;/code>，并新增一组AccessKey/SecretKey，保存好这组AK和SK。
 回到网站后台，操作和前面一样，只不过提供商类型要选择其他S3兼容服务，端点URL为：&lt;code>http://存储空间名称.s3.存储区域名称.qiniucs.com&lt;/code>，根据上述配置我这里对应的是&lt;code>http://cloudpaste-qiniu.s3.us-north-1.qiniucs.com&lt;/code>，访问密钥即前面的AK，秘密访问密钥即SK，保存即可，其他参照R2的添加步骤即可。
-需要注意的是，七牛云的免费套餐只支持http。&lt;/p></description></item><item><title>成功考取业余无线电B证</title><link>https://blog.tama.guru/record/ham-rank-b.html</link><pubDate>Wed, 02 Jul 2025 16:08:54 +0800</pubDate><guid>https://blog.tama.guru/record/ham-rank-b.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 成功考取业余无线电B证" />&lt;p>去年6月的时候看到市里有这个考试，当时也经常刷到网上经常有人晒无线电通联的相关消息，觉得超酷的，买了个欧迅UV9DP，并在考试后一个月成功拿到执照。小地方也不愧是小地方，在后来这段时间里我经常拿不是很合法的设备全频段扫描，基本上除了业务波段之外就都是杂音，还买了拉伸天线、八木天线，一年到头也没碰到过人（就算有也只有偷听铁路联控和FM广播的时候），后来调查了下市里是没有中继台的，周围又都是山，要么跑到山顶上，不然通讯范围基本被限制很死。还印了点QSL卡片，看这样子怕是这辈子都发不出去。&lt;br>&lt;/p>
+需要注意的是，七牛云的免费套餐只支持http。&lt;/p></description></item><item><title>成功考取业余无线电B证</title><link>https://blog.shiroko.one/record/ham-rank-b.html</link><pubDate>Wed, 02 Jul 2025 16:08:54 +0800</pubDate><guid>https://blog.shiroko.one/record/ham-rank-b.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 成功考取业余无线电B证" />&lt;p>去年6月的时候看到市里有这个考试，当时也经常刷到网上经常有人晒无线电通联的相关消息，觉得超酷的，买了个欧迅UV9DP，并在考试后一个月成功拿到执照。小地方也不愧是小地方，在后来这段时间里我经常拿不是很合法的设备全频段扫描，基本上除了业务波段之外就都是杂音，还买了拉伸天线、八木天线，一年到头也没碰到过人（就算有也只有偷听铁路联控和FM广播的时候），后来调查了下市里是没有中继台的，周围又都是山，要么跑到山顶上，不然通讯范围基本被限制很死。还印了点QSL卡片，看这样子怕是这辈子都发不出去。&lt;br>&lt;/p>
 &lt;p>正好过一年，闲得没事的时候刷到二季度考试开始报名，而且智谱APP下线了在线考试功能，有人推测是要换题库了，而且往后会更难，赶紧进行一个报名。&lt;br>&lt;/p>
 &lt;p>B类的题目其实相当一部分在A类都见过，变化的地方主要是Q码简称变多了，并新增了一些物理学计算和电路判断的题目，我主要是靠前花几天时间用电脑刷题、看看大纲、总结规律，这次也顺利考过了。&lt;br>&lt;/p>
-&lt;p>接下来可以考虑整点大功率设备搞点远距离通联，毕竟小小手台功率摆在那里，希望今年能在某个时候CQ到活人吧。&lt;/p></description></item><item><title>再见了 TypeCho</title><link>https://blog.tama.guru/new-record/typecho.html</link><pubDate>Tue, 01 Jul 2025 21:46:00 +0800</pubDate><guid>https://blog.tama.guru/new-record/typecho.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 再见了 TypeCho" />&lt;p>在经历过wordpress、zblog等一系列重型动态博客后，我切换到typecho并持续使用了很长一段时间。
+&lt;p>接下来可以考虑整点大功率设备搞点远距离通联，毕竟小小手台功率摆在那里，希望今年能在某个时候CQ到活人吧。&lt;/p></description></item><item><title>再见了 TypeCho</title><link>https://blog.shiroko.one/new-record/typecho.html</link><pubDate>Tue, 01 Jul 2025 21:46:00 +0800</pubDate><guid>https://blog.shiroko.one/new-record/typecho.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 再见了 TypeCho" />&lt;p>在经历过wordpress、zblog等一系列重型动态博客后，我切换到typecho并持续使用了很长一段时间。
 typecho很好，它很轻量，超棒的插件和主题到处都是，我甚至入正了handsome主题。&lt;br>
 但是，typecho更新实在太慢，属于是没有重大BUG几年不见更新一次那种，在我升级到php8.x之后经常冒出莫名其妙的错误，再加上驱动typecho需要nginx+php+mysql环境，对我的小鸡来说负担太重了，而且网站的访问量并不大，没必要占用这么大服务器资源，如果只是为了时不时写点东西，那还不如用静态博客好了。&lt;br>
 hexo用过一段时间，现在的导航页就是基于hexo搭建的，这次尝试一下hugo。&lt;br>
 总而言之，文章基本都迁移过来了，剩下的评论再看看怎么导入waline，就基本完成了迁移工作。&lt;br>
-也许以后不会再见，还是谢谢你两年的陪伴。&lt;/p></description></item><item><title>[好软推荐] 盖世游戏-意外好用的windows游戏模拟器</title><link>https://blog.tama.guru/record/gamehub.html</link><pubDate>Wed, 07 May 2025 00:26:00 +0800</pubDate><guid>https://blog.tama.guru/record/gamehub.html</guid><description>&lt;img src="https://r2.337845818.best/tamabox/2025/07/02/686410ca3aae0.png" alt="Featured image of post [好软推荐] 盖世游戏-意外好用的windows游戏模拟器" />&lt;p>20260626更新：还真上线配置共享了，目前尝试了下8e5大部分旮旯给木都能运行。&lt;br>
+也许以后不会再见，还是谢谢你两年的陪伴。&lt;/p></description></item><item><title>[好软推荐] 盖世游戏-意外好用的windows游戏模拟器</title><link>https://blog.shiroko.one/record/gamehub.html</link><pubDate>Wed, 07 May 2025 00:26:00 +0800</pubDate><guid>https://blog.shiroko.one/record/gamehub.html</guid><description>&lt;img src="https://r2.337845818.best/tamabox/2025/07/02/686410ca3aae0.png" alt="Featured image of post [好软推荐] 盖世游戏-意外好用的windows游戏模拟器" />&lt;p>20260626更新：还真上线配置共享了，目前尝试了下8e5大部分旮旯给木都能运行。&lt;br>
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://cloudpaste.0c99c40b475a65b393abaca3ca91731b.r2.cloudflarestorage.com/de6eec56729af82d3422742b3859f119.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;amp;X-Amz-Credential=b63a8e64f5981e223ca1fe95c25d4dcd%2F20260626%2Fapac%2Fs3%2Faws4_request&amp;amp;X-Amz-Date=20260626T070528Z&amp;amp;X-Amz-Expires=3600&amp;amp;X-Amz-Signature=be1349aa79f6ac10d42a9266fab7bccb4242aaeadbc8a112f6fbeceae3e7c02f&amp;amp;X-Amz-SignedHeaders=host&amp;amp;response-content-disposition=attachment%3B%20filename%3D%22de6eec56729af82d3422742b3859f119.jpg%22&amp;amp;response-content-type=image%2Fjpeg&amp;amp;x-id=GetObject">
 &lt;img src="https://cloudpaste.0c99c40b475a65b393abaca3ca91731b.r2.cloudflarestorage.com/de6eec56729af82d3422742b3859f119.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;amp;X-Amz-Credential=b63a8e64f5981e223ca1fe95c25d4dcd%2F20260626%2Fapac%2Fs3%2Faws4_request&amp;amp;X-Amz-Date=20260626T070528Z&amp;amp;X-Amz-Expires=3600&amp;amp;X-Amz-Signature=be1349aa79f6ac10d42a9266fab7bccb4242aaeadbc8a112f6fbeceae3e7c02f&amp;amp;X-Amz-SignedHeaders=host&amp;amp;response-content-disposition=attachment%3B%20filename%3D%22de6eec56729af82d3422742b3859f119.jpg%22&amp;amp;response-content-type=image%2Fjpeg&amp;amp;x-id=GetObject" alt="配置分享" />
@@ -2313,7 +2313,7 @@ alt="你的眼眸命中我心头"
 &lt;li>需要注册才能使用（关键也没什么需要注册才能用的地方），有精神洁癖估计受不了&lt;/li>
 &lt;li>按国内软件的尿性保不齐啥时候就需要开始收费了&lt;/li>
 &lt;li>烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫&lt;/li>
-&lt;/ul></description></item><item><title>关于AcFun礼物统计网页的说明</title><link>https://blog.tama.guru/record/acfun-gift-count.html</link><pubDate>Sun, 04 May 2025 04:11:00 +0800</pubDate><guid>https://blog.tama.guru/record/acfun-gift-count.html</guid><description>&lt;p>服务地址：&lt;a class="link" href="http://acfun.tama.guru/acfun-tools/acfun-gift.html" target="_blank" rel="noopener"
+&lt;/ul></description></item><item><title>关于AcFun礼物统计网页的说明</title><link>https://blog.shiroko.one/record/acfun-gift-count.html</link><pubDate>Sun, 04 May 2025 04:11:00 +0800</pubDate><guid>https://blog.shiroko.one/record/acfun-gift-count.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 关于AcFun礼物统计网页的说明" />&lt;p>服务地址：&lt;a class="link" href="http://acfun.tama.guru/acfun-tools/acfun-gift.html" target="_blank" rel="noopener"
 >AcFun礼物统计&lt;/a>&lt;/p>
 &lt;p>注意！！！网站不需要你提供账号密码或cookie等隐私信息，网站也不存储用户提供的任何信息，请做好个人隐私保护！！！&lt;/p>
 &lt;h4 id="前言">前言
@@ -2404,7 +2404,7 @@ alt="你的眼眸命中我心头"
 &lt;td style="text-align: center">0.60&lt;/td>
 &lt;/tr>
 &lt;/tbody>
-&lt;/table></description></item><item><title>如何避免大数字自动安装大数字看图(360AlbumViewer)</title><link>https://blog.tama.guru/record/anti-360albumviewer.html</link><pubDate>Fri, 25 Apr 2025 14:52:00 +0800</pubDate><guid>https://blog.tama.guru/record/anti-360albumviewer.html</guid><description>&lt;p>单位电脑上强制要使用大数字，自从某数字推出了极速版，相比起原版的臃肿倒是简洁了不少，把一些选项关掉后还真就老老实实干活基本上没出现过什么问题。但是从上个月开始，右键菜单就多了个&amp;quot;360看图&amp;quot;的选项，可真是恶心人。而且这玩意不会出现在开始菜单里面，需要到控制面板里面找出来卸载掉，问题是卸载了下次不知道啥时候就会突然冒出来（至今我也没找到到底是点了什么地方导致的），只能先按照对付其他流氓软件的方法处理了。&lt;/p>
+&lt;/table></description></item><item><title>如何避免大数字自动安装大数字看图(360AlbumViewer)</title><link>https://blog.shiroko.one/record/anti-360albumviewer.html</link><pubDate>Fri, 25 Apr 2025 14:52:00 +0800</pubDate><guid>https://blog.shiroko.one/record/anti-360albumviewer.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 如何避免大数字自动安装大数字看图(360AlbumViewer)" />&lt;p>单位电脑上强制要使用大数字，自从某数字推出了极速版，相比起原版的臃肿倒是简洁了不少，把一些选项关掉后还真就老老实实干活基本上没出现过什么问题。但是从上个月开始，右键菜单就多了个&amp;quot;360看图&amp;quot;的选项，可真是恶心人。而且这玩意不会出现在开始菜单里面，需要到控制面板里面找出来卸载掉，问题是卸载了下次不知道啥时候就会突然冒出来（至今我也没找到到底是点了什么地方导致的），只能先按照对付其他流氓软件的方法处理了。&lt;/p>
 &lt;p>软件的安装目录位于&lt;code>C:\Program Files (x86)\360AlbumViewer&lt;/code>，使用控制面板卸载该软件后会残留一个垃圾文件，卸载完后软件是无法直接删除这个文件夹的，会显示被占用，需要手动重启（普通模式或者安全模式都可以）后会自动删除。&lt;/p>
 &lt;p>然后我们需要在原位置下新建一个&lt;code>360AlbumViewer&lt;/code>文件夹，右键属性切换安全选项卡，点击高级，把所有者修改为你当前的用户名（找不到就点高级-立即查找），把文件夹及其继承全部修改掉再应用确认。此时安全选项卡下得组或用户名应该只剩下当前用户名这一个选项，点击编辑，把所有权限给拒绝掉，然后保存，现在这个文件夹的读写权限就都没了。&lt;/p>
 &lt;p>目前还没死灰复燃，如果有情况再更新。&lt;/p>
@@ -2441,7 +2441,7 @@ alt="你的眼眸命中我心头"
 &lt;li>实验室-AI大会员-&lt;code>在浏览器工具栏显示“360AI大会员”按钮&lt;/code>，后台加速-&lt;code>关闭浏览器后，后台最少进程运行，实现加速启动浏览器&lt;/code>。&lt;/li>
 &lt;/ol>
 &lt;/li>
-&lt;/ul></description></item><item><title>搭建自己的轨迹记录程序 Traccar</title><link>https://blog.tama.guru/record/traccar.html</link><pubDate>Sun, 20 Apr 2025 05:57:00 +0800</pubDate><guid>https://blog.tama.guru/record/traccar.html</guid><description>&lt;p>今天外出玩耍的时候突发奇想我能不能每天记录一下自己每天的生活轨迹，百度了下已经有很多成熟的应用了，但是这种比较私密的数据要发送到别人的服务器上说实话我是不太想的，然后去github上找了下，发现了好几个方案，都尝试了一遍，主要是&lt;a class="link" href="https://github.com/cctyl/TrackRecord" target="_blank" rel="noopener"
+&lt;/ul></description></item><item><title>搭建自己的轨迹记录程序 Traccar</title><link>https://blog.shiroko.one/record/traccar.html</link><pubDate>Sun, 20 Apr 2025 05:57:00 +0800</pubDate><guid>https://blog.shiroko.one/record/traccar.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 搭建自己的轨迹记录程序 Traccar" />&lt;p>今天外出玩耍的时候突发奇想我能不能每天记录一下自己每天的生活轨迹，百度了下已经有很多成熟的应用了，但是这种比较私密的数据要发送到别人的服务器上说实话我是不太想的，然后去github上找了下，发现了好几个方案，都尝试了一遍，主要是&lt;a class="link" href="https://github.com/cctyl/TrackRecord" target="_blank" rel="noopener"
 >https://github.com/cctyl/TrackRecord&lt;/a>，搭完发现太简陋了，不适合我，其他几个更是已经几年没更新了，最后尝试了下traccar，感觉算是比较成熟的方案，也符合我的需求。&lt;/p>
 &lt;h4 id="正常安装">正常安装
 &lt;/h4>&lt;p>其官网位于：&lt;a class="link" href="https://www.traccar.org/" target="_blank" rel="noopener"
@@ -2512,7 +2512,7 @@ alt="你的眼眸命中我心头"
 &lt;/h5>&lt;p>如果要暴露在公网上，建议还是添加个2FA保护登录信息，具体操作是在设置的服务器选项下的属性，点击添加，属性选择启用一次性密码，然后确认添加，在出现的启用一次性密码复选框上打勾，此时到设置的账户界面会多一行一次性密码密钥，点击里面有个刷新按钮，然后就弹出密钥了，把它复制到那些两步验证APP上保存即可，网页端也要记得点击保存。&lt;/p>
 &lt;h5 id="感想">感想
 &lt;/h5>&lt;p>这个东西整体基本符合我的要求，该有的功能都有了，配置里还有很多个性化玩法，也看到有好多人把这东西接入hass或者rednode，后面我也会研究研究。
-当然该吐槽的也要吐槽，基于JAVA的东西是真吃内存啊，光容器就吃掉了800M+的内存，mysql那边也盯着内存不放，还好树莓派买的4G版，不然真不敢玩。&lt;/p></description></item><item><title>[软件推荐]Next-terminal堡垒机</title><link>https://blog.tama.guru/record/next-terminal.html</link><pubDate>Mon, 14 Apr 2025 20:49:20 +0800</pubDate><guid>https://blog.tama.guru/record/next-terminal.html</guid><description>&lt;p>说说一直在用的这个堡垒机软件，官网是：&lt;a class="link" href="https://docs.next-terminal.typesafe.cn/" target="_blank" rel="noopener"
+当然该吐槽的也要吐槽，基于JAVA的东西是真吃内存啊，光容器就吃掉了800M+的内存，mysql那边也盯着内存不放，还好树莓派买的4G版，不然真不敢玩。&lt;/p></description></item><item><title>[软件推荐]Next-terminal堡垒机</title><link>https://blog.shiroko.one/record/next-terminal.html</link><pubDate>Mon, 14 Apr 2025 20:49:20 +0800</pubDate><guid>https://blog.shiroko.one/record/next-terminal.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [软件推荐]Next-terminal堡垒机" />&lt;p>说说一直在用的这个堡垒机软件，官网是：&lt;a class="link" href="https://docs.next-terminal.typesafe.cn/" target="_blank" rel="noopener"
 >https://docs.next-terminal.typesafe.cn/&lt;/a>，提供了开源和付费两个版本，开源版本完全够用，但是在此基础上有更高需求的可以考虑专业版，之前我都是白嫖，但今天我看了下单用户专业版永久限时只要177，马上就买了。
 先上点图：
 &lt;div class="post-img-view">
@@ -2566,7 +2566,7 @@ alt="资产管理"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> - hostname: 127.0.0.1
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> port: &lt;span class="m">4822&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> weight: &lt;span class="m">1&lt;/span>
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>主要就是根据数据库的类型修改type，然后把对应的注释删掉，填写信息就行了，&lt;code>guacd&lt;/code>这里需要把&lt;code>hostname&lt;/code>修改一下，原来的内容是&lt;code>guacd&lt;/code>，手动改成&lt;code>127.0.0.1&lt;/code>，不然后面RDP跑不起来。&lt;/p></description></item><item><title>使用tinystatus构建一个轻量化的状态监测站</title><link>https://blog.tama.guru/record/tinystatus.html</link><pubDate>Sat, 29 Mar 2025 12:26:33 +0800</pubDate><guid>https://blog.tama.guru/record/tinystatus.html</guid><description>&lt;p>本站之前基本上都是使用site-status+UptimeRobot这样的监控方案，算是常用且成熟的一种方式了，界面也美观，但问题是，它太大了，几个js+css轻松干到500k。放在本地占用带宽是个问题，放在oss上如果被无聊的人拿来做坏事也不是很好玩，于是还是要从源头解决，换用一个更小的方案，即目前的tinystatus方案。&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>主要就是根据数据库的类型修改type，然后把对应的注释删掉，填写信息就行了，&lt;code>guacd&lt;/code>这里需要把&lt;code>hostname&lt;/code>修改一下，原来的内容是&lt;code>guacd&lt;/code>，手动改成&lt;code>127.0.0.1&lt;/code>，不然后面RDP跑不起来。&lt;/p></description></item><item><title>使用tinystatus构建一个轻量化的状态监测站</title><link>https://blog.shiroko.one/record/tinystatus.html</link><pubDate>Sat, 29 Mar 2025 12:26:33 +0800</pubDate><guid>https://blog.shiroko.one/record/tinystatus.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 使用tinystatus构建一个轻量化的状态监测站" />&lt;p>本站之前基本上都是使用site-status+UptimeRobot这样的监控方案，算是常用且成熟的一种方式了，界面也美观，但问题是，它太大了，几个js+css轻松干到500k。放在本地占用带宽是个问题，放在oss上如果被无聊的人拿来做坏事也不是很好玩，于是还是要从源头解决，换用一个更小的方案，即目前的tinystatus方案。&lt;/p>
 &lt;p>官方提供的demo:&lt;a class="link" href="https://lab.bdro.fr/tinystatus/" target="_blank" rel="noopener"
 >here&lt;/a>&lt;/p>
 &lt;p>tinystatus的构成包括三个文件：&lt;code>tinystatus&lt;/code>、&lt;code>checks.csv&lt;/code>、&lt;code>incidents.txt&lt;/code>。&lt;/p>
@@ -2740,7 +2740,7 @@ alt="资产管理"
 &lt;p>需要注意的是nc命令可能不是默认安装的，需要手工安装&lt;code>netcat&lt;/code>才能正常运行。&lt;/p>
 &lt;p>最后可以通过crontab来定时执行，实现自动刷新：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">10　　*　　*　　*　　*　　&lt;span class="nv">$tinystatus目录&lt;/span>/tinystatus &amp;gt; $网页目录/index.html
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>又或者可以直接整合进脚本里。&lt;/p></description></item><item><title>使用vercel+neon方案搭建无需服务器的umami统计服务</title><link>https://blog.tama.guru/record/umami.html</link><pubDate>Wed, 26 Mar 2025 12:23:06 +0800</pubDate><guid>https://blog.tama.guru/record/umami.html</guid><description>&lt;h5 id="为什么要用umami">为什么要用umami
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>又或者可以直接整合进脚本里。&lt;/p></description></item><item><title>使用vercel+neon方案搭建无需服务器的umami统计服务</title><link>https://blog.shiroko.one/record/umami.html</link><pubDate>Wed, 26 Mar 2025 12:23:06 +0800</pubDate><guid>https://blog.shiroko.one/record/umami.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 使用vercel+neon方案搭建无需服务器的umami统计服务" />&lt;h5 id="为什么要用umami">为什么要用umami
 &lt;/h5>&lt;p>在此之前，本站及相关网站服务需要用到统计的地方，都用的是自建的matomo，这是个非常强大的网页统计服务，强大到有些臃肿，这次大搬家我就在想，我真的有必要耗费有限的服务器资源来实现到头来可能一次都用不到的功能吗？答案当然是不，经过一番对比，最终我决定换用ackee或者umami。这两个统计工具都支持无服务器部署，但我还是选择了umami。以下是umami和matomo的一些区别：&lt;/p>
 &lt;table>
 &lt;thead>
@@ -2831,7 +2831,7 @@ alt="资产管理"
 &lt;p>在网站页面点击添加网站，输入名称和域名，完成后点击域名的设置，在跟踪代码下可以找到那串script，放到网页的**&lt;/head>**之前即可。&lt;/p>
 &lt;p>完成之后刷新一下访问统计就出来了。&lt;/p>
 &lt;h5 id="感觉">感觉
-&lt;/h5>&lt;p>因为直接使用vercel的cdn，访问速度真的很快，而且也没有什么多余的东西。使用matomo的时候不知道是不是我的配置问题访问来源一直出不来，现在也能显示了。虽然没有独立app，直接使用网页访问也是非常顺滑的，而且他没有办法显示访客的具体机型、浏览器版本、系统版本等信息，比如matomo下会显示为&lt;code>Xiaomi 15, Chrome 117.xx.xx, Android 15&lt;/code>，umami就只有&lt;code>Android, Chrome&lt;/code>这种信息，对我来说意义不大。&lt;/p></description></item><item><title>使用fruity-pikvm实现在64位raspios上运行pikvm</title><link>https://blog.tama.guru/record/fruity-pikvm.html</link><pubDate>Sat, 08 Feb 2025 11:35:42 +0800</pubDate><guid>https://blog.tama.guru/record/fruity-pikvm.html</guid><description>&lt;p>我这个树莓派4买了好多年，基本上是吃灰的状态。因为自从我买了一套pikvm外设装上去之后，基本上就只能跑pikvm的那个魔改archlinux，我就是感觉各种别扭。一方面32位的arm系统并不能发挥PI4的性能，很多软件（包括一些容器）最低也需要aarch；另一方面，pikvm软件源在国内的访问速度简直就是一坨**，就算是挂了梯子都不一定能连的上，更不用说更新软件了。&lt;/p>
+&lt;/h5>&lt;p>因为直接使用vercel的cdn，访问速度真的很快，而且也没有什么多余的东西。使用matomo的时候不知道是不是我的配置问题访问来源一直出不来，现在也能显示了。虽然没有独立app，直接使用网页访问也是非常顺滑的，而且他没有办法显示访客的具体机型、浏览器版本、系统版本等信息，比如matomo下会显示为&lt;code>Xiaomi 15, Chrome 117.xx.xx, Android 15&lt;/code>，umami就只有&lt;code>Android, Chrome&lt;/code>这种信息，对我来说意义不大。&lt;/p></description></item><item><title>使用fruity-pikvm实现在64位raspios上运行pikvm</title><link>https://blog.shiroko.one/record/fruity-pikvm.html</link><pubDate>Sat, 08 Feb 2025 11:35:42 +0800</pubDate><guid>https://blog.shiroko.one/record/fruity-pikvm.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 使用fruity-pikvm实现在64位raspios上运行pikvm" />&lt;p>我这个树莓派4买了好多年，基本上是吃灰的状态。因为自从我买了一套pikvm外设装上去之后，基本上就只能跑pikvm的那个魔改archlinux，我就是感觉各种别扭。一方面32位的arm系统并不能发挥PI4的性能，很多软件（包括一些容器）最低也需要aarch；另一方面，pikvm软件源在国内的访问速度简直就是一坨**，就算是挂了梯子都不一定能连的上，更不用说更新软件了。&lt;/p>
 &lt;p>今天偶然发现fruity-pikvm这个项目（https://github.com/jacobbar/fruity-pikvm），看介绍能够&amp;quot;将 PiKVM 安装移植到其他 SBC，如 OrangePi、BananaPi、MangoPi 等。且已在已在 OrangePi Zero 2 上进行了测试，目前，此脚本支持架构 &lt;strong>arm64/aarch64&lt;/strong> 和 armhf/armv7l，并且应该适用于任何基于 Debian 的发行版，例如 Ubuntu、&lt;strong>Debian&lt;/strong>、Armbian 等&amp;hellip;&amp;hellip;&amp;quot;&lt;/p>
 &lt;p>哦？&lt;/p>
 &lt;p>我直接跑回家下了坨2024-11-19的raspios刷上去，配置完环境之后直接按照步骤执行fruity-pikvm安装:&lt;/p>
@@ -3041,7 +3041,7 @@ alt="资产管理"
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s1">2月 07 17:13:30 akarinbot kvmd[7433]: kvmd.apps.kvmd.streamer INFO --- =&amp;gt; -- INFO [1037.206 http] -- Starting HTTP eventloop ...
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s1">2月 07 17:13:31 akarinbot kvmd[7433]: aiohttp.access INFO --- [admin (token) / -] &amp;#39;&lt;/span>GET /auth/check HTTP/1.0&lt;span class="s1">&amp;#39; =&amp;gt; 200; size=194 --- referer=&amp;#39;&lt;/span>https://*.*.*.*/kvm/&lt;span class="s1">&amp;#39;; user_agent=&amp;#39;&lt;/span>Mozilla/5.0 &lt;span class="o">(&lt;/span>Linux&lt;span class="p">;&lt;/span> Android 10&lt;span class="p">;&lt;/span> K&lt;span class="o">)&lt;/span> AppleWebKit/537&amp;gt;
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">2月 &lt;span class="m">07&lt;/span> 17:13:31 akarinbot kvmd&lt;span class="o">[&lt;/span>7433&lt;span class="o">]&lt;/span>: kvmd.apps.kvmd.streamer INFO --- &lt;span class="o">=&lt;/span>&amp;gt; -- INFO &lt;span class="o">[&lt;/span>1038.367 http&lt;span class="o">]&lt;/span> -- HTTP: NEW client &lt;span class="o">(&lt;/span>&lt;span class="nv">now&lt;/span>&lt;span class="o">=&lt;/span>1&lt;span class="o">)&lt;/span>: &lt;span class="o">[&lt;/span>100.74.203.35&lt;span class="o">]&lt;/span>:0, &lt;span class="nv">id&lt;/span>&lt;span class="o">=&lt;/span>bad9da595991fbbf
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>基本上正常了，但还有一个&lt;code>Can't access device: No such file or directory&lt;/code>，总之先保证能跑起来了，真是心累。&lt;/p></description></item><item><title>梅林固件实现断网自动重启</title><link>https://blog.tama.guru/script/merlin-autoreboot.html</link><pubDate>Fri, 07 Feb 2025 12:15:09 +0800</pubDate><guid>https://blog.tama.guru/script/merlin-autoreboot.html</guid><description>&lt;p>本脚本主要针对梅林固件部分版本偶发的断网问题，实现自动重启以尝试解决该问题。&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>基本上正常了，但还有一个&lt;code>Can't access device: No such file or directory&lt;/code>，总之先保证能跑起来了，真是心累。&lt;/p></description></item><item><title>梅林固件实现断网自动重启</title><link>https://blog.shiroko.one/script/merlin-autoreboot.html</link><pubDate>Fri, 07 Feb 2025 12:15:09 +0800</pubDate><guid>https://blog.shiroko.one/script/merlin-autoreboot.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 梅林固件实现断网自动重启" />&lt;p>本脚本主要针对梅林固件部分版本偶发的断网问题，实现自动重启以尝试解决该问题。&lt;/p>
 &lt;h4 id="前置条件">前置条件：
 &lt;/h4>&lt;p>开启JFFS和软件中心。&lt;/p>
 &lt;p>开启SSH登录。&lt;/p>
@@ -3068,7 +3068,7 @@ alt="资产管理"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> sleep &lt;span class="m">60&lt;/span> &lt;span class="c1">#下次执行时间间隔&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="k">done&lt;/span>
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h4 id="注意事项">注意事项：
-&lt;/h4>&lt;p>实际写入时应把中文注释删掉。&lt;/p></description></item><item><title>狼的日记本 上线了</title><link>https://blog.tama.guru/record/dairy.html</link><pubDate>Mon, 30 Dec 2024 22:29:00 +0800</pubDate><guid>https://blog.tama.guru/record/dairy.html</guid><description>&lt;p>
+&lt;/h4>&lt;p>实际写入时应把中文注释删掉。&lt;/p></description></item><item><title>狼的日记本 上线了</title><link>https://blog.shiroko.one/record/dairy.html</link><pubDate>Mon, 30 Dec 2024 22:29:00 +0800</pubDate><guid>https://blog.shiroko.one/record/dairy.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 狼的日记本 上线了" />&lt;p>
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/12/30/6772ae9f88f02.png">
 &lt;img src="https://r2.337845818.best/oss-to-r2/2024/12/30/6772ae9f88f02.png" alt="主界面" />
@@ -3209,7 +3209,7 @@ alt="经期记录"
 &lt;ol>
 &lt;li>后台总会有奇奇怪怪的报错，这个后续再研究&lt;/li>
 &lt;li>支持上传头像，但是只支持七牛云，而七牛云不备案域名是没办法开启HTTPS的，而且临时域名会在30天后过期，对于常年全站HTTPS的站长真的折磨。&lt;/li>
-&lt;/ol></description></item><item><title>鸿蒙Next居然兼容安卓了？</title><link>https://blog.tama.guru/record/android-on-harmony.html</link><pubDate>Tue, 03 Dec 2024 23:03:56 +0800</pubDate><guid>https://blog.tama.guru/record/android-on-harmony.html</guid><description>&lt;p>昨天，有消息称Next的应用商店上架了出境易，用过华子的都知道这玩意可以用过某些&lt;del>不可告人&lt;/del>的方式来实现对某些国外应用的安装和使用，所以这次上架就有意思了,因为这上面的几乎所有应用目前基本上不会为Next做适配，那就说明它会通过某种方法来兼容安卓应用来实现运行如上应用的能力。&lt;/p>
+&lt;/ol></description></item><item><title>鸿蒙Next居然兼容安卓了？</title><link>https://blog.shiroko.one/record/android-on-harmony.html</link><pubDate>Tue, 03 Dec 2024 23:03:56 +0800</pubDate><guid>https://blog.shiroko.one/record/android-on-harmony.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 鸿蒙Next居然兼容安卓了？" />&lt;p>昨天，有消息称Next的应用商店上架了出境易，用过华子的都知道这玩意可以用过某些&lt;del>不可告人&lt;/del>的方式来实现对某些国外应用的安装和使用，所以这次上架就有意思了,因为这上面的几乎所有应用目前基本上不会为Next做适配，那就说明它会通过某种方法来兼容安卓应用来实现运行如上应用的能力。&lt;/p>
 &lt;h4 id="出境易">出境易
 &lt;/h4>&lt;p>安装过程就不介绍了，首次运行的时候需要下载将近600M的数据并且重启系统，一开始我也以为是个虚拟机，但后面tg上有人放出一张截图，疑似是通过lxc来跑安卓容器实现的。
 &lt;div class="post-img-view">
@@ -3294,7 +3294,7 @@ alt="ehviewer"
 &lt;li>别扭。总感觉后台多了个容器，耗电会有所增加。而且每次切到后台再切回去有大概率应用会重启，后台驻留能力超弱&amp;hellip;&lt;/li>
 &lt;li>BUG多。目前我碰到的问题包括但不限于：Edge切换页面时的短暂黑屏、视频类应用顶部的大白边、无法调用系统相册（即使授权了）等。&lt;/li>
 &lt;li>搞不来涩涩。&lt;/li>
-&lt;/ul></description></item><item><title>3D打印初体验 - 拓竹P1SC</title><link>https://blog.tama.guru/record/p1sc.html</link><pubDate>Mon, 28 Oct 2024 17:53:30 +0800</pubDate><guid>https://blog.tama.guru/record/p1sc.html</guid><description>&lt;h4 id="前言">前言
+&lt;/ul></description></item><item><title>3D打印初体验 - 拓竹P1SC</title><link>https://blog.shiroko.one/record/p1sc.html</link><pubDate>Mon, 28 Oct 2024 17:53:30 +0800</pubDate><guid>https://blog.shiroko.one/record/p1sc.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 3D打印初体验 - 拓竹P1SC" />&lt;h4 id="前言">前言
 &lt;/h4>&lt;p>其实想买个打印机好久了，但一直没下定决心，一方面是现实里事务繁忙，无心去细细了解，另一方面则是这类东西价格都挺高的，动不动大几千。虽然某鱼上几百块的DIY打印机倒是很多，我是不想初体验就花大量时间去调这调那，影响体验。于是在今年双十一前夕某天在对照了猫狗多三个平台之后，以4199的价格购入拓竹P1SC。（其实开始是想直接买A1的，然后感觉买都买了为什么不彩打，就去看了A1SC，又看到A1SC是开放式结构，打印某些耗材需要封箱，而且稳定性也不好，看着看着就看到P1SC去了&amp;hellip;而且事后刷贴吧发现有人在叠加政府补贴之后只需要三千六七就拿到了，那叫一个恨呐&amp;hellip;）&lt;/p>
 &lt;p>我写的地址是公司，所以一开始的时候看商品参数是说尺寸389x389x458mm，重量12.95kg的时候，还觉得不过如此，一个手推车轻轻松松拿回家，直到看到SF的收寄信息显示重量22kg，心凉了半截，难不成还打木箱？拿到货的时候本来计划是一个咩子拉回家，实际上放上去之后我根本没地方坐&amp;hellip;只能叫taxi拉回去。&lt;/p>
 &lt;h4 id="打印前准备">打印前准备
@@ -3364,7 +3364,7 @@ alt="ehviewer"
 &lt;td style="text-align: center">60%&lt;/td>
 &lt;/tr>
 &lt;/tbody>
-&lt;/table></description></item><item><title>[软件推荐]Windows下grep命令的替代品</title><link>https://blog.tama.guru/software/grep-on-windows.html</link><pubDate>Wed, 11 Sep 2024 21:51:00 +0800</pubDate><guid>https://blog.tama.guru/software/grep-on-windows.html</guid><description>&lt;p>grep 命令全名 &lt;strong>global regular expression print&lt;/strong>（全局正则表达式打印），可以搜索一个或多个（输入）文件，以查找与「给定模式」相匹配的行，并将每个匹配行写入标准输出，这在Linux下是一个非常常用的命令。无论是筛选文件还是命令输出，基本上都是一个grep搞定。&lt;/p>
+&lt;/table></description></item><item><title>[软件推荐]Windows下grep命令的替代品</title><link>https://blog.shiroko.one/software/grep-on-windows.html</link><pubDate>Wed, 11 Sep 2024 21:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/grep-on-windows.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post [软件推荐]Windows下grep命令的替代品" />&lt;p>grep 命令全名 &lt;strong>global regular expression print&lt;/strong>（全局正则表达式打印），可以搜索一个或多个（输入）文件，以查找与「给定模式」相匹配的行，并将每个匹配行写入标准输出，这在Linux下是一个非常常用的命令。无论是筛选文件还是命令输出，基本上都是一个grep搞定。&lt;/p>
 &lt;p>但是Windows下就没有这么好用的东西（至少自带程序里面没有），只能通过装第三方软件实现，以下推荐几个我在使用的替代品：&lt;/p>
 &lt;h4 id="gnu-grep">GNU Grep
 &lt;/h4>&lt;h5 id="官网">官网
@@ -3508,7 +3508,7 @@ alt="git-scm"
 &lt;h5 id="优点-2">优点
 &lt;/h5>&lt;p>最真实的linux终端体验&lt;/p>
 &lt;h5 id="缺点-2">缺点
-&lt;/h5>&lt;p>&lt;del>如果只为了用grep的话有点为了这碗醋包饺子的感觉。&lt;/del>&lt;/p></description></item><item><title>r2的安全性配置（主要是缓存）</title><link>https://blog.tama.guru/post/r2_waf_rules.html.html</link><pubDate>Tue, 20 Aug 2024 02:36:00 +0800</pubDate><guid>https://blog.tama.guru/post/r2_waf_rules.html.html</guid><description>&lt;p>因为本站使用的R2资源比较少，整个桶不过50M，一个月下来B类访问量也不足4W，之前基本上没考虑过什么盗刷的问题，昨天在文章下面有用户提到他的资源访问量比较大，一天下来就有我的数量级了，这种情况下一不小心可能就有机会给Cloudflare打钱。之前本站大部分资源都是仍在OSS上的，从上个月开始访问速度就非常不正常，试着把东西都扔到R2上整体访问速度居然还提升了&amp;hellip;阿里云的防盗刷配置还是比较简单的，R2就没那么直观，可以从以下几个方面入手：&lt;/p>
+&lt;/h5>&lt;p>&lt;del>如果只为了用grep的话有点为了这碗醋包饺子的感觉。&lt;/del>&lt;/p></description></item><item><title>r2的安全性配置（主要是缓存）</title><link>https://blog.shiroko.one/post/r2_waf_rules.html</link><pubDate>Tue, 20 Aug 2024 02:36:00 +0800</pubDate><guid>https://blog.shiroko.one/post/r2_waf_rules.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post r2的安全性配置（主要是缓存）" />&lt;p>因为本站使用的R2资源比较少，整个桶不过50M，一个月下来B类访问量也不足4W，之前基本上没考虑过什么盗刷的问题，昨天在文章下面有用户提到他的资源访问量比较大，一天下来就有我的数量级了，这种情况下一不小心可能就有机会给Cloudflare打钱。之前本站大部分资源都是仍在OSS上的，从上个月开始访问速度就非常不正常，试着把东西都扔到R2上整体访问速度居然还提升了&amp;hellip;阿里云的防盗刷配置还是比较简单的，R2就没那么直观，可以从以下几个方面入手：&lt;/p>
 &lt;h4 id="缓存">缓存
 &lt;/h4>&lt;p>对于资源的缓存配置好可以避免直接访问到桶里的数据，我看了下能配置的入口有两个：
 一是在存储桶内的设置项配置&lt;code>CORS策略&lt;/code>，主要是添加&lt;code>&amp;quot;MaxAgeSeconds&amp;quot;: 43200&lt;/code>这一项，在官方文档里的解释是：指定允许浏览器缓存 CORS 预检响应的时间（以秒为单位），最大值是43200，此举可能有一定帮助但不是很确定。
@@ -3567,7 +3567,7 @@ alt="被阻止了"
 &lt;/h4>&lt;ul>
 &lt;li>启用如图所示的防盗链规则的话有可能会出现配置允许的域名但是也无法访问的情况，因此建议考虑是否开启，我个人觉得有缓存这一级保护就差不多了。&lt;/li>
 &lt;li>启动规则之后在安全性-事件下会显示访问信息记录，包括IP 国家/区域 试图访问的链接等。我刚配置好就碰到个笨蛋扫我后台&amp;hellip;难崩&amp;hellip;&lt;/li>
-&lt;/ul></description></item><item><title>[好软推荐]多端指定应用代理软件</title><link>https://blog.tama.guru/software/Proxifier.html</link><pubDate>Sun, 07 Jul 2024 15:49:04 +0800</pubDate><guid>https://blog.tama.guru/software/Proxifier.html</guid><description>&lt;p>最近雀魂日服开了客户端，试着下下来玩了玩，数据能下载，但是登录的时候总是登不上，（我在路由器已经设置了规则转发，咕噜咕噜登录是正常的。）那看样子就是客户端这边搞的鬼，需要手动配置代理才能访问。解决方法也很多，一是直接全局代理，但是这样会影响到其他正常软件的使用；二是找出访问出现问题的链接添加到规则列表里，这样虽然能解决但是每碰到一个应用就要去查它的路由，不是很方便；第三就是找其他第三方应用来配置指定应用代理，也就是本次主要说的方法。
+&lt;/ul></description></item><item><title>[好软推荐]多端指定应用代理软件</title><link>https://blog.shiroko.one/software/Proxifier.html</link><pubDate>Sun, 07 Jul 2024 15:49:04 +0800</pubDate><guid>https://blog.shiroko.one/software/Proxifier.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post [好软推荐]多端指定应用代理软件" />&lt;p>最近雀魂日服开了客户端，试着下下来玩了玩，数据能下载，但是登录的时候总是登不上，（我在路由器已经设置了规则转发，咕噜咕噜登录是正常的。）那看样子就是客户端这边搞的鬼，需要手动配置代理才能访问。解决方法也很多，一是直接全局代理，但是这样会影响到其他正常软件的使用；二是找出访问出现问题的链接添加到规则列表里，这样虽然能解决但是每碰到一个应用就要去查它的路由，不是很方便；第三就是找其他第三方应用来配置指定应用代理，也就是本次主要说的方法。
 软件官网：&lt;a class="link" href="https://www.proxifier.com/download/" target="_blank" rel="noopener"
 >www.proxifier.com&lt;/a>
 软件支持安卓、MAC、WIN三端，其中安卓目前只有GPlay这么一个渠道，免费试用三天，之后实行订阅制，年付2220JPY，月付440JPY。MAC因为没有设备没试过，这里主要讲WIN端。
@@ -3646,7 +3646,7 @@ alt="规则设置"
 &lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a484fadeb2.png"
 loading="lazy"
 alt="代理成功"
->&lt;/p></description></item><item><title>记一次A证操作证考取和执照申领的过程</title><link>https://blog.tama.guru/amateur-radio/ham-licence.html</link><pubDate>Sat, 15 Jun 2024 12:03:00 +0800</pubDate><guid>https://blog.tama.guru/amateur-radio/ham-licence.html</guid><description>&lt;p>老早就计划考个证了，设备提前买了小半年，期间一直都在守听，PTT一直没能按下去。今年年中碰上市内组织考试，顺利通过。在此分享以下考试和领证过程。&lt;/p>
+>&lt;/p></description></item><item><title>记一次A证操作证考取和执照申领的过程</title><link>https://blog.shiroko.one/amateur-radio/ham-licence.html</link><pubDate>Sat, 15 Jun 2024 12:03:00 +0800</pubDate><guid>https://blog.shiroko.one/amateur-radio/ham-licence.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 记一次A证操作证考取和执照申领的过程" />&lt;p>老早就计划考个证了，设备提前买了小半年，期间一直都在守听，PTT一直没能按下去。今年年中碰上市内组织考试，顺利通过。在此分享以下考试和领证过程。&lt;/p>
 &lt;h4 id="考前准备">考前准备
 &lt;/h4>&lt;p>其实考A证并不难，总题库也就三百多，建议就是先把所有题目先过一遍，看自己不懂的题目主要分布在哪些地方，再重点记忆就行了。当然，如果你是真的希望去了解无线电相关知识，可以去购买一些相关书籍。&lt;a class="link" href="https://blog.tama.guru/reproduced/ham-a.html" target="_blank" rel="noopener"
 >这篇文章&lt;/a>记录了A证考试的主要知识点，也可以针对性的记忆。
@@ -3707,7 +3707,7 @@ A1.考试和获取执照全程不需要花钱。&lt;/p>
 &lt;p>Q2.题目难吗？
 A2.都是随机的题目，只要多刷题就没啥问题的。&lt;/p>
 &lt;hr>
-&lt;p>最后，这里是**&lt;code>BG7QLR&lt;/code>**，期待在电波里与您相遇。&lt;/p></description></item><item><title>本站即将迁移至tma.moe</title><link>https://blog.tama.guru/record/tma-moe.html</link><pubDate>Sat, 01 Jun 2024 01:58:00 +0800</pubDate><guid>https://blog.tama.guru/record/tma-moe.html</guid><description>&lt;p>在了解到目前使用的两个域名到期后续费的金额后，我决定停止tama.guru和i-tama.website的续费并于近期切换到tma.moe，作出这一决定是出于原则性考虑（大雾）。后续本站域名将更改为https://blog.tma.moe，一段时间内将对旧域名做跳转。&lt;/p>
+&lt;p>最后，这里是**&lt;code>BG7QLR&lt;/code>**，期待在电波里与您相遇。&lt;/p></description></item><item><title>本站即将迁移至tma.moe</title><link>https://blog.shiroko.one/record/tma-moe.html</link><pubDate>Sat, 01 Jun 2024 01:58:00 +0800</pubDate><guid>https://blog.shiroko.one/record/tma-moe.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 本站即将迁移至tma.moe" />&lt;p>在了解到目前使用的两个域名到期后续费的金额后，我决定停止tama.guru和i-tama.website的续费并于近期切换到tma.moe，作出这一决定是出于原则性考虑（大雾）。后续本站域名将更改为https://blog.tma.moe，一段时间内将对旧域名做跳转。&lt;/p>
 &lt;p>以下是迁移计划和完成进度：&lt;/p>
 &lt;table>
 &lt;thead>
@@ -3759,7 +3759,7 @@ A2.都是随机的题目，只要多刷题就没啥问题的。&lt;/p>
 &lt;td style="text-align: center">-&lt;/td>
 &lt;/tr>
 &lt;/tbody>
-&lt;/table></description></item><item><title>使用Cloudflare的SaaS实现自选IP</title><link>https://blog.tama.guru/record/Cloudflare_SaaS.html</link><pubDate>Fri, 31 May 2024 23:59:00 +0800</pubDate><guid>https://blog.tama.guru/record/Cloudflare_SaaS.html</guid><description>&lt;p>前几天闲的没事查一下目前几个域名的续费价格，发现动不动都是几百一年&amp;hellip;如果现有的优惠到期之后我多半是不会再继续用了，趁此机会我购入了一个新的域名，够短，也挺有个性&amp;ndash;&amp;gt;&lt;a class="link" href="http://tma.moe" target="_blank" rel="noopener"
+&lt;/table></description></item><item><title>使用Cloudflare的SaaS实现自选IP</title><link>https://blog.shiroko.one/record/Cloudflare_SaaS.html</link><pubDate>Fri, 31 May 2024 23:59:00 +0800</pubDate><guid>https://blog.shiroko.one/record/Cloudflare_SaaS.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 使用Cloudflare的SaaS实现自选IP" />&lt;p>前几天闲的没事查一下目前几个域名的续费价格，发现动不动都是几百一年&amp;hellip;如果现有的优惠到期之后我多半是不会再继续用了，趁此机会我购入了一个新的域名，够短，也挺有个性&amp;ndash;&amp;gt;&lt;a class="link" href="http://tma.moe" target="_blank" rel="noopener"
 >tma.moe&lt;/a>&amp;lt;&amp;ndash; 不要无端联想某视频番号。因为迁移需要一定时间，目前我打算套个CF用。但是很早之前partner就已经用不了了&amp;hellip;(虽然我还有个域名能用，但是那玩意到期之后也很贵）&lt;/p>
 &lt;p>目前网上的方法基本上是使用SaaS这个功能来实现的，通过这个方式套在一些对国内有特殊优化的网站来借用它们的服务进行解析。我尝试了下确实能用，但目前还找不到一个好的域名能套，目前国内还是一片红&amp;hellip;&lt;/p>
 &lt;h3 id="前期准备">前期准备
@@ -3812,7 +3812,7 @@ alt="境外速度，没什么好说的"
 看起来还行。&lt;/li>
 &lt;/ol>
 &lt;h3 id="总结">总结
-&lt;/h3>&lt;p>这样做说实话确实挺麻烦的，首先是每次添加域名都需要在CF上设置一次SaaS添加自定义主机名，然后再在DNSPOD上添加TXT、配置优选解析，而且免费SaaS有上限，虽然那个上限一般人也达不到就是了。而且这样做可以直接使用CF的SSL证书，不用担心免费证书过期的事了。&lt;/p></description></item><item><title>使用acme.sh申请通配ssl证书</title><link>https://blog.tama.guru/record/acme-sh_zerossl.html</link><pubDate>Mon, 20 May 2024 21:04:00 +0800</pubDate><guid>https://blog.tama.guru/record/acme-sh_zerossl.html</guid><description>&lt;p>从今年3-4月起，国内主流的域名平台都开始把原来一年期的免费证书调整成三个月（参见：&lt;a class="link" href="https://help.aliyun.com/zh/ssl-certificate/user-guide/upgrade-a-free-certificate-upgrade-a-free-certificate" target="_blank" rel="noopener"
+&lt;/h3>&lt;p>这样做说实话确实挺麻烦的，首先是每次添加域名都需要在CF上设置一次SaaS添加自定义主机名，然后再在DNSPOD上添加TXT、配置优选解析，而且免费SaaS有上限，虽然那个上限一般人也达不到就是了。而且这样做可以直接使用CF的SSL证书，不用担心免费证书过期的事了。&lt;/p></description></item><item><title>使用acme.sh申请通配ssl证书</title><link>https://blog.shiroko.one/record/acme-sh_zerossl.html</link><pubDate>Mon, 20 May 2024 21:04:00 +0800</pubDate><guid>https://blog.shiroko.one/record/acme-sh_zerossl.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 使用acme.sh申请通配ssl证书" />&lt;p>从今年3-4月起，国内主流的域名平台都开始把原来一年期的免费证书调整成三个月（参见：&lt;a class="link" href="https://help.aliyun.com/zh/ssl-certificate/user-guide/upgrade-a-free-certificate-upgrade-a-free-certificate" target="_blank" rel="noopener"
 >免费版SSL证书升级指南&lt;/a>），但是阿里另外给了个解决方案，单域名一年缴68元可以获得原来一样的一年证书。&lt;/p>
 &lt;blockquote>
 &lt;p>尊敬的阿里云用户：
@@ -3899,7 +3899,7 @@ ssl_certificate_key /path/to/keyfile/tama.guru.pem;&lt;/p>
 A：可以使用开源工具&lt;a class="link" href="https://github.com/certd/certd" target="_blank" rel="noopener"
 >certd&lt;/a>，该工具提供了一个网页前端供用户配置自动化流水线申请证书。
 Q：那你为什么不用？
-A：它只支持Let&amp;rsquo;s encrypt证书。&lt;/p></description></item><item><title>[好软推荐]不是很正经的手游加速器：和家亲</title><link>https://blog.tama.guru/software/hejiaqin.html</link><pubDate>Sun, 28 Apr 2024 15:26:57 +0800</pubDate><guid>https://blog.tama.guru/software/hejiaqin.html</guid><description>&lt;h3 id="前言">前言
+A：它只支持Let&amp;rsquo;s encrypt证书。&lt;/p></description></item><item><title>[好软推荐]不是很正经的手游加速器：和家亲</title><link>https://blog.shiroko.one/software/hejiaqin.html</link><pubDate>Sun, 28 Apr 2024 15:26:57 +0800</pubDate><guid>https://blog.shiroko.one/software/hejiaqin.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [好软推荐]不是很正经的手游加速器：和家亲" />&lt;h3 id="前言">前言
 &lt;/h3>&lt;p>发现这个软件的契机也是意外，之前装移动宽带的时候送了个摄像头，型号是中国移动V8A，这玩意必须要用和家亲这个APP绑定，摄像头素质是不错，夜拍清晰，声音洪亮，还有免费的7天事件上传，但是这玩意有一个大问题就是运维人员默认绑定到我所在的小区并共享，我就说吗惹法克？这玩意我扔家里用的难道在家里穿个裤衩子也要被全小区直播？好在关掉很容易，设置里点一下就关掉了，仔细一想很多人都是送了之后直接装上没管，甚至是都不知道这个APP的存在，有点细思极恐&amp;hellip;&lt;/p>
 &lt;p>这APP应该是想打造成和米家那类一样的智能家庭中枢，但是背靠移动，国企作风，无论是审美还是功能都给你塞得满满的，着实臃肿&amp;hellip;
 但也就是这样的APP，我发现了它一个奇特的地方：它支持免费给手机游戏加速。&lt;/p>
@@ -3941,7 +3941,7 @@ A：登都登不上去。
 Q：没开通过宽带的也能用吗？
 A：实测我一个主号几个副号都能登录，并没有任何问题，所以我现在安卓一个号，苹果一个号。
 Q：电脑和路由能用吗？
-A：看样子只有手机端加速是免费的，PC有办法绑定但是需要开通会员。至于路由器，我看了下它的支持列表，挺杂的，估计我是没希望实验了。&lt;/p></description></item><item><title>一些系统及应用的去广告和隐私选项推荐(持续更新)</title><link>https://blog.tama.guru/record/app-anti-ad.html</link><pubDate>Sun, 28 Apr 2024 11:26:00 +0800</pubDate><guid>https://blog.tama.guru/record/app-anti-ad.html</guid><description>&lt;p>有些app的广告实在是太多了，而且关掉的地方都隐藏的很深以至于我需要专门拿个文章记录一下，后续每找一种方法都会在这里更新，并根据不同的软件类型进行分类，以便快速查找。
+A：看样子只有手机端加速是免费的，PC有办法绑定但是需要开通会员。至于路由器，我看了下它的支持列表，挺杂的，估计我是没希望实验了。&lt;/p></description></item><item><title>一些系统及应用的去广告和隐私选项推荐(持续更新)</title><link>https://blog.shiroko.one/record/app-anti-ad.html</link><pubDate>Sun, 28 Apr 2024 11:26:00 +0800</pubDate><guid>https://blog.shiroko.one/record/app-anti-ad.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 一些系统及应用的去广告和隐私选项推荐(持续更新)" />&lt;p>有些app的广告实在是太多了，而且关掉的地方都隐藏的很深以至于我需要专门拿个文章记录一下，后续每找一种方法都会在这里更新，并根据不同的软件类型进行分类，以便快速查找。
 按设想会分为系统类，第三方软件类，在各个大类下再进行细分。&lt;/p>
 &lt;h2 id="系统类">系统类
 &lt;/h2>&lt;h3 id="pc端">PC端
@@ -3990,7 +3990,7 @@ A：看样子只有手机端加速是免费的，PC有办法绑定但是需要�
 &lt;/h5>&lt;p>版本号：9.0.40.181620
 路径：设置&amp;ndash;消息和隐私设置&amp;ndash;关闭第三方推送服务开关、关闭提醒设置两个选项和隐私设置按需关闭。
 效果:减少横幅广告和应用内广告弹出、无用消息推送。&lt;/p>
-&lt;p>什么？你说开屏广告？这东西开会员都去不掉。&lt;/p></description></item><item><title>在docker里运行火狐浏览器</title><link>https://blog.tama.guru/record/firefox-on-docker.html</link><pubDate>Fri, 26 Apr 2024 15:53:00 +0800</pubDate><guid>https://blog.tama.guru/record/firefox-on-docker.html</guid><description>&lt;p>有时候我会需要在远程计算机上使用浏览器进行一些操作，但是存在一些问题。一是远程计算机本身空间容量/配置较低，预装的是core系统，因为使用个浏览器去安装整个桌面环境有点浪费了，也不利于系统稳定；二是软件可能会破坏原有的依赖，轻则软件报错，重则无法启动，这个就很难绷了。
+&lt;p>什么？你说开屏广告？这东西开会员都去不掉。&lt;/p></description></item><item><title>在docker里运行火狐浏览器</title><link>https://blog.shiroko.one/record/firefox-on-docker.html</link><pubDate>Fri, 26 Apr 2024 15:53:00 +0800</pubDate><guid>https://blog.shiroko.one/record/firefox-on-docker.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 在docker里运行火狐浏览器" />&lt;p>有时候我会需要在远程计算机上使用浏览器进行一些操作，但是存在一些问题。一是远程计算机本身空间容量/配置较低，预装的是core系统，因为使用个浏览器去安装整个桌面环境有点浪费了，也不利于系统稳定；二是软件可能会破坏原有的依赖，轻则软件报错，重则无法启动，这个就很难绷了。
 好在docker能实现把远程的浏览器套到本地浏览器运行，看样子是一个webvnc，但是只能打开浏览器。项目是&lt;code>https://github.com/jlesage/firefox&lt;/code>，方法也很简单，直接执行：&lt;/p>
 &lt;pre>&lt;code>docker run -d \
 --name=firefox \
@@ -4058,7 +4058,7 @@ jlesage/firefox
 firewall-cmd --reload
 &lt;/code>&lt;/pre>
 &lt;p>这样虽然麻烦了点，但是安全性显著提高了。但是有一个问题，就是docker容器&lt;strong>无法联网&lt;/strong>了，估计是什么地方冲突，后面再检查。
-最后还是&lt;strong>即开即用，用完就关&lt;/strong>。&lt;/p></description></item><item><title>在局域网内安装去广告插件的几种方法(pihole和adguardhome)</title><link>https://blog.tama.guru/record/ad-plugin.html</link><pubDate>Sat, 13 Apr 2024 23:37:00 +0800</pubDate><guid>https://blog.tama.guru/record/ad-plugin.html</guid><description>&lt;p>这东西我主要是放在家里给老人用的，最开始是他们手机碰上七七八八的问题找我解决，然后点开一个个浏览器和应用，卧槽，这能用的下去？横幅的横幅，弹窗的弹窗，真的看不下去，正好家里整了一个24小时开机的J1900双网口软路由，于是想了想在上面安装个插件算了，怎样都比原来好。&lt;/p>
+最后还是&lt;strong>即开即用，用完就关&lt;/strong>。&lt;/p></description></item><item><title>在局域网内安装去广告插件的几种方法(pihole和adguardhome)</title><link>https://blog.shiroko.one/record/ad-plugin.html</link><pubDate>Sat, 13 Apr 2024 23:37:00 +0800</pubDate><guid>https://blog.shiroko.one/record/ad-plugin.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 在局域网内安装去广告插件的几种方法(pihole和adguardhome)" />&lt;p>这东西我主要是放在家里给老人用的，最开始是他们手机碰上七七八八的问题找我解决，然后点开一个个浏览器和应用，卧槽，这能用的下去？横幅的横幅，弹窗的弹窗，真的看不下去，正好家里整了一个24小时开机的J1900双网口软路由，于是想了想在上面安装个插件算了，怎样都比原来好。&lt;/p>
 &lt;h3 id="pihole-on-docker">PiHole on Docker
 &lt;/h3>&lt;h4 id="安装之前">安装之前
 &lt;/h4>&lt;p>首先需要打开主机的ssh，执行
@@ -4210,7 +4210,7 @@ Bootstrap DNS 服务器则修改为：&lt;/p>
 &lt;/code>&lt;/pre>
 &lt;p>保存之后再去&lt;code>过滤器-DNS黑名单&lt;/code>下启用需要的规则就行了，自带的几个都不错，打勾就能下载。&lt;/p>
 &lt;h5 id="导入解析-1">导入解析
-&lt;/h5>&lt;p>此步骤和使用PiHole一模一样。&lt;/p></description></item><item><title>记录一次在鸿蒙4.0安装GMS套件的过程</title><link>https://blog.tama.guru/record/homo4-0-gms.html</link><pubDate>Fri, 12 Apr 2024 00:06:00 +0800</pubDate><guid>https://blog.tama.guru/record/homo4-0-gms.html</guid><description>&lt;p>换了华子之后，平时我需要用到的那些G系软件基本上都是通过Gspace这类的软件去实现的，但是有一些特殊的软件就无法使用了&amp;hellip;比如litchi这个第三方无人机飞控软件，如果使用gspace去安装，手机在连接遥控器的时候就不会跳转到litchi，图像也没有，结果就是我没提前发现这个问题，某次飞行前东西都准备好了，然后我也崩溃了&amp;hellip;&lt;/p>
+&lt;/h5>&lt;p>此步骤和使用PiHole一模一样。&lt;/p></description></item><item><title>记录一次在鸿蒙4.0安装GMS套件的过程</title><link>https://blog.shiroko.one/record/homo4-0-gms.html</link><pubDate>Fri, 12 Apr 2024 00:06:00 +0800</pubDate><guid>https://blog.shiroko.one/record/homo4-0-gms.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 记录一次在鸿蒙4.0安装GMS套件的过程" />&lt;p>换了华子之后，平时我需要用到的那些G系软件基本上都是通过Gspace这类的软件去实现的，但是有一些特殊的软件就无法使用了&amp;hellip;比如litchi这个第三方无人机飞控软件，如果使用gspace去安装，手机在连接遥控器的时候就不会跳转到litchi，图像也没有，结果就是我没提前发现这个问题，某次飞行前东西都准备好了，然后我也崩溃了&amp;hellip;&lt;/p>
 &lt;p>[scode type=&amp;ldquo;red&amp;rdquo;]经测试，安装了GMS之后Litchi依旧无法正常运行，甚至用官方的DJI Fly都无法正常连接，症状为不弹出USB调试提示窗/不启动APP/启动APP后无法连接到遥控器。[/scode]&lt;/p>
 &lt;p>本文的教程主要参考：&lt;a class="link" href="https://toalan.com/archives/36/" target="_blank" rel="noopener"
 >https://toalan.com/archives/36/&lt;/a>。该教程提供了一个adb+手机联动安装的方式，看评论成功率还挺高的。以下根据文中的步骤一步步去执行并记录差异。&lt;/p>
@@ -4370,7 +4370,7 @@ Time Connected:00:01
 &lt;strong>符合预期&lt;/strong>&lt;/p>
 &lt;h4 id="后附">后附
 &lt;/h4>&lt;p>按照该教程，基本上可以实现正常使用且不会弹窗（至少目前不会），以上经测试商店相关的功能都没问题，后续如果有什么变数再更新。
-再次感谢原作者。&lt;/p></description></item><item><title>业余无线电（HAM）A类操作证考试教程(转载记录用）</title><link>https://blog.tama.guru/reproduced/ham-a.html</link><pubDate>Sat, 23 Mar 2024 21:25:00 +0800</pubDate><guid>https://blog.tama.guru/reproduced/ham-a.html</guid><description>&lt;p>最近想考个Ham证，转载一下作为材料记录。能不能过靠你了！&lt;/p>
+再次感谢原作者。&lt;/p></description></item><item><title>业余无线电（HAM）A类操作证考试教程(转载记录用）</title><link>https://blog.shiroko.one/reproduced/ham-a.html</link><pubDate>Sat, 23 Mar 2024 21:25:00 +0800</pubDate><guid>https://blog.shiroko.one/reproduced/ham-a.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 业余无线电（HAM）A类操作证考试教程(转载记录用）" />&lt;p>最近想考个Ham证，转载一下作为材料记录。能不能过靠你了！&lt;/p>
 &lt;p>本文GitHub地址是&lt;a class="link" href="https://github.com/jks-liu/zhihu/blob/master/ham-license-type-a.md" target="_blank" rel="noopener"
 >https://github.com/jks-liu/zhihu/blob/master/ham-license-type-a.md&lt;/a>。&lt;/p>
 &lt;p>本文力求用最简单的语言，详细介绍你需要掌握的所有内容。让你既知其然，又知其所以然。&lt;/p>
@@ -5466,7 +5466,7 @@ alt="AC"
 &lt;p>要防止业余HF发射机的杂散发射干扰天线附近的电话机，应该在电话机和电话线之间之间串联&lt;strong>截止频率不高于1MHz的低通滤波器&lt;/strong>。这强调要滤除高频（HF）干扰，需要使用低通滤波器。&lt;/p>
 &lt;p>对天线感兴趣的朋友推荐一本来自美国业余无线电协会的《天线手册》，最新的中文版应该是第二十二版。这是部大块头，适合当参考书，据说90%的人买了后就没看过，谨慎购买。&lt;/p>
 &lt;p>对讲机的话UV-5R算一代神机，但注意这是部模拟机，好多地方现在都是数字中继，比如上海，买了可能会用不了。大家买对讲机之前最好问问当地的同伴，不用盲目购买。&lt;/p>
-&lt;p>MMDVM可以方便大家通过网络交流，动手能力强的推荐自己动手做。&lt;/p></description></item><item><title>简评A380（显卡 不是飞机）</title><link>https://blog.tama.guru/default/a380-evaluation.html</link><pubDate>Thu, 21 Mar 2024 23:32:00 +0800</pubDate><guid>https://blog.tama.guru/default/a380-evaluation.html</guid><description>&lt;p>NAS换成2U服务器之后机箱空间剩了好多，本来想旧物利用，把&lt;del>从哥布林手里抢回来的失明女骑士&lt;/del>P106接上去玩点AI作图，或者是把百来块整的DG1接上做转码卡。结果根本装不进去&amp;hellip;而且DG1的兼容性问题很奇怪，只有第一次装驱动的时候会出现，后面就再也没出现过了&amp;hellip;
+&lt;p>MMDVM可以方便大家通过网络交流，动手能力强的推荐自己动手做。&lt;/p></description></item><item><title>简评A380（显卡 不是飞机）</title><link>https://blog.shiroko.one/default/a380-evaluation.html</link><pubDate>Thu, 21 Mar 2024 23:32:00 +0800</pubDate><guid>https://blog.shiroko.one/default/a380-evaluation.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 简评A380（显卡 不是飞机）" />&lt;p>NAS换成2U服务器之后机箱空间剩了好多，本来想旧物利用，把&lt;del>从哥布林手里抢回来的失明女骑士&lt;/del>P106接上去玩点AI作图，或者是把百来块整的DG1接上做转码卡。结果根本装不进去&amp;hellip;而且DG1的兼容性问题很奇怪，只有第一次装驱动的时候会出现，后面就再也没出现过了&amp;hellip;
 考虑到现在硬盘的价格和后续有转码的需求，于是去某鱼上搞了一张蓝戟半高A380（或者叫DG2）。&lt;/p>
 &lt;p>[scode type=&amp;ldquo;yellow&amp;rdquo;]请注意，在蓝戟官网并没有半高这个版本。[/scode]
 [scode type=&amp;ldquo;red&amp;rdquo;]无论是蓝戟官网驱动还是蓝厂官方驱动，安装完后均无法打开面板，貌似是通病。而且在安装后期程序会卡死，如果直接关掉会发现安装程序会还占着几十的CPU。[/scode]
@@ -5541,7 +5541,7 @@ alt="HandBrake"
 使用AV1（Intel QSV）编码，大概是10400的UHD630编码265的4-5倍&amp;hellip;，相同码率下导出的视频是原视频大小的1/2到1/3。但是还是很奇怪，CPU会跑到80-90的占用率，A380只跑了50-60的占用率&amp;hellip;
 其他的后面再测试。&lt;/p>
 &lt;/li>
-&lt;/ul></description></item><item><title>在静态网站上使用waline评论系统</title><link>https://blog.tama.guru/record/waline-on-html.html</link><pubDate>Sun, 10 Mar 2024 01:24:00 +0800</pubDate><guid>https://blog.tama.guru/record/waline-on-html.html</guid><description>&lt;h4 id="waline是什么">Waline是什么
+&lt;/ul></description></item><item><title>在静态网站上使用waline评论系统</title><link>https://blog.shiroko.one/record/waline-on-html.html</link><pubDate>Sun, 10 Mar 2024 01:24:00 +0800</pubDate><guid>https://blog.shiroko.one/record/waline-on-html.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 在静态网站上使用waline评论系统" />&lt;h4 id="waline是什么">Waline是什么
 &lt;/h4>&lt;blockquote>
 &lt;p>一款从 Valine 衍生的带后端评论系统。可以将 Waline 等价成 With backend Valine.&lt;/p>&lt;/blockquote>
 &lt;p>简单来说，Waline可以引入到任意网站上，比如hugo等搭建的静态博客系统。&lt;/p>
@@ -6263,7 +6263,7 @@ alt="HandBrake"
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="c1">&lt;/span> &lt;span class="nx">copyright&lt;/span>&lt;span class="o">:&lt;/span> &lt;span class="kc">false&lt;/span>&lt;span class="p">,&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="p">});&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="p">&amp;lt;/&lt;/span>&lt;span class="nt">script&lt;/span>&lt;span class="p">&amp;gt;&lt;/span>
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;strong>再次提醒，我引用最新的v3版本会报错，建议用v2。&lt;/strong>&lt;/p></description></item><item><title>[插件推荐]github项目屏蔽插件</title><link>https://blog.tama.guru/software/PurifyGithubSearchPage.html</link><pubDate>Sat, 17 Feb 2024 21:46:00 +0800</pubDate><guid>https://blog.tama.guru/software/PurifyGithubSearchPage.html</guid><description>&lt;p>有时候在github上搜索，总会搜出一些不是很友好的东西（至于是什么自己随便搜一下就知道了），这些人通常会在readme里面添加一些常用的关键词，然后经常性的更新，让项目看起来“很热门”。但其实那是什么东西懂的都懂。
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;strong>再次提醒，我引用最新的v3版本会报错，建议用v2。&lt;/strong>&lt;/p></description></item><item><title>[插件推荐]github项目屏蔽插件</title><link>https://blog.shiroko.one/software/PurifyGithubSearchPage.html</link><pubDate>Sat, 17 Feb 2024 21:46:00 +0800</pubDate><guid>https://blog.shiroko.one/software/PurifyGithubSearchPage.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post [插件推荐]github项目屏蔽插件" />&lt;p>有时候在github上搜索，总会搜出一些不是很友好的东西（至于是什么自己随便搜一下就知道了），这些人通常会在readme里面添加一些常用的关键词，然后经常性的更新，让项目看起来“很热门”。但其实那是什么东西懂的都懂。
 &lt;strong>你们不玩zz会死我不管，别污染别人眼睛。&lt;/strong>&lt;/p>
 &lt;p>可以使用以下这个项目&lt;a class="link" href="https://github.com/wilson7yz/PurifyGithubSearchPage" target="_blank" rel="noopener"
 >PurifyGithubSearchPage&lt;/a>，安装油猴之后直接新建一个脚本，把&lt;a class="link" href="https://raw.githubusercontent.com/wilson7yz/PurifyGithubSearchPage/main/fuckDinner.js" target="_blank" rel="noopener"
@@ -6292,7 +6292,7 @@ alt="使用前"
 &lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png"
 loading="lazy"
 alt="使用后"
->&lt;/p></description></item><item><title>在archlinux正确的使用xrdp以及碰到的问题</title><link>https://blog.tama.guru/record/archlinux_xrdp.html</link><pubDate>Mon, 05 Feb 2024 23:58:41 +0800</pubDate><guid>https://blog.tama.guru/record/archlinux_xrdp.html</guid><description>&lt;p>为什么不用vnc？一是需要另外装个软件，不方便，而且配置麻烦，总是能碰到七七八八的问题，而用xrdp基本上用巨硬自带的软件就能实现远程连接。&lt;/p>
+>&lt;/p></description></item><item><title>在archlinux正确的使用xrdp以及碰到的问题</title><link>https://blog.shiroko.one/record/archlinux_xrdp.html</link><pubDate>Mon, 05 Feb 2024 23:58:41 +0800</pubDate><guid>https://blog.shiroko.one/record/archlinux_xrdp.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 在archlinux正确的使用xrdp以及碰到的问题" />&lt;p>为什么不用vnc？一是需要另外装个软件，不方便，而且配置麻烦，总是能碰到七七八八的问题，而用xrdp基本上用巨硬自带的软件就能实现远程连接。&lt;/p>
 &lt;h4 id="安装并配置xrdp">安装并配置xrdp
 &lt;/h4>&lt;p>&lt;strong>注：我是kde桌面环境&lt;/strong>&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">sudo pacman -S xorg-xinit
@@ -6351,7 +6351,7 @@ i3w / dwm:&lt;/p>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="o">})&lt;/span>&lt;span class="p">;&lt;/span>
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>修改后会默认允许所有授权，可能存在一定风险。&lt;/p>
 &lt;h5 id="修改3389端口">修改3389端口
-&lt;/h5>&lt;p>修改配置文件&lt;code>/etc/xrdp/xrdp.ini&lt;/code>中&lt;code>port=3389&lt;/code>字段即可，如果有开防火墙记得开放端口。&lt;/p></description></item><item><title>记录windows各类错误及尝试进行解决的流程</title><link>https://blog.tama.guru/record/windows-error-fix.html</link><pubDate>Wed, 31 Jan 2024 09:51:00 +0800</pubDate><guid>https://blog.tama.guru/record/windows-error-fix.html</guid><description>&lt;p>在基本上尝试了各类Windows系统我得出一个结论，那就是没有完美的Windows系统，除了Win7、Win10 LTSC、Win Server 2022这几个屁事比较少之外，其他总能碰到奇奇怪怪的事情，在此做个文章记录发生过的问题以及记录一些尝试解决处理过程中碰到的事情，免得后面又忘了又翻一遍材料。&lt;/p>
+&lt;/h5>&lt;p>修改配置文件&lt;code>/etc/xrdp/xrdp.ini&lt;/code>中&lt;code>port=3389&lt;/code>字段即可，如果有开防火墙记得开放端口。&lt;/p></description></item><item><title>记录windows各类错误及尝试进行解决的流程</title><link>https://blog.shiroko.one/record/windows-error-fix.html</link><pubDate>Wed, 31 Jan 2024 09:51:00 +0800</pubDate><guid>https://blog.shiroko.one/record/windows-error-fix.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 记录windows各类错误及尝试进行解决的流程" />&lt;p>在基本上尝试了各类Windows系统我得出一个结论，那就是没有完美的Windows系统，除了Win7、Win10 LTSC、Win Server 2022这几个屁事比较少之外，其他总能碰到奇奇怪怪的事情，在此做个文章记录发生过的问题以及记录一些尝试解决处理过程中碰到的事情，免得后面又忘了又翻一遍材料。&lt;/p>
 &lt;h3 id="系统更新类">系统更新类
 &lt;/h3>&lt;h4 id="0x80070643---0x8024200b">0x80070643 - 0x8024200B
 &lt;/h4>&lt;p>在什么系统出现：Windows 10 企业版 LTSC（21H2，19044.3930）
@@ -6396,7 +6396,7 @@ alt="我的分区结构，其中分区3-4是给debian用的"
 提示什么：创建 TLS 客户端 凭据时发生严重错误。内部错误状态为 10013。
 是否解决：否
 怎么解决：打开运行，输入&lt;code>inetcpl.cpl&lt;/code>后进入&lt;code>Internet选项&lt;/code>，点击&lt;code>高级&lt;/code>选项卡，找到&lt;code>使用SSL 3.0&lt;/code>，取消勾选保存并重启，之后错误数量明显减少。
-出现原因：系统已经不支持SSL3.0及之前版本的安全协议，系统默认是没有勾选这一项的，但是可能是安装了某些软件把该选项打开了导致报错。&lt;/p></description></item><item><title>在debian安装配置redroid并安装shamrock的记录</title><link>https://blog.tama.guru/record/redroid.html</link><pubDate>Wed, 24 Jan 2024 12:01:00 +0800</pubDate><guid>https://blog.tama.guru/record/redroid.html</guid><description>&lt;h3 id="前言">前言
+出现原因：系统已经不支持SSL3.0及之前版本的安全协议，系统默认是没有勾选这一项的，但是可能是安装了某些软件把该选项打开了导致报错。&lt;/p></description></item><item><title>在debian安装配置redroid并安装shamrock的记录</title><link>https://blog.shiroko.one/record/redroid.html</link><pubDate>Wed, 24 Jan 2024 12:01:00 +0800</pubDate><guid>https://blog.shiroko.one/record/redroid.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 在debian安装配置redroid并安装shamrock的记录" />&lt;h3 id="前言">前言
 &lt;/h3>&lt;p>由于某讯对第三方QQ机器人的大力追杀，原有的机器人框架（miraiqq和go-cqhttp）等基本上都无法使用了，登录会直接代码45封号。在此之后发展出shamrock等项目，此类项目的特点是需要虚拟机或实机进行操作，意味着至少需要一个桌面环境或者一台闲置手机，开销相比之前1c512m都能跑的时候高太多。在网上冲浪的时候发现了可以将安卓的Dalvik/ART移植到Linux桌面环境，借此运行安卓APK程序，因此需要用到redroid这个软件。&lt;/p>
 &lt;p>redroid即Remote anDroid，是一个架设云手机的方案，可以透过docker在linux系统上跑安卓系统容器。相比于虚拟机方案，其优势在于：&lt;/p>
 &lt;ul>
@@ -6703,7 +6703,7 @@ alt="patch done"
 &lt;/h3>&lt;p>&lt;a class="link" href="https://dwcarrot.github.io/blog/2023/12/29/Notes-QQ-Bot-Framework" target="_blank" rel="noopener"
 >QQ-bot 框架部署记录&lt;/a>&lt;/p>
 &lt;p>&lt;a class="link" href="https://zhuanlan.zhihu.com/p/518415793" target="_blank" rel="noopener"
->一次云服务器内核升级之旅 - 知乎 (zhihu.com)&lt;/a>&lt;/p></description></item><item><title>使用S3 Browser管理Cloudflare R2存储桶</title><link>https://blog.tama.guru/record/s3browser_r2_manager.html</link><pubDate>Sat, 13 Jan 2024 22:53:02 +0800</pubDate><guid>https://blog.tama.guru/record/s3browser_r2_manager.html</guid><description>&lt;p>本来我是要把导航页所有的文件搬到Github上并&lt;strong>试图&lt;/strong>通过jsdelivr加速访问，但是我发现国内移动网络根本无法直连jsdelivr&amp;hellip;在多次反馈网页无法打开之后，最后还是退一步选择迁移到R2上了。但是R2的网页端管理真的是做得一团糟，上传经常半路失败不说，一次还只能上传100个文件，更恶心的是文件夹无法删除，对于我来说是体验真的不好了。&lt;/p>
+>一次云服务器内核升级之旅 - 知乎 (zhihu.com)&lt;/a>&lt;/p></description></item><item><title>使用S3 Browser管理Cloudflare R2存储桶</title><link>https://blog.shiroko.one/record/s3browser_r2_manager.html</link><pubDate>Sat, 13 Jan 2024 22:53:02 +0800</pubDate><guid>https://blog.shiroko.one/record/s3browser_r2_manager.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 使用S3 Browser管理Cloudflare R2存储桶" />&lt;p>本来我是要把导航页所有的文件搬到Github上并&lt;strong>试图&lt;/strong>通过jsdelivr加速访问，但是我发现国内移动网络根本无法直连jsdelivr&amp;hellip;在多次反馈网页无法打开之后，最后还是退一步选择迁移到R2上了。但是R2的网页端管理真的是做得一团糟，上传经常半路失败不说，一次还只能上传100个文件，更恶心的是文件夹无法删除，对于我来说是体验真的不好了。&lt;/p>
 &lt;p>既然兼容AWS S3，那就用S3的方法去管理他。
 需要用到&lt;a class="link" href="https://s3browser.com/download.aspx" target="_blank" rel="noopener"
 >S3Browser&lt;/a>这个软件，只有英文，但是不妨碍使用。
@@ -6726,7 +6726,7 @@ alt="add account info 1"
 配置完之后要点开左下角的&lt;code>advanced settings&lt;/code>。
 &lt;code>Signature version&lt;/code>选择&lt;code>Signature V4&lt;/code>.
 &lt;code>Addressing model&lt;/code>选择&lt;code>Virtual hosted style&lt;/code>.
-其他选项保留初始值不用动，点close再save changes&lt;code>即可。 ![add account info 2][3] 这时候应该是能连接进R2内部了，就当作一个文件管理器操作就行了。 ![setting complete][4] &amp;lt;br/&amp;gt; 如果只用来做图床的话可以用&lt;/code>Pic-Go`这个软件，操作方法也类似。&lt;/p></description></item><item><title>在兰空图床配置并使用Cloudflare R2 存储桶</title><link>https://blog.tama.guru/record/r2_on_lskypro.html</link><pubDate>Mon, 08 Jan 2024 16:00:00 +0800</pubDate><guid>https://blog.tama.guru/record/r2_on_lskypro.html</guid><description>&lt;h3 id="什么是r2为什么用r2">什么是R2，为什么用R2
+其他选项保留初始值不用动，点close再save changes&lt;code>即可。 ![add account info 2][3] 这时候应该是能连接进R2内部了，就当作一个文件管理器操作就行了。 ![setting complete][4] &amp;lt;br/&amp;gt; 如果只用来做图床的话可以用&lt;/code>Pic-Go`这个软件，操作方法也类似。&lt;/p></description></item><item><title>在兰空图床配置并使用Cloudflare R2 存储桶</title><link>https://blog.shiroko.one/record/r2_on_lskypro.html</link><pubDate>Mon, 08 Jan 2024 16:00:00 +0800</pubDate><guid>https://blog.shiroko.one/record/r2_on_lskypro.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 在兰空图床配置并使用Cloudflare R2 存储桶" />&lt;h3 id="什么是r2为什么用r2">什么是R2，为什么用R2
 &lt;/h3>&lt;p>R2是由Cloudflare推出的对象存储，接口兼容AWS S3且有免费套餐，套餐内容如下：&lt;/p>
 &lt;table>
 &lt;thead>
@@ -6876,7 +6876,7 @@ alt="add account info 1"
 &lt;p>是否使用路径样式&lt;strong>不要勾选&lt;/strong>，因为勾选之后上传到R2会再多一层路径。比如原来上传的位置是&lt;code>https://r2.i-tama.website/tamabox/%year%/%month%/%day%/a.png&lt;/code>，勾选之后就变成&lt;code>https://r2.i-tama.website/tamabox/tamabox/%year%/%month%/%day%/a.png&lt;/code>了。&lt;/p>
 &lt;p>是否在文件上设置公开ACL，这里打开，保存之后随意上传个文件测试是否能上传成功，一般按这个步骤是不会有问题的。&lt;/p>
 &lt;h3 id="体验如何">体验如何
-&lt;/h3>&lt;p>我没开代理的情况下上传大概是200-300kb/s，下载差不多也是这个速度，只能说基本够用。&lt;/p></description></item><item><title>P106能在server系统上运行吗</title><link>https://blog.tama.guru/record/p106-on-winserver.html</link><pubDate>Mon, 01 Jan 2024 21:10:00 +0800</pubDate><guid>https://blog.tama.guru/record/p106-on-winserver.html</guid><description>&lt;p>结论是：能。&lt;/p>
+&lt;/h3>&lt;p>我没开代理的情况下上传大概是200-300kb/s，下载差不多也是这个速度，只能说基本够用。&lt;/p></description></item><item><title>P106能在server系统上运行吗</title><link>https://blog.shiroko.one/record/p106-on-winserver.html</link><pubDate>Mon, 01 Jan 2024 21:10:00 +0800</pubDate><guid>https://blog.shiroko.one/record/p106-on-winserver.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post P106能在server系统上运行吗" />&lt;p>结论是：能。&lt;/p>
 &lt;p>花了一百块买了张P106-100，七彩虹的，几个螺丝都锈得不成样子了，看得出来是锻炼了很长时间&amp;hellip;背板也是全锈的&amp;hellip;
 ![背板][1]
 因为我用的10400不带f，且一直正常运行，我就没去bios调什么默认集显输出了，直接插pcie上电。
@@ -6902,7 +6902,7 @@ alt="add account info 1"
 >https://r2.337845818.best/oss-to-r2/2024/01/01/65929c7ce51cd.png&lt;/a>
 [4]: &lt;a class="link" href="https://r2.337845818.best/oss-to-r2/2024/01/01/65929d96717d2.png" target="_blank" rel="noopener"
 >https://r2.337845818.best/oss-to-r2/2024/01/01/65929d96717d2.png&lt;/a>
-[5]: http://&lt;/p></description></item><item><title>丂渐云性能测试</title><link>https://blog.tama.guru/record/idc-rbt.html</link><pubDate>Mon, 01 Jan 2024 13:28:44 +0800</pubDate><guid>https://blog.tama.guru/record/idc-rbt.html</guid><description>&lt;p>站内UP弄的丂渐云，今天看到有台CN2，8C8G一年才370不到，马上下单试了下.&lt;/p>
+[5]: http://&lt;/p></description></item><item><title>丂渐云性能测试</title><link>https://blog.shiroko.one/record/idc-rbt.html</link><pubDate>Mon, 01 Jan 2024 13:28:44 +0800</pubDate><guid>https://blog.shiroko.one/record/idc-rbt.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 丂渐云性能测试" />&lt;p>站内UP弄的丂渐云，今天看到有台CN2，8C8G一年才370不到，马上下单试了下.&lt;/p>
 &lt;p>测试脚本：
 测试结果：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="o">----------------------------------------------------------------------&lt;/span>
@@ -6934,7 +6934,7 @@ alt="add account info 1"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="n">Hefei&lt;/span> &lt;span class="mi">5&lt;/span>&lt;span class="n">G&lt;/span> &lt;span class="n">CT&lt;/span> &lt;span class="mf">36.89&lt;/span> &lt;span class="n">Mbit&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">s&lt;/span> &lt;span class="mf">47.84&lt;/span> &lt;span class="n">Mbit&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">s&lt;/span> &lt;span class="mf">142.05&lt;/span> &lt;span class="n">ms&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="n">Shanghai&lt;/span> &lt;span class="mi">5&lt;/span>&lt;span class="n">G&lt;/span> &lt;span class="n">CU&lt;/span> &lt;span class="mf">47.77&lt;/span> &lt;span class="n">Mbit&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">s&lt;/span> &lt;span class="mf">48.47&lt;/span> &lt;span class="n">Mbit&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">s&lt;/span> &lt;span class="mf">170.50&lt;/span> &lt;span class="n">ms&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="o">----------------------------------------------------------------------&lt;/span>
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>给SSH添加邮件登录提醒</title><link>https://blog.tama.guru/record/ssh_login_mail.html</link><pubDate>Tue, 26 Dec 2023 22:09:04 +0800</pubDate><guid>https://blog.tama.guru/record/ssh_login_mail.html</guid><description>&lt;p>影响SSH登录安全性的因素不外乎：禁用密码登录、密钥强度、修改默认端口、仅指定IP登录，但是如果每次登录的时候能够及时的发一封邮件提醒，可以更好的管控服务器登录状态，也能更安心些。&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>给SSH添加邮件登录提醒</title><link>https://blog.shiroko.one/record/ssh_login_mail.html</link><pubDate>Tue, 26 Dec 2023 22:09:04 +0800</pubDate><guid>https://blog.shiroko.one/record/ssh_login_mail.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 给SSH添加邮件登录提醒" />&lt;p>影响SSH登录安全性的因素不外乎：禁用密码登录、密钥强度、修改默认端口、仅指定IP登录，但是如果每次登录的时候能够及时的发一封邮件提醒，可以更好的管控服务器登录状态，也能更安心些。&lt;/p>
 &lt;p>需要用到&lt;code>msmtp&lt;/code>和&lt;code>mutt&lt;/code>两个软件。&lt;/p>
 &lt;h4 id="安装所需软件">安装所需软件：
 &lt;/h4>&lt;p>对于Centos：
@@ -7075,7 +7075,7 @@ alt="成功收到邮件"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">nano /etc/ssh/sshrc
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>文件内容如下：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">bash /etc/ssh/ssh_alarm.sh
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>保存之后再次登录ssh服务器，就会自动执行&lt;code>ssh_alarm.sh&lt;/code>脚本发送邮件了。&lt;/p></description></item><item><title>Archlinux下安装并配置lnmp环境</title><link>https://blog.tama.guru/record/archlinux_lnmp.html</link><pubDate>Thu, 30 Nov 2023 11:07:00 +0800</pubDate><guid>https://blog.tama.guru/record/archlinux_lnmp.html</guid><description>&lt;p>最近把编译用的主机换个发行版，最开始用的是debian，结果现在桌面环境进不去了（而且是一引导完成就所有输入、输入都没反应，但是ssh能登陆，很奇怪），懒得去查原因就选择换个环境。本来用的almalinux，无奈真的不喜欢gnome，自己装了kde之后ibus无论怎样都打不出中文，最后还是上了arch。
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>保存之后再次登录ssh服务器，就会自动执行&lt;code>ssh_alarm.sh&lt;/code>脚本发送邮件了。&lt;/p></description></item><item><title>Archlinux下安装并配置lnmp环境</title><link>https://blog.shiroko.one/record/archlinux_lnmp.html</link><pubDate>Thu, 30 Nov 2023 11:07:00 +0800</pubDate><guid>https://blog.shiroko.one/record/archlinux_lnmp.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post Archlinux下安装并配置lnmp环境" />&lt;p>最近把编译用的主机换个发行版，最开始用的是debian，结果现在桌面环境进不去了（而且是一引导完成就所有输入、输入都没反应，但是ssh能登陆，很奇怪），懒得去查原因就选择换个环境。本来用的almalinux，无奈真的不喜欢gnome，自己装了kde之后ibus无论怎样都打不出中文，最后还是上了arch。
 无论是宝塔还是lnmp.org都没有对arch系进行适配，网上也有很多一步步排错安装的教程，但是看着一步步的报错再去核查原因着实难受，最后还是选择自己装最基础的nginx+php+mysql。&lt;/p>
 &lt;h4 id="安装nginx">安装nginx
 &lt;/h4>&lt;p>archlinux软件包里面有nginx和nginx-mainline（当前最新是1.25.3)两个版本，nginx版本较老且两个版本之间有冲突，故安装nginx-mainline。&lt;/p>
@@ -7300,7 +7300,7 @@ alt="php访问测试"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">extension=mysqli
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>修改成&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">extension=/usr/lib/php/modules/mysqli.so
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>重启php-fpm服务即可正常运行。&lt;/p></description></item><item><title>[软件推荐]搭建简易代理服务器</title><link>https://blog.tama.guru/software/3proxy.html</link><pubDate>Mon, 27 Nov 2023 11:10:00 +0800</pubDate><guid>https://blog.tama.guru/software/3proxy.html</guid><description>&lt;p>我在远端有一台服务器，因为某些原因需要用这台服务器作为流量出口，当然可以通过搭建某些软件配置成V*N访问，但是那不是我想要的（因为远端的服务器配置太低了）。除了传统的ss类软件，我找到了3proxy这个小东西。&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>重启php-fpm服务即可正常运行。&lt;/p></description></item><item><title>[软件推荐]搭建简易代理服务器</title><link>https://blog.shiroko.one/software/3proxy.html</link><pubDate>Mon, 27 Nov 2023 11:10:00 +0800</pubDate><guid>https://blog.shiroko.one/software/3proxy.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [软件推荐]搭建简易代理服务器" />&lt;p>我在远端有一台服务器，因为某些原因需要用这台服务器作为流量出口，当然可以通过搭建某些软件配置成V*N访问，但是那不是我想要的（因为远端的服务器配置太低了）。除了传统的ss类软件，我找到了3proxy这个小东西。&lt;/p>
 &lt;p>软件是支持Windows和linux的，我在本地搭建了个debian虚拟机，根据我的配置安装软件：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># wget https://github.com/3proxy/3proxy/releases/download/0.9.4/3proxy-0.9.4.x86_64.deb&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># dpkg -i 3proxy-0.9.4.x86_64.deb &lt;/span>
@@ -7384,7 +7384,7 @@ alt="php访问测试"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> └─2591424 /bin/3proxy /etc/3proxy/3proxy.cfg
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">Mar &lt;span class="m">04&lt;/span> 11:05:40 VM-0-11-opencloudos systemd&lt;span class="o">[&lt;/span>1&lt;span class="o">]&lt;/span>: Started 3proxy.service - 3proxy tiny proxy server.
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>使用ruleproject搭建自己的typecho程序客户端</title><link>https://blog.tama.guru/record/ruleproject.html</link><pubDate>Fri, 17 Nov 2023 23:12:00 +0800</pubDate><guid>https://blog.tama.guru/record/ruleproject.html</guid><description>&lt;p>卧槽牛皮，这东西牛啊！通过这个教程已经成功弄出了安卓端apk并正常使用！
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>使用ruleproject搭建自己的typecho程序客户端</title><link>https://blog.shiroko.one/record/ruleproject.html</link><pubDate>Fri, 17 Nov 2023 23:12:00 +0800</pubDate><guid>https://blog.shiroko.one/record/ruleproject.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 使用ruleproject搭建自己的typecho程序客户端" />&lt;p>卧槽牛皮，这东西牛啊！通过这个教程已经成功弄出了安卓端apk并正常使用！
 本站安卓客户端：&lt;a class="link" href="https://share.tama.guru/d/App/Android/latest_release.apk" target="_blank" rel="noopener"
 >https://share.tama.guru/d/App/Android/latest_release.apk&lt;/a>
 &lt;/br>本站自签证iOS端：&lt;a class="link" href="https://share.tama.guru/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig" target="_blank" rel="noopener"
@@ -7711,7 +7711,7 @@ alt="打包"
 &lt;/h3>&lt;h4 id="阿里云oss防盗链">阿里云OSS防盗链
 &lt;/h4>&lt;p>需要在防盗链白名单中添加&amp;quot;-&amp;quot;，否则app端资源无法显示。&lt;/p>
 &lt;h4 id="添加表情包">添加表情包
-&lt;/h4>&lt;p>资源位于&lt;code>RuleApp-master\unpackage\dist\dev\app-plus\static\app-plus\owo&lt;/code>、&lt;code>RuleApp-master\static\app-plus\owo&lt;/code>以及&lt;code>C:\Users\Tamakyi Gekka\Downloads\RuleApp-master\RuleApp-master\static\h5\owo&lt;/code>下。需要修改&lt;code>OwO.js&lt;/code>并根据路径添加对应资源。&lt;/p></description></item><item><title>[好软推荐]Winlator 在安卓上运行exe程序的更好方案</title><link>https://blog.tama.guru/software/Winlator.html</link><pubDate>Sun, 12 Nov 2023 13:51:00 +0800</pubDate><guid>https://blog.tama.guru/software/Winlator.html</guid><description>&lt;p>20250507注：建议直接用盖世游戏，相对更友好，详见
+&lt;/h4>&lt;p>资源位于&lt;code>RuleApp-master\unpackage\dist\dev\app-plus\static\app-plus\owo&lt;/code>、&lt;code>RuleApp-master\static\app-plus\owo&lt;/code>以及&lt;code>C:\Users\Tamakyi Gekka\Downloads\RuleApp-master\RuleApp-master\static\h5\owo&lt;/code>下。需要修改&lt;code>OwO.js&lt;/code>并根据路径添加对应资源。&lt;/p></description></item><item><title>[好软推荐]Winlator 在安卓上运行exe程序的更好方案</title><link>https://blog.shiroko.one/software/Winlator.html</link><pubDate>Sun, 12 Nov 2023 13:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/Winlator.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post [好软推荐]Winlator 在安卓上运行exe程序的更好方案" />&lt;p>20250507注：建议直接用盖世游戏，相对更友好，详见
 &lt;a href="https://blog.tama.guru/record/gamehub.html">盖世游戏-意外好用的windows游戏模拟器&lt;/a>&lt;/p>
 &lt;p>从安卓4.x时代开始我便开始想着能不能在手机上运行一些电脑上的游戏，比如红色警戒还有某些Galgame，但是受制于当时的硬件机能，exgear这类的软件运行起来效果并不好，最直观的体现就是卡顿，或者就是直接跑不起来。网上流传的exgear版本非常多，就算放到现在实际体验下来也经常碰到这样那样的毛病。在体验了几天Winlator之后，感觉相对于exgear更稳定一些，偶尔有闪退（我用的鸿蒙4.0，不知道有没有这方面的关系），但还是挺不错的，出门在外想推点小游戏也不用带笨重的掌机了。&lt;/p>
 &lt;h3 id="项目地址">项目地址
@@ -7829,7 +7829,7 @@ alt="截图1"
 &lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655067bee434d.png"
 loading="lazy"
 alt="截图2"
->&lt;/p></description></item><item><title>一个新的kindle越狱方案（适用于5.16.2.1.1以下）</title><link>https://blog.tama.guru/record/LanguageBreak.html</link><pubDate>Mon, 30 Oct 2023 11:56:00 +0800</pubDate><guid>https://blog.tama.guru/record/LanguageBreak.html</guid><description>&lt;p>10月29日，Github用户&lt;a class="link" href="https://github.com/notmarek" target="_blank" rel="noopener"
+>&lt;/p></description></item><item><title>一个新的kindle越狱方案（适用于5.16.2.1.1以下）</title><link>https://blog.shiroko.one/record/LanguageBreak.html</link><pubDate>Mon, 30 Oct 2023 11:56:00 +0800</pubDate><guid>https://blog.shiroko.one/record/LanguageBreak.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 一个新的kindle越狱方案（适用于5.16.2.1.1以下）" />&lt;p>10月29日，Github用户&lt;a class="link" href="https://github.com/notmarek" target="_blank" rel="noopener"
 >notmarek&lt;/a>发布了一个仓库&lt;a class="link" href="https://github.com/notmarek/LanguageBreak" target="_blank" rel="noopener"
 >LanguageBreak&lt;/a>，内容是版本号&amp;lt;=5.16.2.1.1的kindle设备的越狱（截至10月30日官网最新版本号为5.16.4），而在此之前仅5.14.2及以下的版本才有机会越狱。&lt;/p>
 &lt;p>作者对此项目的介绍在：&lt;a class="link" href="https://www.mobileread.com/forums/showthread.php?t=356872" target="_blank" rel="noopener"
@@ -7924,7 +7924,7 @@ KPW2（5.12.2.2）
 4.选择 &amp;ldquo;更新你的 Kindle&amp;rdquo;，安装自定义修复程序
 5.这将使您的设备退出演示模式，并清理不需要的越狱文件。&lt;/p>&lt;/blockquote>
 &lt;hr>
-&lt;p>过段时间我拿自己的KPW3试试（反正我有TTL线，随时跑路）&lt;/p></description></item><item><title>更换了tama.host的模板，现在更像个导航页了</title><link>https://blog.tama.guru/default/tama-host-remake.html</link><pubDate>Sat, 28 Oct 2023 01:03:08 +0800</pubDate><guid>https://blog.tama.guru/default/tama-host-remake.html</guid><description>&lt;p>导航站的地址不变，依旧是&lt;a class="link" href="https://tama.host/" target="_blank" rel="noopener"
+&lt;p>过段时间我拿自己的KPW3试试（反正我有TTL线，随时跑路）&lt;/p></description></item><item><title>更换了tama.host的模板，现在更像个导航页了</title><link>https://blog.shiroko.one/default/tama-host-remake.html</link><pubDate>Sat, 28 Oct 2023 01:03:08 +0800</pubDate><guid>https://blog.shiroko.one/default/tama-host-remake.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 更换了tama.host的模板，现在更像个导航页了" />&lt;p>导航站的地址不变，依旧是&lt;a class="link" href="https://tama.host/" target="_blank" rel="noopener"
 >https://tama.host/&lt;/a>，只不过原来的版本就只有一个搜索框（其实右侧可以打开导航列表，但是不明显），而且当时脑子一抽用了黄黑做网站logo，我在外面打开自己的网站都脸红！
 而新的导航页基于&lt;a class="link" href="https://github.com/ch3nnn/webstack-go" target="_blank" rel="noopener"
 >webstack-go项目&lt;/a>，界面简洁干净，且可以选择后台添加内容（纯静态版本就需要手动修改html，上班时间我是打开一个小小的窗口一点点的改，里面天量的div一不小心就错删）。
@@ -7942,7 +7942,7 @@ alt="首页"
 &lt;li>把部分静态资源文件扔到OSS上。目前主要是CSS和JS文件以及部分的图片，字体因为阿里云跨域问题保留使用fontawesome和lineicons，至于图标，等以后添加得差不多了再上传。&lt;/li>
 &lt;li>原来本站的匿名提问箱使用的部分资源位于tama.host下，更换之后这部分无法访问（具体就是10月26日晚至27日中午访问提问箱会出现首页弹窗报错，部分内容不显示），现已新增二级域名并迁移。&lt;/li>
 &lt;li>把我edge浏览器上杂七杂八的标签整理汇总并分享，后续有好东西会慢慢增加。&lt;/li>
-&lt;/ul></description></item><item><title>使用github部署多个静态网站</title><link>https://blog.tama.guru/record/github_muti_pages.html</link><pubDate>Wed, 25 Oct 2023 23:16:29 +0800</pubDate><guid>https://blog.tama.guru/record/github_muti_pages.html</guid><description>&lt;p>因为有时候需要部署一些静态网站，但是自己的服务器上网站实在太乱了，部署在github便是我最好的选择。
+&lt;/ul></description></item><item><title>使用github部署多个静态网站</title><link>https://blog.shiroko.one/record/github_muti_pages.html</link><pubDate>Wed, 25 Oct 2023 23:16:29 +0800</pubDate><guid>https://blog.shiroko.one/record/github_muti_pages.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 使用github部署多个静态网站" />&lt;p>因为有时候需要部署一些静态网站，但是自己的服务器上网站实在太乱了，部署在github便是我最好的选择。
 默认情况下是只能部署一个网站的，如果需要部署多个就需要自己动手操作一下。&lt;/p>
 &lt;p>操作的大前提是已经部署好自己用户名的网站仓库，例如我的就是&lt;a class="link" href="https://tamakyi.github.io" target="_blank" rel="noopener"
 >tamakyi.github.io&lt;/a>。
@@ -8036,7 +8036,7 @@ alt="Create success"
 &lt;img src="https://r2.337845818.best/oss-to-r2/2023/10/25/653931279ab72.png"
 loading="lazy"
 alt="正常打开"
->&lt;/p></description></item><item><title>在debian下安装headscale的记录</title><link>https://blog.tama.guru/record/headscale.html</link><pubDate>Thu, 14 Sep 2023 00:36:00 +0800</pubDate><guid>https://blog.tama.guru/record/headscale.html</guid><description>&lt;h5 id="什么是headscale">什么是headscale
+>&lt;/p></description></item><item><title>在debian下安装headscale的记录</title><link>https://blog.shiroko.one/record/headscale.html</link><pubDate>Thu, 14 Sep 2023 00:36:00 +0800</pubDate><guid>https://blog.shiroko.one/record/headscale.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 在debian下安装headscale的记录" />&lt;h5 id="什么是headscale">什么是headscale
 &lt;/h5>&lt;p>&lt;code>An open source, self-hosted implementation of the Tailscale control server&lt;/code>
 要说headscale肯定就要先说tailscale，这是一项VPN服务，可让您拥有的设备和应用程序在世界任何地方安全，轻松地访问。它支持使用开源 WireGuard 协议进行加密的点对点连接，这意味着只有专用网络上的设备才能相互通信。
 也就意味着，在任意设备上安装tailscale之后，即可组建一个VPN网络，非常方便的达到内网穿透以及达成一些不可告人的目的。&lt;/p>
@@ -8270,7 +8270,7 @@ alt="正常使用了"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">https://pkgs.tailscale.com/stable/tailscale_{版本号}_{架构}.deb
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>例如：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">https://pkgs.tailscale.com/stable/tailscale_1.56.1_amd64.deb
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>Debian12下通过docker安装homeassistant-hacs</title><link>https://blog.tama.guru/record/homeassistant-hacs-debian12.html</link><pubDate>Fri, 25 Aug 2023 11:58:39 +0800</pubDate><guid>https://blog.tama.guru/record/homeassistant-hacs-debian12.html</guid><description>&lt;p>HACS即&lt;code>Home Assistant Community Store&lt;/code>，整合了很多homeassistant的第三方集成，比如说米家的相关设备，如果使用官方自带的集成，一般只能识别出几个传感器，而且无法控制，如果想要把米家的设备完全接入就需要安装HACS下面的Xiaomi Miot Auto这个集成，安装之后效果如图所示，基本上能实现HASS管理全部米家设备的想法。
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>Debian12下通过docker安装homeassistant-hacs</title><link>https://blog.shiroko.one/record/homeassistant-hacs-debian12.html</link><pubDate>Fri, 25 Aug 2023 11:58:39 +0800</pubDate><guid>https://blog.shiroko.one/record/homeassistant-hacs-debian12.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post Debian12下通过docker安装homeassistant-hacs" />&lt;p>HACS即&lt;code>Home Assistant Community Store&lt;/code>，整合了很多homeassistant的第三方集成，比如说米家的相关设备，如果使用官方自带的集成，一般只能识别出几个传感器，而且无法控制，如果想要把米家的设备完全接入就需要安装HACS下面的Xiaomi Miot Auto这个集成，安装之后效果如图所示，基本上能实现HASS管理全部米家设备的想法。
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/25/64e820b842fb5.png">
 &lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/25/64e820b842fb5.png" alt="安装集成之后的页面" />
@@ -8314,7 +8314,7 @@ alt="安装集成之后的页面"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">wget -O - https://get.hacs.xyz | bash -
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>会自动安装到hass的第三方目录下，安装完成后重启HASS。
 然后在HACS下的集成选择浏览并下载存储库，在其中找到Xiaomi Miot Auto，选择安装。
-安装完成之后在配置-设备与服务-添加集成-选择Xiaomi Miot Auto，然后输入小米账号ID 密码 服务器选择CN，保存之后所有设备就都出来。&lt;/p></description></item><item><title>zsh下miniconda的正确安装方法及换源方法</title><link>https://blog.tama.guru/record/miniconda.html</link><pubDate>Fri, 25 Aug 2023 01:04:56 +0800</pubDate><guid>https://blog.tama.guru/record/miniconda.html</guid><description>&lt;p>Anaconda 是一个用于科学计算的 Python 发行版，支持 Linux, Mac, Windows, 包含了众多流行的科学计算、数据分析的 Python 包。Miniconda 是一个 Anaconda 的轻量级替代，默认只包含了 python 和 conda，但是可以通过 pip 和 conda 来安装所需要的包。通常情况下安装Miniconda构建虚拟环境是很方便的，但是安装过程中会碰到一些奇怪的问题导致使用时一直报错，这里记录一下一个成功的安装方法。&lt;/p>
+安装完成之后在配置-设备与服务-添加集成-选择Xiaomi Miot Auto，然后输入小米账号ID 密码 服务器选择CN，保存之后所有设备就都出来。&lt;/p></description></item><item><title>zsh下miniconda的正确安装方法及换源方法</title><link>https://blog.shiroko.one/record/miniconda.html</link><pubDate>Fri, 25 Aug 2023 01:04:56 +0800</pubDate><guid>https://blog.shiroko.one/record/miniconda.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post zsh下miniconda的正确安装方法及换源方法" />&lt;p>Anaconda 是一个用于科学计算的 Python 发行版，支持 Linux, Mac, Windows, 包含了众多流行的科学计算、数据分析的 Python 包。Miniconda 是一个 Anaconda 的轻量级替代，默认只包含了 python 和 conda，但是可以通过 pip 和 conda 来安装所需要的包。通常情况下安装Miniconda构建虚拟环境是很方便的，但是安装过程中会碰到一些奇怪的问题导致使用时一直报错，这里记录一下一个成功的安装方法。&lt;/p>
 &lt;hr>
 &lt;p>####下载并执行安装脚本&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">chmod +x Miniconda3-latest-Linux-x86_64.sh
@@ -8363,7 +8363,7 @@ alt="安装集成之后的页面"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">report_errors: false
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>保存，然后执行&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">conda update --all
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>可以看到现在更新很快了。&lt;/p></description></item><item><title>通过Cloudflare零信任(cloudflare zero trush)给内网服务器做穿透并搭建webssh的小记</title><link>https://blog.tama.guru/record/cloudflare_webssh_zerotrush.html</link><pubDate>Fri, 18 Aug 2023 14:23:00 +0800</pubDate><guid>https://blog.tama.guru/record/cloudflare_webssh_zerotrush.html</guid><description>&lt;p>通过cloudflare zero trush可以非常快速且方便的搭建内网穿透，而且速度一般情况下可以接受，最重要的是成本很低，你只需要：&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>可以看到现在更新很快了。&lt;/p></description></item><item><title>通过Cloudflare零信任(cloudflare zero trush)给内网服务器做穿透并搭建webssh的小记</title><link>https://blog.shiroko.one/record/cloudflare_webssh_zerotrush.html</link><pubDate>Fri, 18 Aug 2023 14:23:00 +0800</pubDate><guid>https://blog.shiroko.one/record/cloudflare_webssh_zerotrush.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 通过Cloudflare零信任(cloudflare zero trush)给内网服务器做穿透并搭建webssh的小记" />&lt;p>通过cloudflare zero trush可以非常快速且方便的搭建内网穿透，而且速度一般情况下可以接受，最重要的是成本很低，你只需要：&lt;/p>
 &lt;ol>
 &lt;li>一个cloudflare账号&lt;/li>
 &lt;li>一个托管到cloudflare的域名&lt;/li>
@@ -8447,7 +8447,7 @@ ssh是无法直接访问的，但是cloudflare提供了application套件，配�
 &lt;code>Selector&lt;/code>:规则认证方式，以email为例，会要求每次进入网页验证邮箱PIN码
 &lt;code>Value&lt;/code>：规则，与&lt;code>Selector&lt;/code>相关。
 然后点击next。
-在&lt;code>Additional settings&lt;/code>下的&lt;code>Browser rendering&lt;/code>切换为SSH，最后点击&lt;code>add application&lt;/code>即可web访问到ssh了。&lt;/p></description></item><item><title>【转载】一个简单的archlinux安装教程（亲测能用）</title><link>https://blog.tama.guru/record/archlinux_install_guide.html</link><pubDate>Wed, 16 Aug 2023 22:35:00 +0800</pubDate><guid>https://blog.tama.guru/record/archlinux_install_guide.html</guid><description>&lt;p>来自：&lt;a class="link" href="https://www.mivm.cn/archlinux-installation-guide-simple" target="_blank" rel="noopener"
+在&lt;code>Additional settings&lt;/code>下的&lt;code>Browser rendering&lt;/code>切换为SSH，最后点击&lt;code>add application&lt;/code>即可web访问到ssh了。&lt;/p></description></item><item><title>【转载】一个简单的archlinux安装教程（亲测能用）</title><link>https://blog.shiroko.one/record/archlinux_install_guide.html</link><pubDate>Wed, 16 Aug 2023 22:35:00 +0800</pubDate><guid>https://blog.shiroko.one/record/archlinux_install_guide.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 【转载】一个简单的archlinux安装教程（亲测能用）" />&lt;p>来自：&lt;a class="link" href="https://www.mivm.cn/archlinux-installation-guide-simple" target="_blank" rel="noopener"
 >https://www.mivm.cn/archlinux-installation-guide-simple&lt;/a>&lt;/p>
 &lt;hr>
 &lt;p>###硬盘分区
@@ -8803,7 +8803,7 @@ dolphin = 文件管理器、ark = 压缩工具、kwrite = 文本编辑器、gwen
 &lt;p>Synaptics 触摸板：https://wiki.archlinux.org/title/Touchpad_Synaptics，建议 Synaptics 触摸板的笔记本用户阅读。&lt;/p>
 &lt;p>Bash：https://wiki.archlinux.org/title/Bash&lt;/p>
 &lt;p>腾讯 QQ：https://wiki.archlinux.org/title/Tencent_QQ&lt;/p>
-&lt;p>中国大陆用户的推荐解决方案：https://wiki.archlinux.org/title/General_recommendations#中国大陆用户的推荐解决方案&lt;/p></description></item><item><title>[nonebot插件]修仙2.0框架的帮助合辑</title><link>https://blog.tama.guru/record/xiuxian2-0.html</link><pubDate>Tue, 15 Aug 2023 00:28:41 +0800</pubDate><guid>https://blog.tama.guru/record/xiuxian2-0.html</guid><description>&lt;p>这玩意的内容是真的多&amp;hellip;光是帮助就好长，看都看不过来，这里做个汇总。&lt;/p>
+&lt;p>中国大陆用户的推荐解决方案：https://wiki.archlinux.org/title/General_recommendations#中国大陆用户的推荐解决方案&lt;/p></description></item><item><title>[nonebot插件]修仙2.0框架的帮助合辑</title><link>https://blog.shiroko.one/record/xiuxian2-0.html</link><pubDate>Tue, 15 Aug 2023 00:28:41 +0800</pubDate><guid>https://blog.shiroko.one/record/xiuxian2-0.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [nonebot插件]修仙2.0框架的帮助合辑" />&lt;p>这玩意的内容是真的多&amp;hellip;光是帮助就好长，看都看不过来，这里做个汇总。&lt;/p>
 &lt;hr>
 &lt;p>###帮助内容整合：
 ####1、我要修仙:进入修仙模式
@@ -8919,7 +8919,7 @@ dolphin = 文件管理器、ark = 压缩工具、kwrite = 文本编辑器、gwen
 #####20.a.4、虚神界修炼:加入对应的修炼时间,即可在虚神界修炼&amp;quot;
 ####21、修仙适配:将1的境界适配到2
 ####22、启用/禁用修仙功能:当前群开启或关闭修仙功能
-####23、更新记录:获取插件最新内容&lt;/p></description></item><item><title>一种很新的群晖安装方法</title><link>https://blog.tama.guru/record/new_dsm_install.html</link><pubDate>Sat, 12 Aug 2023 16:26:00 +0800</pubDate><guid>https://blog.tama.guru/record/new_dsm_install.html</guid><description>&lt;p>这个方法需要一个叫做&amp;quot;arpl&amp;quot;的固件（链接：&lt;a class="link" href="https://github.com/fbelavenuto/arpl/releases" target="_blank" rel="noopener"
+####23、更新记录:获取插件最新内容&lt;/p></description></item><item><title>一种很新的群晖安装方法</title><link>https://blog.shiroko.one/record/new_dsm_install.html</link><pubDate>Sat, 12 Aug 2023 16:26:00 +0800</pubDate><guid>https://blog.shiroko.one/record/new_dsm_install.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 一种很新的群晖安装方法" />&lt;p>这个方法需要一个叫做&amp;quot;arpl&amp;quot;的固件（链接：&lt;a class="link" href="https://github.com/fbelavenuto/arpl/releases" target="_blank" rel="noopener"
 >https://github.com/fbelavenuto/arpl/releases&lt;/a>），其特点是引导式安装，不需要手工提取&lt;code>grup.cfg&lt;/code>修改相关文件，相对较为简单。
 ###1.下载和安装
 去上面的网站下载对应版本的zip包，解压并使用Win32DiskImager之类的工具写入U盘。
@@ -9118,7 +9118,7 @@ alt="选择固件"
 可能是硬盘插错，U盘VID PID没正确配置，又或者是引导文件有问题，一切皆有可能。
 ####2.作者更新不及时？
 尝试其他同类项目：&lt;a class="link" href="https://github.com/AuxXxilium/arc/releases" target="_blank" rel="noopener"
->https://github.com/AuxXxilium/arc/releases&lt;/a>&lt;/p></description></item><item><title>记录在raspbian上折腾pikvm的失败过程</title><link>https://blog.tama.guru/record/pikvm_with_raspbian.html</link><pubDate>Thu, 10 Aug 2023 18:02:00 +0800</pubDate><guid>https://blog.tama.guru/record/pikvm_with_raspbian.html</guid><description>&lt;p>###前言
+>https://github.com/AuxXxilium/arc/releases&lt;/a>&lt;/p></description></item><item><title>记录在raspbian上折腾pikvm的失败过程</title><link>https://blog.shiroko.one/record/pikvm_with_raspbian.html</link><pubDate>Thu, 10 Aug 2023 18:02:00 +0800</pubDate><guid>https://blog.shiroko.one/record/pikvm_with_raspbian.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 记录在raspbian上折腾pikvm的失败过程" />&lt;p>###前言
 很久之前买过一款kvm套件，基于树莓派4b的拓展版，能够通过USB和跳线起到控制设备开关机以及远程操作的作用，但是&lt;a class="link" href="https://pikvm.org/" target="_blank" rel="noopener"
 >pikvm官方&lt;/a>只发布了基于32位archlinuxarm的固件，在其官网的QA处有这么一段描述：&lt;/p>
 &lt;blockquote>
@@ -9823,7 +9823,7 @@ alt="discord"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="p">[&lt;/span>&lt;span class="mi">2023&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="mi">08&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="mi">10&lt;/span> &lt;span class="mi">23&lt;/span>&lt;span class="p">:&lt;/span>&lt;span class="mi">36&lt;/span>&lt;span class="p">:&lt;/span>&lt;span class="mi">26&lt;/span>&lt;span class="p">]&lt;/span> &lt;span class="p">[&lt;/span>&lt;span class="n">Log&lt;/span>&lt;span class="p">]&lt;/span> &lt;span class="n">wait&lt;/span> &lt;span class="k">for&lt;/span> &lt;span class="n">janus&lt;/span> &lt;span class="n">service&lt;/span>
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>但是依然有好几个服务还没运行成功（janus 和 ustreamer)&amp;hellip;.再慢慢改吧。&lt;/p>
 &lt;hr>
-&lt;p>不改了，去死吧。&lt;/p></description></item><item><title>记“杜苏芮”给京津冀带来的一点小小的台风震撼</title><link>https://blog.tama.guru/agkey/DOKSURI_JJJ.html</link><pubDate>Thu, 03 Aug 2023 01:43:00 +0800</pubDate><guid>https://blog.tama.guru/agkey/DOKSURI_JJJ.html</guid><description>&lt;p>2023年7月28日9时55分，2305号台风“杜苏芮”在福建省晋江市沿海登陆，登陆时最大风力15级（强台风级），为1949年以来登陆福建第二强台风。在给福建、浙江等地带来强降水之后，7月29日上午，“杜苏芮”在安徽省安庆市宿松县境内减弱为热带低压，中央气象台于29日11时对其停止编号。然而，其剩余环流对京津冀地区带来的影响才刚刚开始。&lt;/p>
+&lt;p>不改了，去死吧。&lt;/p></description></item><item><title>记“杜苏芮”给京津冀带来的一点小小的台风震撼</title><link>https://blog.shiroko.one/agkey/DOKSURI_JJJ.html</link><pubDate>Thu, 03 Aug 2023 01:43:00 +0800</pubDate><guid>https://blog.shiroko.one/agkey/DOKSURI_JJJ.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 记“杜苏芮”给京津冀带来的一点小小的台风震撼" />&lt;p>2023年7月28日9时55分，2305号台风“杜苏芮”在福建省晋江市沿海登陆，登陆时最大风力15级（强台风级），为1949年以来登陆福建第二强台风。在给福建、浙江等地带来强降水之后，7月29日上午，“杜苏芮”在安徽省安庆市宿松县境内减弱为热带低压，中央气象台于29日11时对其停止编号。然而，其剩余环流对京津冀地区带来的影响才刚刚开始。&lt;/p>
 &lt;p>
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/03/64ca94fa4723c.jpg">
@@ -9850,7 +9850,7 @@ alt="海河流域水系图.jpg"
 当洪水来临时，水库的另一个重要功能则是削峰，就拿本次泄洪的黄壁庄水库举例，7月30日23时入库流量3615立方米每秒，7月31日5时黄壁庄水库的泄洪量只有1600立方米每秒，水库通过延缓、削弱洪峰，给下游地区争取到了疏散人员的时间。如果没有水库呢？图2红色虚线框内是本次同样受灾严重的涿州、永定河沿岸地区，上游拒马河降水量大，且没有大型水库拦蓄洪水，山洪就直接冲击到涿州市区造成城区内涝群众被困，后汇入永定河给北京带来巨大防汛压力……
 京津冀一盘棋，京津冀一体化。天灾面前，献县四十八村为了给天津减轻压力，淹了自己的村子，天津为了保障永定河泄洪入海，紧急转移了滨海新区、静海区、西青区、武清区多少群众，都是为了让洪水尽快排走别再淹京津冀啊。在这里向献县泛区、永定河泛区、京津冀所有撤离的居民们说一声谢谢！再强的大局意识，没有了他们的配合，也都只是一场空谈。&lt;/p>
 &lt;p>后记：
-谈一谈我对这轮降水的印象吧。我见过比这猛烈的大风、大雨甚至冰雹，但持续时间都很短，最长也没有超过一天的。这次的大雨几乎是连续下了三天，也确实震撼到了我，感觉空气都变湿了，或许也算是南方梅雨季三天体验卡了？好在我的城市受灾并不严重，希望灾区的人们能快快渡过难关吧。&lt;/p></description></item><item><title>记一次KPW3拆机降级</title><link>https://blog.tama.guru/record/264.html</link><pubDate>Sun, 23 Jul 2023 22:40:00 +0800</pubDate><guid>https://blog.tama.guru/record/264.html</guid><description>&lt;blockquote>
+谈一谈我对这轮降水的印象吧。我见过比这猛烈的大风、大雨甚至冰雹，但持续时间都很短，最长也没有超过一天的。这次的大雨几乎是连续下了三天，也确实震撼到了我，感觉空气都变湿了，或许也算是南方梅雨季三天体验卡了？好在我的城市受灾并不严重，希望灾区的人们能快快渡过难关吧。&lt;/p></description></item><item><title>记一次KPW3拆机降级</title><link>https://blog.shiroko.one/record/264.html</link><pubDate>Sun, 23 Jul 2023 22:40:00 +0800</pubDate><guid>https://blog.shiroko.one/record/264.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 记一次KPW3拆机降级" />&lt;blockquote>
 &lt;p>&amp;ldquo;亚马逊将于一年之后即2023年6月30日，在中国停止Kindle电子书店的运营。在此之后，您将不能购买新的电子书。对于已经购买的电子书，您可以在2024年6月30日之前下载，并且可以在此后继续阅读。&amp;rdquo;&lt;/p>&lt;/blockquote>
 &lt;p>以上公告来自亚马逊。这意味着6月30日起Kindle的国内线上服务将不再完整，需要完整的服务需要申请一个其他地区的亚马逊账号，但是国外的亚马逊商城中文书籍极少甚至有些地区没有，趁这个机会我就想把手头的KPW3越个狱。
 之所以要拆机是因为KPW3当前免拆机越狱的最后一个版本是5.14.2（来源：&lt;a class="link" href="https://bookfere.com/post/406.html" target="_blank" rel="noopener"
@@ -9997,7 +9997,7 @@ alt="正在安装更新"
 &lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c65790d27fa.png"
 loading="lazy"
 alt="降级成功"
->&lt;/p></description></item><item><title>Vultr免费服务器体验</title><link>https://blog.tama.guru/record/vultr-free-instance.html</link><pubDate>Sun, 16 Jul 2023 01:35:27 +0800</pubDate><guid>https://blog.tama.guru/record/vultr-free-instance.html</guid><description>&lt;p>今年年初的时候Vultr推出了免费服务器计划，只要满足以下条件就能申请一台服务器：&lt;/p>
+>&lt;/p></description></item><item><title>Vultr免费服务器体验</title><link>https://blog.shiroko.one/record/vultr-free-instance.html</link><pubDate>Sun, 16 Jul 2023 01:35:27 +0800</pubDate><guid>https://blog.shiroko.one/record/vultr-free-instance.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post Vultr免费服务器体验" />&lt;p>今年年初的时候Vultr推出了免费服务器计划，只要满足以下条件就能申请一台服务器：&lt;/p>
 &lt;ul>
 &lt;li>绑定了信用卡&lt;/li>
 &lt;li>开启2FA&lt;/li>
@@ -10125,7 +10125,7 @@ alt="D4"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">debian-12.0.0-amd64-DVD-1.iso 100%[===========================================================================================================================================&amp;gt;] 3.66G 87.3MB/s in 46s
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">2023-07-15 17:25:41 (81.9 MB/s) - ‘debian-12.0.0-amd64-DVD-1.iso’ saved [3931095040/3931095040]
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>欸欸欸 (ﾟ∀。)&lt;/p></description></item><item><title>搭了个基于NekoBox的提问箱！</title><link>https://blog.tama.guru/record/tamabox.html</link><pubDate>Sat, 03 Jun 2023 14:36:00 +0800</pubDate><guid>https://blog.tama.guru/record/tamabox.html</guid><description>&lt;p>之前接触过NekoBox这个匿名提问箱，非常小巧，界面简洁不花哨，非常有好感。但是因为一些不方便说明的原因，作者把原站关闭了（&lt;strong>更正，作者已经重新开放原站了&lt;/strong>），实在可惜。好在他有把源码放到github（引路：https://github.com/NekoWheel/NekoBox)，虽然基本上相当于没有教程，而且使用过程中有好多报错。经过搭建之后半天摸索，现在功能基本上都正常了。
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>欸欸欸 (ﾟ∀。)&lt;/p></description></item><item><title>搭了个基于NekoBox的提问箱！</title><link>https://blog.shiroko.one/record/tamabox.html</link><pubDate>Sat, 03 Jun 2023 14:36:00 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 搭了个基于NekoBox的提问箱！" />&lt;p>之前接触过NekoBox这个匿名提问箱，非常小巧，界面简洁不花哨，非常有好感。但是因为一些不方便说明的原因，作者把原站关闭了（&lt;strong>更正，作者已经重新开放原站了&lt;/strong>），实在可惜。好在他有把源码放到github（引路：https://github.com/NekoWheel/NekoBox)，虽然基本上相当于没有教程，而且使用过程中有好多报错。经过搭建之后半天摸索，现在功能基本上都正常了。
 在此基础上，我引入并魔改了几个js实现了页面二维码以及自定义前景色背景色等小功能，另一方面则是尽量把可以部署的资源都部署到OSS上以实现更快速的访问。
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4051a4908d.jpg">
@@ -10191,7 +10191,7 @@ alt="2023-06-03T06:34:41.png"
 >
 如果你正好需要这样一个提问箱，不妨试试，有需要的话也可以自己搭建，最后，欢迎大家向我提问 ::acfun:1001::
 &lt;a class="link" href="https://box.tama.guru/_/tamakyi" target="_blank" rel="noopener"
->小狼的提问箱 - 狼的提问箱&lt;/a>&lt;/p></description></item><item><title>在技嘉B550M上成功点亮并使用（但不完美）DG1教程</title><link>https://blog.tama.guru/record/dg1_with_b550m.html</link><pubDate>Wed, 10 May 2023 23:24:00 +0800</pubDate><guid>https://blog.tama.guru/record/dg1_with_b550m.html</guid><description>&lt;p>先上结果：
+>小狼的提问箱 - 狼的提问箱&lt;/a>&lt;/p></description></item><item><title>在技嘉B550M上成功点亮并使用（但不完美）DG1教程</title><link>https://blog.shiroko.one/record/dg1_with_b550m.html</link><pubDate>Wed, 10 May 2023 23:24:00 +0800</pubDate><guid>https://blog.shiroko.one/record/dg1_with_b550m.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 在技嘉B550M上成功点亮并使用（但不完美）DG1教程" />&lt;p>先上结果：
 &lt;img src="https://r2.337845818.best/oss-to-r2/2023/05/10/645bafc914fe4.png" alt="image0" loading="lazy" style="max-width: 100%; height: auto;">
 所以网上关于这张卡无法在AMD的平台上跑这个说法基本上宣告破产了&amp;hellip;&amp;hellip;
 但是在我B550M这个平台上安装上这卡并不容易，不仅是兼容性层面，还有物理层面问题（我的主卡3060ti实在是太大，直接把两个PCIe口占据了。。。而直接用PCIe延长线也是因为底座过高而无法安装。
@@ -10219,7 +10219,7 @@ alt="2023-06-03T06:34:41.png"
 PS2:点亮后如果把3060TI拔了（即单卡启动）仍然无法显示，在3060TI上插上HDMI后就都正常显示了。
 PS3:把DG1上的线都插到3060TI上之后卡顿问题有所缓解但仍有发生。
 PS4:对于PS1提到的问题，我发现，双显示器情况下把两条视频线分别插入两张显卡，不会发生卡顿。
-PS5:在微星H510M爆破弹上开启UEFI resizebar above 4g和安全启动，关闭快速启动，无法点亮。拔掉电源和bios电池放电也无法启动，再插上核显（10400的uhd630）输出时有一定概率花屏。&lt;/p></description></item><item><title>记一次VBios的升级和resizebar的开启</title><link>https://blog.tama.guru/record/3060ti_vbiosupdate_sizebar.html</link><pubDate>Sun, 07 May 2023 23:28:00 +0800</pubDate><guid>https://blog.tama.guru/record/3060ti_vbiosupdate_sizebar.html</guid><description>&lt;p>首先科普一下resize bar是什么：&lt;/p>
+PS5:在微星H510M爆破弹上开启UEFI resizebar above 4g和安全启动，关闭快速启动，无法点亮。拔掉电源和bios电池放电也无法启动，再插上核显（10400的uhd630）输出时有一定概率花屏。&lt;/p></description></item><item><title>记一次VBios的升级和resizebar的开启</title><link>https://blog.shiroko.one/record/3060ti_vbiosupdate_sizebar.html</link><pubDate>Sun, 07 May 2023 23:28:00 +0800</pubDate><guid>https://blog.shiroko.one/record/3060ti_vbiosupdate_sizebar.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 记一次VBios的升级和resizebar的开启" />&lt;p>首先科普一下resize bar是什么：&lt;/p>
 &lt;blockquote>
 &lt;p>可调整大小的 BAR 是一种可选的 PCI Express 接口技术。当您在游戏中的世界中移动时，GPU 内存 （VRAM） 会通过许多小型 CPU 不断传输纹理、着色器和几何体到 GPU 的传输。随着现代游戏资产规模的不断增长，这导致了大量的转移。使用可调整大小的 BAR，可以根据需要请求资产并完整发送，因此 CPU 可以有效地访问整个帧缓冲区。如果发出多个请求，传输可以同时进行，而不是排队。（来自&lt;a class="link" href="https://www.nvidia.com/en-us/geforce/news/geforce-rtx-30-series-resizable-bar-support/" target="_blank" rel="noopener"
 >Nvidia官网&lt;/a>)&lt;/p>&lt;/blockquote>
@@ -10363,7 +10363,7 @@ loading="lazy"
 alt="BAR1原来只有256，现在变成8192，即全卡显存大小"
 >
 完事手工。 ::acfun:06::
-[button color=&amp;ldquo;danger&amp;rdquo;]再次警告！刷写VBIOS操作不当可能会导致显卡变砖！[/button]&lt;/p></description></item><item><title>AMD直播推流真的就是一坨答辩！</title><link>https://blog.tama.guru/default/adm_stream.html</link><pubDate>Sun, 07 May 2023 16:57:09 +0800</pubDate><guid>https://blog.tama.guru/default/adm_stream.html</guid><description>&lt;p>AMD在编解码这一块就是一坨大便！
+[button color=&amp;ldquo;danger&amp;rdquo;]再次警告！刷写VBIOS操作不当可能会导致显卡变砖！[/button]&lt;/p></description></item><item><title>AMD直播推流真的就是一坨答辩！</title><link>https://blog.shiroko.one/default/adm_stream.html</link><pubDate>Sun, 07 May 2023 16:57:09 +0800</pubDate><guid>https://blog.shiroko.one/default/adm_stream.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post AMD直播推流真的就是一坨答辩！" />&lt;p>AMD在编解码这一块就是一坨大便！
 最近把平台从Intel转到AMD，现在家里的两台机器已经是清一色的红厂CPU了。&lt;/p>
 &lt;table>
 &lt;thead>
@@ -10584,7 +10584,7 @@ alt="DG1外观"
 &lt;/tr>
 &lt;/tbody>
 &lt;/table>
-看起来好像还真有点那回事。今天下单了一张，过段时间到货了测试看看。</description></item><item><title>解决AcFunLive的mirai机器人无法使用的问题</title><link>https://blog.tama.guru/record/acfunlive-mirai.html</link><pubDate>Fri, 05 May 2023 23:35:47 +0800</pubDate><guid>https://blog.tama.guru/record/acfunlive-mirai.html</guid><description>&lt;p>*注意，mirai无法启动仅针对在windows下使用时出现，linux并无此问题。&lt;/p>
+看起来好像还真有点那回事。今天下单了一张，过段时间到货了测试看看。</description></item><item><title>解决AcFunLive的mirai机器人无法使用的问题</title><link>https://blog.shiroko.one/record/acfunlive-mirai.html</link><pubDate>Fri, 05 May 2023 23:35:47 +0800</pubDate><guid>https://blog.shiroko.one/record/acfunlive-mirai.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 解决AcFunLive的mirai机器人无法使用的问题" />&lt;p>*注意，mirai无法启动仅针对在windows下使用时出现，linux并无此问题。&lt;/p>
 &lt;p>使用最新的acfunlive源码编译windows-gui并使用时发现，执行
 &lt;code>acfunlive.exe -mirai&lt;/code>
 会直接开始程序的运行，跳过mirai登录验证场景并报错：
@@ -10656,7 +10656,7 @@ loading="lazy"
 alt="2023-05-05T15:34:40.png"
 >
 如果提示要扫码，那么会在acfunlive的目录下有一个&lt;code>qqqrcode.png&lt;/code>文件，打开用手机扫码登录即可。&lt;/li>
-&lt;/ol></description></item><item><title>4G开发板EC200A的初次使用记录</title><link>https://blog.tama.guru/record/EC200A-CN.html</link><pubDate>Wed, 19 Apr 2023 23:06:55 +0800</pubDate><guid>https://blog.tama.guru/record/EC200A-CN.html</guid><description>&lt;p>本来是想买个随身WIFI，以便家里突然断网/断电的时候能够用手头上多余的一张SIM卡开个应急热点，但是去淘宝搜了一圈，成品随身WIFI要么说经常断网，要么就是无法使用自己的卡，要么就是能插自己的卡，但是只能插物联网卡或是插一张之后就不能插别的卡了（卡和机器绑定了），可玩性极差。然后想想家里还有一坨树莓派，用充电宝供电，能不能在这个基础上整些模块。
+&lt;/ol></description></item><item><title>4G开发板EC200A的初次使用记录</title><link>https://blog.shiroko.one/record/EC200A-CN.html</link><pubDate>Wed, 19 Apr 2023 23:06:55 +0800</pubDate><guid>https://blog.shiroko.one/record/EC200A-CN.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 4G开发板EC200A的初次使用记录" />&lt;p>本来是想买个随身WIFI，以便家里突然断网/断电的时候能够用手头上多余的一张SIM卡开个应急热点，但是去淘宝搜了一圈，成品随身WIFI要么说经常断网，要么就是无法使用自己的卡，要么就是能插自己的卡，但是只能插物联网卡或是插一张之后就不能插别的卡了（卡和机器绑定了），可玩性极差。然后想想家里还有一坨树莓派，用充电宝供电，能不能在这个基础上整些模块。
 于是，在搜索了相关材料之后，选择了移远的EC200A-CN。
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/04/19/643ffc0ca404b.png">
@@ -10788,7 +10788,7 @@ alt="2023-04-19T15:03:11.png"
 loading="lazy"
 alt="2023-04-19T15:05:34.png"
 >
-可以看到成功PING通了，第一个包的延迟很高，但是后面就慢慢好起来了。 ::acfun:2002::&lt;/p></description></item><item><title>PVE安装后续优化</title><link>https://blog.tama.guru/record/pve_install.html</link><pubDate>Sun, 12 Mar 2023 01:43:00 +0800</pubDate><guid>https://blog.tama.guru/record/pve_install.html</guid><description>&lt;p>安装PVE并不复杂，相关操作网上一抓一大把此处不再赘述。
+可以看到成功PING通了，第一个包的延迟很高，但是后面就慢慢好起来了。 ::acfun:2002::&lt;/p></description></item><item><title>PVE安装后续优化</title><link>https://blog.shiroko.one/record/pve_install.html</link><pubDate>Sun, 12 Mar 2023 01:43:00 +0800</pubDate><guid>https://blog.shiroko.one/record/pve_install.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post PVE安装后续优化" />&lt;p>安装PVE并不复杂，相关操作网上一抓一大把此处不再赘述。
 此处主要记录一些安装后碰上的问题以及对应的解决方案。
 #####&lt;center>开启硬件直通&lt;/center>#####
 1.首先确保CPU带有虚拟化能力。对于AMD平台，在&lt;code>BIOS的高级&amp;gt;CPU设置&lt;/code>查看是否有能开启&lt;code>SVM Mode&lt;/code>。
@@ -11036,7 +11036,7 @@ alt="2023-03-12T09:06:19.png"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>当前我运行的lxc容器ID是101，因此执行：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">root@docker12:/etc/ssh#
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>这样就能进来了。
-再编辑下&lt;code>/etc/ssh/sshd_config&lt;/code>，把&lt;code>PermitRootLogin&lt;/code>改成&lt;code>yes&lt;/code>，再重启下sshd服务，这次能正常登陆了。&lt;/p></description></item><item><title>解决Debian11安装慢问题的一些歪门邪道</title><link>https://blog.tama.guru/record/debian_install_slow.html</link><pubDate>Wed, 08 Mar 2023 16:02:24 +0800</pubDate><guid>https://blog.tama.guru/record/debian_install_slow.html</guid><description>&lt;p>前几天安装Debian的时候，在&lt;code>Select and install software&lt;/code>过程总是报错后终止安装进程，强制进入下一步安装引导会提示没有安装grub引导器可能会导致无法启动，查了一些资料后都在说是&lt;code>debian-security&lt;/code>这个源在国外，直接连接速度极慢（体现为这一步下载4个文件需要几个小时，而且极大可能会突然连接不上然后安装失败）。
+再编辑下&lt;code>/etc/ssh/sshd_config&lt;/code>，把&lt;code>PermitRootLogin&lt;/code>改成&lt;code>yes&lt;/code>，再重启下sshd服务，这次能正常登陆了。&lt;/p></description></item><item><title>解决Debian11安装慢问题的一些歪门邪道</title><link>https://blog.shiroko.one/record/debian_install_slow.html</link><pubDate>Wed, 08 Mar 2023 16:02:24 +0800</pubDate><guid>https://blog.shiroko.one/record/debian_install_slow.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 解决Debian11安装慢问题的一些歪门邪道" />&lt;p>前几天安装Debian的时候，在&lt;code>Select and install software&lt;/code>过程总是报错后终止安装进程，强制进入下一步安装引导会提示没有安装grub引导器可能会导致无法启动，查了一些资料后都在说是&lt;code>debian-security&lt;/code>这个源在国外，直接连接速度极慢（体现为这一步下载4个文件需要几个小时，而且极大可能会突然连接不上然后安装失败）。
 那么就有说在这一步之前选择&lt;code>不使用网络源&lt;/code>并且按&lt;code>Ctrl+Alt+F2&lt;/code>切换到其他tty：
 修改&lt;code>/target/etc/apt/sources.list&lt;/code>&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">#修改debian-security为国内源或者直接屏蔽掉这一行
@@ -11046,7 +11046,7 @@ alt="2023-03-12T09:06:19.png"
 ###一、全局代理###
 这种方法我还没试过，不过觉得是可行的，需要在路由器或者上级网络配置好全局国外代理。使用手机USB网络或者热点可能有些问题，因为在这一步WIFI和USB网卡驱动还没能安装。
 ###二、拔网线###
-在进入&lt;code>是否选择网络源&lt;/code>这个界面的时候把网线拔了再点下一步，这样就默认只使用本地介质上的资源进行更新。最好不要全程断网（进系统之后你需要自己配置网卡设置）或是在这之前断网（尝试在DHCP配置完成之后、是否选择网络源之前拔掉网线，会有可能导致安装进程卡住。），等待安装完成后再把网线接回去。&lt;/p></description></item><item><title>目前能访问OpenGPT的方法</title><link>https://blog.tama.guru/record/accessofopengpt.html</link><pubDate>Sat, 11 Feb 2023 18:29:00 +0800</pubDate><guid>https://blog.tama.guru/record/accessofopengpt.html</guid><description>&lt;p>目前访问&lt;a class="link" href="https://chat.openai.com/" target="_blank" rel="noopener"
+在进入&lt;code>是否选择网络源&lt;/code>这个界面的时候把网线拔了再点下一步，这样就默认只使用本地介质上的资源进行更新。最好不要全程断网（进系统之后你需要自己配置网卡设置）或是在这之前断网（尝试在DHCP配置完成之后、是否选择网络源之前拔掉网线，会有可能导致安装进程卡住。），等待安装完成后再把网线接回去。&lt;/p></description></item><item><title>目前能访问OpenGPT的方法</title><link>https://blog.shiroko.one/record/accessofopengpt.html</link><pubDate>Sat, 11 Feb 2023 18:29:00 +0800</pubDate><guid>https://blog.shiroko.one/record/accessofopengpt.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 目前能访问OpenGPT的方法" />&lt;p>目前访问&lt;a class="link" href="https://chat.openai.com/" target="_blank" rel="noopener"
 >ChatGPT主页&lt;/a>多半会得到以下几种结果：
 ####·OpenAI‘s services are not available in your country·####
 如果你没挂梯子，那么请挂上梯子并打开全局代理模式，选择除香港外的服务器。
@@ -11090,7 +11090,7 @@ alt="2023-03-12T09:06:19.png"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">您可以耐心等待一段时间或几天后再进行加入申请，看看是否可行；
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">如果急需体验 Microsoft 新必应相关的功能的话，或许可以尝试通过重新注册新的 Microsoft 账户来申请加入，看看是否可行。
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>捣鼓SteamDeck的那些事</title><link>https://blog.tama.guru/record/steamdeck.html</link><pubDate>Thu, 02 Feb 2023 09:47:00 +0800</pubDate><guid>https://blog.tama.guru/record/steamdeck.html</guid><description>&lt;p>I have a d○ck.
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>捣鼓SteamDeck的那些事</title><link>https://blog.shiroko.one/record/steamdeck.html</link><pubDate>Thu, 02 Feb 2023 09:47:00 +0800</pubDate><guid>https://blog.shiroko.one/record/steamdeck.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 捣鼓SteamDeck的那些事" />&lt;p>I have a d○ck.
 不得不说，这东西挺有意思的，amd定制的zen2架构CPU及性能相当于1050的显卡能够应付大部分场景使用以及轻度游戏，还能轻松安装SteamOS+WIN10/11组合，玩一些原系统上因为各种原因玩不了的游戏，如果空间不够，还能自己买一个2230的M2换上去。但是在使用过程中这玩意其实坑挺多的，想要快乐玩耍掌握一些linux基础知识以及“合适的网络”是必不可少的。下面是我在使用过程中碰到的一些问题以及解决办法。
 ####·首次开机联网后一直提示正在安装，然后卡在还剩1秒或者弹窗报错·####
 基本上是国内专属问题了，归根结底就是网络原因和&amp;quot;steam.cloud&amp;quot;连接有问题导致更新无法进行，而更新又是必须的就导致了这个死循环。
@@ -11156,7 +11156,7 @@ Steam桌面商店使用的是flathub源，默认使用的是&lt;code>https://gla
 以Proton7.0为例，其目录位于&lt;code>/home/desk/.local/.(忘了，待查)./driver_c/&lt;/code>&lt;/p>
 &lt;p>####·连接了其他设备切换模式后还能用吗·####
 亲测可以。以蓝牙设备为例，在游戏模式下连接键鼠后切换到桌面模式能正常使用。&lt;/p>
-&lt;p>（未完待续）&lt;/p></description></item><item><title>WIN11连接老版本系统（WIN7-WIN10）打印机提示0X000000709的解决方法</title><link>https://blog.tama.guru/record/0X000000709.html</link><pubDate>Mon, 09 Jan 2023 15:24:10 +0800</pubDate><guid>https://blog.tama.guru/record/0X000000709.html</guid><description>&lt;p>去年年末我们单位新采购了几台电脑，毫无意外的全部都是预装WIN11(22H2)，本来还美滋滋，一到连接打印机的时候就开始不对劲了，无论怎么连接都连接不上，叫技术人员上来给出几个解决方案：一、把打印机连接到这台新电脑（这样其他电脑就连接不上了）；二、把系统降下WIN10；三、让别人帮打印。
+&lt;p>（未完待续）&lt;/p></description></item><item><title>WIN11连接老版本系统（WIN7-WIN10）打印机提示0X000000709的解决方法</title><link>https://blog.shiroko.one/record/0X000000709.html</link><pubDate>Mon, 09 Jan 2023 15:24:10 +0800</pubDate><guid>https://blog.shiroko.one/record/0X000000709.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post WIN11连接老版本系统（WIN7-WIN10）打印机提示0X000000709的解决方法" />&lt;p>去年年末我们单位新采购了几台电脑，毫无意外的全部都是预装WIN11(22H2)，本来还美滋滋，一到连接打印机的时候就开始不对劲了，无论怎么连接都连接不上，叫技术人员上来给出几个解决方案：一、把打印机连接到这台新电脑（这样其他电脑就连接不上了）；二、把系统降下WIN10；三、让别人帮打印。
 结果我在网上找了几个方法，最终生效的有且只有一个。
 &lt;br>
 方法一：最多的方法是修改&lt;code>C:\Windows\System32\win32spl.dll&lt;/code>文件，网上有很多版本，也有做成脚本的，根据系统的型号覆盖后重启。以失败告终，依旧报错0X000000709。
@@ -11173,7 +11173,7 @@ Steam桌面商店使用的是flathub源，默认使用的是&lt;code>https://gla
 结果：重启后依旧提示失败，报错0X000000709。
 &lt;br>
 方法四：在&lt;code>控制面板\所有控制面板项\凭据管理器&lt;/code>下的&lt;code>Windows凭据&lt;/code>添加一个Windows凭据，地址选填网络打印机所在的IP/计算机名，用户名填写&lt;code>guest&lt;/code>，密码不填。
-结果：能连接，打印成功。&lt;/p></description></item><item><title>安装最新版nodejs的正确方法</title><link>https://blog.tama.guru/record/iwannanewnodejs.html</link><pubDate>Sat, 31 Dec 2022 21:13:00 +0800</pubDate><guid>https://blog.tama.guru/record/iwannanewnodejs.html</guid><description>&lt;p>::acfun:02:: 安装这个nodejs真的要命！首先是官方库里面的版本过老，如果通过添加源的方式更新一方面是更新速度极慢，另一方面则是可能会碰到“由于没有公钥，无法验证下列签名”这个怪问题，查了好多文章都无法解决。&lt;/p>
+结果：能连接，打印成功。&lt;/p></description></item><item><title>安装最新版nodejs的正确方法</title><link>https://blog.shiroko.one/record/iwannanewnodejs.html</link><pubDate>Sat, 31 Dec 2022 21:13:00 +0800</pubDate><guid>https://blog.shiroko.one/record/iwannanewnodejs.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 安装最新版nodejs的正确方法" />&lt;p>::acfun:02:: 安装这个nodejs真的要命！首先是官方库里面的版本过老，如果通过添加源的方式更新一方面是更新速度极慢，另一方面则是可能会碰到“由于没有公钥，无法验证下列签名”这个怪问题，查了好多文章都无法解决。&lt;/p>
 &lt;p>替换树莓派默认的node.js和npm
 一、删除默认安装的软件
 卸载nodejs
@@ -11199,7 +11199,7 @@ aarch64 那我就选arm64版本的
 &lt;code>node -v&lt;/code>
 v19.3.0
 &lt;code>npm -v&lt;/code>
-9.2.0&lt;/p></description></item><item><title>通过自购礼品卡在日服applestore充值使用（也适用于美服）</title><link>https://blog.tama.guru/record/apple_jp_giftcard.html</link><pubDate>Tue, 06 Dec 2022 00:23:34 +0800</pubDate><guid>https://blog.tama.guru/record/apple_jp_giftcard.html</guid><description>&lt;p>请注意充值时拥有日本IP！请注意充值时拥有日本IP！请注意充值时拥有日本IP！&lt;/p>
+9.2.0&lt;/p></description></item><item><title>通过自购礼品卡在日服applestore充值使用（也适用于美服）</title><link>https://blog.shiroko.one/record/apple_jp_giftcard.html</link><pubDate>Tue, 06 Dec 2022 00:23:34 +0800</pubDate><guid>https://blog.shiroko.one/record/apple_jp_giftcard.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 通过自购礼品卡在日服applestore充值使用（也适用于美服）" />&lt;p>请注意充值时拥有日本IP！请注意充值时拥有日本IP！请注意充值时拥有日本IP！&lt;/p>
 &lt;p>通常情况下，在日服需要充值金额要通过以下几种方案：&lt;/p>
 &lt;ul>
 &lt;li>JCB 信用卡（不适用美服）：需要申请一张JCB国际信用卡，基本上各大银行都会有提供，此方案好就好在可以直接绑定到账户进行消费而不需要通过礼品卡渠道。&lt;/li>
@@ -11242,7 +11242,7 @@ v19.3.0
 [7]: &lt;a class="link" href="https://r2.337845818.best/oss-to-r2/2022/12/06/638e196dcaa02.png" target="_blank" rel="noopener"
 >https://r2.337845818.best/oss-to-r2/2022/12/06/638e196dcaa02.png&lt;/a>
 [8]: &lt;a class="link" href="https://r2.337845818.best/oss-to-r2/2022/12/06/638e1a7472944.png" target="_blank" rel="noopener"
->https://r2.337845818.best/oss-to-r2/2022/12/06/638e1a7472944.png&lt;/a>&lt;/p></description></item><item><title>Switch15.0.1大气层系统升级的记录（整合包）-更新到17.0.1</title><link>https://blog.tama.guru/record/switch_Atmosphere.html</link><pubDate>Sun, 27 Nov 2022 01:15:00 +0800</pubDate><guid>https://blog.tama.guru/record/switch_Atmosphere.html</guid><description>&lt;p>目前系统是已经硬破的状态，且能正常运行，但是版本已经有点老了（Atmosphere版本14），导致目前有部分新的游戏无法运行，因此在此记录Switch升级大气层系统的相关步骤。&lt;/p>
+>https://r2.337845818.best/oss-to-r2/2022/12/06/638e1a7472944.png&lt;/a>&lt;/p></description></item><item><title>Switch15.0.1大气层系统升级的记录（整合包）-更新到17.0.1</title><link>https://blog.shiroko.one/record/switch_Atmosphere.html</link><pubDate>Sun, 27 Nov 2022 01:15:00 +0800</pubDate><guid>https://blog.shiroko.one/record/switch_Atmosphere.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post Switch15.0.1大气层系统升级的记录（整合包）-更新到17.0.1" />&lt;p>目前系统是已经硬破的状态，且能正常运行，但是版本已经有点老了（Atmosphere版本14），导致目前有部分新的游戏无法运行，因此在此记录Switch升级大气层系统的相关步骤。&lt;/p>
 &lt;p>事前准备：&lt;/p>
 &lt;ul>
 &lt;li>一台Switch，已经硬破（软破需要看ShallowSea的说明文档，会多出来两个步骤）&lt;/li>
@@ -11352,7 +11352,7 @@ alt="2022-11-26T17:15:01.png"
 &lt;p>上面的作者整合包Github被DMCA了，目前可以考虑&lt;a class="link" href="https://github.com/Yuanbanba/Atmosphere" target="_blank" rel="noopener"
 >https://github.com/Yuanbanba/Atmosphere&lt;/a>这个版本，更新方法一样，保留好SD卡内的Emutendo和Nentendo文件夹（如果没有了也不要紧），其他删掉，再把整合包解压覆盖到SD卡根目录，此包支持系统版本为最高17.0.1，更新方法和上面一样。
 为避免惨剧再次发生，以上文件已在云盘做备份：&lt;a class="link" href="https://share.tama.guru/AliDisk/Switch_Games/ROM/17.0.1" target="_blank" rel="noopener"
->https://share.tama.guru/AliDisk/Switch_Games/ROM/17.0.1&lt;/a>&lt;/p></description></item><item><title>Win11安装优化那些事</title><link>https://blog.tama.guru/record/win11_new_setup.html</link><pubDate>Sun, 06 Nov 2022 23:08:00 +0800</pubDate><guid>https://blog.tama.guru/record/win11_new_setup.html</guid><description>&lt;p>坚持了大半年的WIN10今天终于因为不明原因无法启动了（开机无限转圈圈，进入修复模式修复失败无解），于是干脆就把系统换成Win11。自从上次直接从10升11出现一堆bug之后，&lt;del>以及我对阿三一直以来抱有的一种不信任感&lt;/del>让我这半年基本没摸过11，这次就全新安装，给它个面子，看看它能不能给我个面子。&lt;/p>
+>https://share.tama.guru/AliDisk/Switch_Games/ROM/17.0.1&lt;/a>&lt;/p></description></item><item><title>Win11安装优化那些事</title><link>https://blog.shiroko.one/record/win11_new_setup.html</link><pubDate>Sun, 06 Nov 2022 23:08:00 +0800</pubDate><guid>https://blog.shiroko.one/record/win11_new_setup.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post Win11安装优化那些事" />&lt;p>坚持了大半年的WIN10今天终于因为不明原因无法启动了（开机无限转圈圈，进入修复模式修复失败无解），于是干脆就把系统换成Win11。自从上次直接从10升11出现一堆bug之后，&lt;del>以及我对阿三一直以来抱有的一种不信任感&lt;/del>让我这半年基本没摸过11，这次就全新安装，给它个面子，看看它能不能给我个面子。&lt;/p>
 &lt;p>[scode type=&amp;ldquo;lblue&amp;rdquo;]安装信息[/scode]
 使用的是22H2的消费者版本镜像。安装选择的是Win11专业工作站版。
 磁力链：&lt;code>magnet:?xt=urn:btih:85730cfa4be6b8c3e655d76becc2f6d32f261ce4&amp;amp;dn=zh-cn_windows_11_business_editions_version_22h2_updated_oct_2022_x64_dvd_b4e3a4f8.iso&amp;amp;xl=5515886592&lt;/code>&lt;/p>
@@ -11404,7 +11404,7 @@ alt="2022-11-06T15:07:20.png"
 &lt;img src="https://r2.337845818.best/oss-to-r2/2022/11/06/6367cdebb7be8.png"
 loading="lazy"
 alt="2022-11-06T15:08:26.png"
->&lt;/p></description></item><item><title>关于“狼圈子”的使用说明</title><link>https://blog.tama.guru/record/wolf_circle.html</link><pubDate>Sat, 22 Oct 2022 16:00:00 +0800</pubDate><guid>https://blog.tama.guru/record/wolf_circle.html</guid><description>&lt;p>首先，欢迎使用狼圈子。&lt;/p>
+>&lt;/p></description></item><item><title>关于“狼圈子”的使用说明</title><link>https://blog.shiroko.one/record/wolf_circle.html</link><pubDate>Sat, 22 Oct 2022 16:00:00 +0800</pubDate><guid>https://blog.shiroko.one/record/wolf_circle.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 关于“狼圈子”的使用说明" />&lt;p>首先，欢迎使用狼圈子。&lt;/p>
 &lt;p>[tag type=&amp;ldquo;info&amp;rdquo;]“圈子”是什么？[/tag]
 这是一个Typecho上的插件，能够实现类似twitter或者广场的效果，目前本站圈子部分开放注册。
 [tag type=&amp;ldquo;info&amp;rdquo;]我该如何注册？是否需要实名？[/tag]
@@ -11522,7 +11522,7 @@ alt="2022-10-22T07:56:40.png"
 >图中显示的分别是插入图片、视频、我一次都没试成功过的功能、表情（仅限emoji）、投票、预设GIF。需要注意的是上传的视频大小是有限制的，限制为24M。
 [scode type=&amp;ldquo;lblue&amp;rdquo;]还有什么要注意的？[/scode]
 请注意遵守国家相关的法律规定再发言。
-后续有更新在补充说明。&lt;/p></description></item><item><title>stable-diffusion使用过程中的一些记录</title><link>https://blog.tama.guru/record/stable-diffusion-webui.html</link><pubDate>Wed, 19 Oct 2022 23:44:38 +0800</pubDate><guid>https://blog.tama.guru/record/stable-diffusion-webui.html</guid><description>&lt;p>原文已丢失，以下部分为重写。
+后续有更新在补充说明。&lt;/p></description></item><item><title>stable-diffusion使用过程中的一些记录</title><link>https://blog.shiroko.one/record/stable-diffusion-webui.html</link><pubDate>Wed, 19 Oct 2022 23:44:38 +0800</pubDate><guid>https://blog.shiroko.one/record/stable-diffusion-webui.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post stable-diffusion使用过程中的一些记录" />&lt;p>原文已丢失，以下部分为重写。
 正文部分忘得差不多了，此处就记录一下使用过程中的问题吧。&lt;/p>
 &lt;p>[scode type=&amp;ldquo;lblue&amp;rdquo;]No.1 我想在本地搭建服务并分享出去[/scode]
 修改目录下的&lt;code>webui.py&lt;/code>文件，将101行&lt;code>app,local_url,share_url = demo.launch(&lt;/code>的代码块修改为：&lt;/p>
@@ -11545,7 +11545,7 @@ alt="2022-10-22T07:56:40.png"
 我猜你是想画二次元涩图。其一：程序的wiki上留下的模型比较&amp;hellip;正常？所以首先你需要替换掉模型。目前因为一些原因novelai的ckpt模型已泄露，可以将下载到的模型重命名为&lt;code>model.ckpt&lt;/code>并替换到&lt;code>models\Stable-diffusion&lt;/code>目录再重新启动程序即可。
 其二：你需要到网页端把NSFW过滤给关掉了。
 其三：你可能需要添加一些低质量关键词过滤，以下为参考：
-&lt;code>lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, bad feet&lt;/code>&lt;/p></description></item><item><title>阿里云服务器的买后优化记录</title><link>https://blog.tama.guru/record/aliyun_server.html</link><pubDate>Sun, 16 Oct 2022 00:15:00 +0800</pubDate><guid>https://blog.tama.guru/record/aliyun_server.html</guid><description>&lt;p>腾讯云香港服务器蹲了半年都蹲不出台正常点的，中低端经常售罄，至少都要2C2T+4G起步，一个月就要六七十，这谁受得了？？？月初打开阿里云一看，哟嚯，2C（其实是1C2T）+2G一个月才30，试用下访问速度基本上接近国内服务器，这我直呼受不了，赶紧把之前那破腾讯云上的数据迁移咯。使用体验基本复合我的预期，但是2G跑个debian在加几个网站基本就没用想别的了，内存这块有优化的必要。&lt;/p>
+&lt;code>lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, bad feet&lt;/code>&lt;/p></description></item><item><title>阿里云服务器的买后优化记录</title><link>https://blog.shiroko.one/record/aliyun_server.html</link><pubDate>Sun, 16 Oct 2022 00:15:00 +0800</pubDate><guid>https://blog.shiroko.one/record/aliyun_server.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 阿里云服务器的买后优化记录" />&lt;p>腾讯云香港服务器蹲了半年都蹲不出台正常点的，中低端经常售罄，至少都要2C2T+4G起步，一个月就要六七十，这谁受得了？？？月初打开阿里云一看，哟嚯，2C（其实是1C2T）+2G一个月才30，试用下访问速度基本上接近国内服务器，这我直呼受不了，赶紧把之前那破腾讯云上的数据迁移咯。使用体验基本复合我的预期，但是2G跑个debian在加几个网站基本就没用想别的了，内存这块有优化的必要。&lt;/p>
 &lt;hr>
 &lt;p>[scode type=&amp;ldquo;lblue&amp;rdquo;]No.1 mysql[/scode]&lt;/p>
 &lt;p>对于小内存的机子来说mysql跑一段时间之后内存占用会高得恐怖。我中午刚新开的服务器，到晚上11点多用&lt;code>htop&lt;/code>一看，单mysqld这个进程已经吃了18.5%的内存，也就是差不多400M，你也是真的能吃 ::acfun:01:: 。查了些资料然后进行比对，发现镜像原本的配置也已经优化的差不多了，但是我们还需要打开&lt;code>my.cnf&lt;/code>，在&lt;code>[mysqld]&lt;/code>字段添加&lt;/p>
@@ -11570,13 +11570,13 @@ alt="2022-10-22T07:56:40.png"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">rm -fr /etc/init.d/agentwatch /usr/sbin/aliyun-service
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">rm -rf /usr/local/aegis*
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>未完待续 ::acfun:2003::&lt;/p></description></item><item><title>MIUI刷机那些破事（持续更新）</title><link>https://blog.tama.guru/record/miuiflashing.html</link><pubDate>Wed, 05 Oct 2022 17:23:00 +0800</pubDate><guid>https://blog.tama.guru/record/miuiflashing.html</guid><description>&lt;p>[scode type=&amp;ldquo;red&amp;rdquo;]&amp;ldquo;this MIUI version can’t be installed on this device&amp;rdquo;[/scode]
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>未完待续 ::acfun:2003::&lt;/p></description></item><item><title>MIUI刷机那些破事（持续更新）</title><link>https://blog.shiroko.one/record/miuiflashing.html</link><pubDate>Wed, 05 Oct 2022 17:23:00 +0800</pubDate><guid>https://blog.shiroko.one/record/miuiflashing.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post MIUI刷机那些破事（持续更新）" />&lt;p>[scode type=&amp;ldquo;red&amp;rdquo;]&amp;ldquo;this MIUI version can’t be installed on this device&amp;rdquo;[/scode]
 这个报错是MIUI12+版本在跨区刷包的时候出现的，电脑上使用MiFlasher进行跨区线刷时，&lt;code>务必保证选择了“全部删除/保留用户数据”，而非“全部删除并lock”&lt;/code>&lt;img src="https://r2.337845818.best/oss-to-r2/2022/10/15/634a5ac38399f.png" alt="image.png" loading="lazy" style="max-width: 100%; height: auto;">
 ，目前跨区刷机已经被小米官方限制成仅解bl锁的用户使用，所以当你勾选了“全部删除并lock”的时候，系统会直接无法启动。如果之前手机有绑定账号并且能解锁bl，那么只需要下载小米官方的解锁软件重新再解锁一次就能正常使用了。如果你没绑定账号，那么就去找售后吧。
 [scode type=&amp;ldquo;lblue&amp;rdquo;]&amp;ldquo;error:Not catch chinkpoint($fastboot -s .* lock), flash is not done&amp;rdquo;[/scode]
 这个报错出现在线刷不回锁的时候，字面意思就是在MiFlash软件的Configuration中有一个&amp;quot;Checkpoint&amp;quot;的选项，用于判断刷机脚本是否完成，默认情况下这里是&lt;code>\$fastboot -s .* lock&lt;/code>，但是如果我们刷机的时候选择“全部删除/保留用户数据”，就不会涉及到上锁的命令，所以会触发这个错误，但其实刷机过程已经完成了，不会对使用有影响，如果觉得碍眼可以把&lt;code>Checkpoint&lt;/code>给清空，就不会提示了。&lt;img src="https://r2.337845818.best/oss-to-r2/2022/10/15/634a5af10a251.png" alt="image.png" loading="lazy" style="max-width: 100%; height: auto;">
 [scode type=&amp;ldquo;red&amp;rdquo;]&amp;ldquo;我是电信卡，我在欧版上发不出短信&amp;rdquo;[/scode]
-恭喜你刷到的是正版的欧版MIUI。如果非要用这个版本，需要先刷回国内版本的MIUI，进入短信应用用电信卡发一条短信，如果正常能发出再刷欧版，大概率能够解决这个问题。&lt;/p></description></item><item><title>关于MIUI升级到开发版的方法</title><link>https://blog.tama.guru/record/miuidev.html</link><pubDate>Tue, 04 Oct 2022 19:47:00 +0800</pubDate><guid>https://blog.tama.guru/record/miuidev.html</guid><description>&lt;p>不知道从哪个版本的miui开始，开发版的miui便不能直接从稳定版通过简单的卡刷进行转换，需要在官方论坛申请“公测”或者“内测”权限之后才能进行安装，而申请资格需要在官方论坛达到4级以上的等级并且要完成所谓的“答题”，如果等级不够或者“答题”分数不及格均无法获得权限，就算通过其他方法搞到了卡刷包，在刷写的时候也会被提示“该账号非内测权限”然后就停住了。
+恭喜你刷到的是正版的欧版MIUI。如果非要用这个版本，需要先刷回国内版本的MIUI，进入短信应用用电信卡发一条短信，如果正常能发出再刷欧版，大概率能够解决这个问题。&lt;/p></description></item><item><title>关于MIUI升级到开发版的方法</title><link>https://blog.shiroko.one/record/miuidev.html</link><pubDate>Tue, 04 Oct 2022 19:47:00 +0800</pubDate><guid>https://blog.shiroko.one/record/miuidev.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 关于MIUI升级到开发版的方法" />&lt;p>不知道从哪个版本的miui开始，开发版的miui便不能直接从稳定版通过简单的卡刷进行转换，需要在官方论坛申请“公测”或者“内测”权限之后才能进行安装，而申请资格需要在官方论坛达到4级以上的等级并且要完成所谓的“答题”，如果等级不够或者“答题”分数不及格均无法获得权限，就算通过其他方法搞到了卡刷包，在刷写的时候也会被提示“该账号非内测权限”然后就停住了。
 在这种背景之下，出现了几种方法来强行升级到开发版：
 1、买账号：去某些平台上购买有升级权限的账号或者是找人代答题，这种方法我没试过，不知道是否能达到店方生成的“后续稳定升级”，而且，本来是花费一些心思能申请到的账号需要花钱去购买，也算是助长了这种风气吧，个人非常不推荐。
 2、“偷渡”：也就是利用升级步骤上的一些漏洞来进行升级，之前会有一种把开发包下载好了之后在系统升级到99%断网再替换文件来骗过系统验证的方法，这种方法反正我是没成功过了；另一种是对于那些解锁了男同锁而且安装好了magisk框架的用户，可以到这个网站&lt;a class="link" href="https://pan.cgtsoft.com/2%20MIUI%20Flash%20Freely/" target="_blank" rel="noopener"
@@ -11585,19 +11585,19 @@ alt="2022-10-22T07:56:40.png"
 >Xiaomirom&lt;/a>这个网站，直接线刷进去能够最大限度保证系统完整性，但是后续依旧无法升级，而且线刷包一般版本都比较老。
 所以我选择eea版本miui。&lt;/p>
 &lt;p>看了下MIUI Flash Freely模块的内容，其实质是把&lt;code>/product/etc/device_fratures/机型代号.xml&lt;/code>中的&lt;code>support_ota_validate&lt;/code>修改成&lt;code>false&lt;/code>，字面上理解就是把OTA数据验证关闭。
-真能藏啊米哥。&lt;/p></description></item><item><title>新版raspbian远程登录方法</title><link>https://blog.tama.guru/record/raspbian11login.html</link><pubDate>Mon, 19 Sep 2022 13:32:04 +0800</pubDate><guid>https://blog.tama.guru/record/raspbian11login.html</guid><description>&lt;p>新版的raspbian中已经取消了默认的&lt;code>pi+raspbian&lt;/code>登录方式，这意味着如果使用无屏幕登录方式将无法直接登录。
+真能藏啊米哥。&lt;/p></description></item><item><title>新版raspbian远程登录方法</title><link>https://blog.shiroko.one/record/raspbian11login.html</link><pubDate>Mon, 19 Sep 2022 13:32:04 +0800</pubDate><guid>https://blog.shiroko.one/record/raspbian11login.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 新版raspbian远程登录方法" />&lt;p>新版的raspbian中已经取消了默认的&lt;code>pi+raspbian&lt;/code>登录方式，这意味着如果使用无屏幕登录方式将无法直接登录。
 解决方法：
 1、用老版本。
 2、连接显示器和键盘，首次开机会引导到配置账户界面。
-3、去raspberry官网下载“树莓派镜像烧录器“，可以直观的配置一些首次开机必须的选项。&lt;/p></description></item><item><title>centos7在保留python2.7的前提下安装python3.x的方法</title><link>https://blog.tama.guru/record/centos7_python3-x.html</link><pubDate>Sat, 17 Sep 2022 01:46:10 +0800</pubDate><guid>https://blog.tama.guru/record/centos7_python3-x.html</guid><description>&lt;p>不会有人2022年了还在用centos7吧。。。
+3、去raspberry官网下载“树莓派镜像烧录器“，可以直观的配置一些首次开机必须的选项。&lt;/p></description></item><item><title>centos7在保留python2.7的前提下安装python3.x的方法</title><link>https://blog.shiroko.one/record/centos7_python3-x.html</link><pubDate>Sat, 17 Sep 2022 01:46:10 +0800</pubDate><guid>https://blog.shiroko.one/record/centos7_python3-x.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post centos7在保留python2.7的前提下安装python3.x的方法" />&lt;p>不会有人2022年了还在用centos7吧。。。
 由于centos7默认安装的是python2.7且系统内组件高度依赖python2.7，如果直接卸载换成3.X会导致许多系统软件无法运行(yum就是一个很好的例子），因此想法如下：
 ·编译安装3.X版本
 ·把原来的python软链接指向3.x，并创建pip3的软链接
 ·把相关软件的头手动进行修改
 例如&lt;code>/usr/libexec/urlgrabber-ext-down&lt;/code>中原来的&lt;code>#!/usr/bin/python&lt;/code>应手动指定为&lt;code>#!/usr/bin/python2.7&lt;/code>，&lt;code>/usr/bin/yum&lt;/code>同理。
 参考：&lt;a class="link" href="https://www.cnblogs.com/jizhong/p/15157828.html" target="_blank" rel="noopener"
->https://www.cnblogs.com/jizhong/p/15157828.html&lt;/a>&lt;/p></description></item><item><title>[金曲鉴赏]丁真：I Got Smoke</title><link>https://blog.tama.guru/videoshare/igotsmoke.html</link><pubDate>Wed, 14 Sep 2022 23:34:00 +0800</pubDate><guid>https://blog.tama.guru/videoshare/igotsmoke.html</guid><description>&lt;p>真的超神了
-[vplayer url=&amp;ldquo;https://share.tama.guru/d/AliDisk/%E5%88%86%E4%BA%AB/%E8%A7%86%E9%A2%91/I%20got%20somke%20%E5%BD%95%E5%B1%8F%E7%89%88.mp4&amp;rdquo; /]&lt;/p></description></item><item><title>关于今日台湾问题的一点个人看法</title><link>https://blog.tama.guru/wmdht/tw20220803.html</link><pubDate>Thu, 04 Aug 2022 01:34:00 +0800</pubDate><guid>https://blog.tama.guru/wmdht/tw20220803.html</guid><description>&lt;p>和大多数人一样，过去的一晚我同样怀着沉郁的心情，久久难以入眠。看到佩洛西降落在台北松山机场之后，我决心写一篇文章，分析一下台海局势，以下是正文。（本文写于8月3日）
+>https://www.cnblogs.com/jizhong/p/15157828.html&lt;/a>&lt;/p></description></item><item><title>[金曲鉴赏]丁真：I Got Smoke</title><link>https://blog.shiroko.one/videoshare/igotsmoke.html</link><pubDate>Wed, 14 Sep 2022 23:34:00 +0800</pubDate><guid>https://blog.shiroko.one/videoshare/igotsmoke.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post [金曲鉴赏]丁真：I Got Smoke" />&lt;p>真的超神了
+[vplayer url=&amp;ldquo;https://share.tama.guru/d/AliDisk/%E5%88%86%E4%BA%AB/%E8%A7%86%E9%A2%91/I%20got%20somke%20%E5%BD%95%E5%B1%8F%E7%89%88.mp4&amp;rdquo; /]&lt;/p></description></item><item><title>关于今日台湾问题的一点个人看法</title><link>https://blog.shiroko.one/wmdht/tw20220803.html</link><pubDate>Thu, 04 Aug 2022 01:34:00 +0800</pubDate><guid>https://blog.shiroko.one/wmdht/tw20220803.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 关于今日台湾问题的一点个人看法" />&lt;p>和大多数人一样，过去的一晚我同样怀着沉郁的心情，久久难以入眠。看到佩洛西降落在台北松山机场之后，我决心写一篇文章，分析一下台海局势，以下是正文。（本文写于8月3日）
 我想把一些话放在前面，这将作为这篇文章的一个大前提。相信大家都一定认同这句话“台湾问题的本质是中美关系”，但是我们需要对这句话有更深入的理解。它的意思并非明面上看到的那样，中美关系决定了台湾问题如何解决——恰恰相反，台湾问题的解决，将揭开中美竞争的序幕，这也是我一直以来的看法。如果你理解了我的论述，你会发现“台湾问题纯属中国内政”和“台湾问题本质是中美关系”这两句表面冲突的话，前者意味着在台湾问题上主动权始终在我，而后者解释了我们将如何利用主动权取得对美优势最大化，这二者说的恰是一件事情。在这个大前提之下，你会发现，某种意义上台湾人，甚至于台湾岛，已经完全不重要了，因为我们的一切行动都应以有利于中美竞争为目的。并且反过来，对美的优势都将转化为台湾的民心，以及永远也游不走的台湾岛。
 带着上面这些大前提，我们回到现实。（需要再次强调的是，本文写于8月3日，此时事件仍未结束，目前的观点仅对当前现状进行评论。）现在网上充斥着两种声音，一种声音认为大陆怂了，只会张嘴抗议，而另一种声音认为，这是中国政府的计划，我们需要相信政府、静观其变。甚至认为我们是故意放走佩洛西的，这样我们就可以顺势收回台湾了。这两种声音源于大众最朴素的情感，虽然只是下意识的反应，但内中包含着更深层次的逻辑，即使可能民众自己也未意识到。我这里尝试分析一下。如果说仅仅把视角放在台湾并忽略美国，事情会是这样的：某国三号人物访问台湾，我军立即反应，在台海周边开展军事行动。行动区域环岛一周，深入领海，最近处仅有9海里。我想对于这种事实的描述，大多数群众绝不会有如此大的反应。但是如果将这段话加上一段“并未阻拦该国窜访，仅在其离台之后开展军事行动”，这么大的反应就很好理解了。民众愤怒的根源其实并非来自对台软弱，而是对美软弱。要知道军事实力并不完全取决于装备的数量和质量，作战意志同样是军事实力重要的组成部分。此次事件最严重的一点在于，这次释放出来的信号表现出对美的作战意志不足。这一后果非常严重，会加重美国的战略误判，反而增加了未来中美开战的几率。要知道，打得一拳开，免得百拳来。打不得一拳开，百拳就免不得都要来试试了。
 &lt;div class="post-img-view">
@@ -11610,7 +11610,7 @@ loading="lazy"
 alt="军事演训地点示意图"
 >
 当然，如果说佩洛西离开了台湾，这件事情就结束了，我们就输了，那也大可不必如此失落。佩洛西来台仅仅是上半场谢幕，至于下半场如何，我们仍然在行动。我不能给出准确的预测，但是基于我上面的判断，如果下半场无法表示出对美强硬，达到让美国痛的后果，那后果将是灾难性的。并且显而易见的是，事情发展到现在，已经到了再不有所行动，将动摇执政基础，甚至严重影响中华民族伟大复兴的历史进程的地步了。我不相信现在的中国政府真的会无动于衷。
-期待下半场的演出。&lt;/p></description></item><item><title>不吐不快，谈谈气象雷达图上的“怪圈”</title><link>https://blog.tama.guru/science/doppler.html</link><pubDate>Wed, 27 Jul 2022 12:52:00 +0800</pubDate><guid>https://blog.tama.guru/science/doppler.html</guid><description>&lt;p>文前声明：作者非相关专业人士，部分内容仅代表本人猜测，杠就是你对。&lt;/p>
+期待下半场的演出。&lt;/p></description></item><item><title>不吐不快，谈谈气象雷达图上的“怪圈”</title><link>https://blog.shiroko.one/science/doppler.html</link><pubDate>Wed, 27 Jul 2022 12:52:00 +0800</pubDate><guid>https://blog.shiroko.one/science/doppler.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 不吐不快，谈谈气象雷达图上的“怪圈”" />&lt;p>文前声明：作者非相关专业人士，部分内容仅代表本人猜测，杠就是你对。&lt;/p>
 &lt;p>7月25日到26日，华北、华中、华东地区迎来了新一轮大规模降雨，前后波及十余省份，历时三十余小时。&lt;/p>
 &lt;p>近两天总能在某音上刷到有关一张气象雷达图的视频，文案经常被配上什么“道家斗法破阵”，评论区也大都是“道长出山了”“一个坚定的唯物主义者陷入了沉思”“科学两个字卡在喉咙里”这种画风。
 &lt;div class="post-img-view">
@@ -11672,7 +11672,7 @@ alt="62e0bb5c76bd9.jpg"
 &lt;img src="https://s3.bmp.ovh/imgs/2022/07/27/fdee4efd835831d8.gif"
 loading="lazy"
 alt="0726全国雷达拼图"
->&lt;/p></description></item><item><title>适用于handsome主题的自适应视频挂载</title><link>https://blog.tama.guru/record/handsome-framevideo.html</link><pubDate>Sun, 24 Jul 2022 01:59:00 +0800</pubDate><guid>https://blog.tama.guru/record/handsome-framevideo.html</guid><description>&lt;p>原文请访问：[button type=&amp;ldquo;round&amp;rdquo; color=&amp;ldquo;success&amp;rdquo; url=&amp;ldquo;https://www.raycns.com/archives/774.html&amp;rdquo;]此处[/button]&lt;/p>
+>&lt;/p></description></item><item><title>适用于handsome主题的自适应视频挂载</title><link>https://blog.shiroko.one/record/handsome-framevideo.html</link><pubDate>Sun, 24 Jul 2022 01:59:00 +0800</pubDate><guid>https://blog.shiroko.one/record/handsome-framevideo.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 适用于handsome主题的自适应视频挂载" />&lt;p>原文请访问：[button type=&amp;ldquo;round&amp;rdquo; color=&amp;ldquo;success&amp;rdquo; url=&amp;ldquo;https://www.raycns.com/archives/774.html&amp;rdquo;]此处[/button]&lt;/p>
 &lt;p>适用于带有iframe功能的视频网站。
 使用方法：
 将以下代码添加至 Handsome主题外观&amp;gt;设置外观开发者设置&amp;gt;自定义CSS&lt;/p>
@@ -11728,7 +11728,7 @@ alt="0726全国雷达拼图"
 &lt;p>以下演示&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">&amp;lt;iframe class=&amp;#34;iframe_video&amp;#34; src=&amp;#34;https://www.acfun.cn/player/ac35737823&amp;#34; id=&amp;#34;ACPlayer-re&amp;#34; scrolling=&amp;#34;no&amp;#34; border=&amp;#34;0&amp;#34; frameborder=&amp;#34;no&amp;#34; framespacing=&amp;#34;0&amp;#34; allowfullscreen=&amp;#34;true&amp;#34;&amp;gt;&amp;lt;/iframe&amp;gt;
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>成片：&lt;/p>
-&lt;iframe class="iframe_video" src="https://www.acfun.cn/player/ac35737823" id="ACPlayer-re" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true">&lt;/iframe></description></item><item><title>handsome主题博客信息添加全站字数、在线人数、访客总数和网站加载耗时</title><link>https://blog.tama.guru/record/sidebarmodify.html</link><pubDate>Sat, 23 Jul 2022 17:18:00 +0800</pubDate><guid>https://blog.tama.guru/record/sidebarmodify.html</guid><description>&lt;p>转载自：&lt;a class="link" href="https://www.cloudsd.com/archives/25.html" target="_blank" rel="noopener"
+&lt;iframe class="iframe_video" src="https://www.acfun.cn/player/ac35737823" id="ACPlayer-re" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true">&lt;/iframe></description></item><item><title>handsome主题博客信息添加全站字数、在线人数、访客总数和网站加载耗时</title><link>https://blog.shiroko.one/record/sidebarmodify.html</link><pubDate>Sat, 23 Jul 2022 17:18:00 +0800</pubDate><guid>https://blog.shiroko.one/record/sidebarmodify.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post handsome主题博客信息添加全站字数、在线人数、访客总数和网站加载耗时" />&lt;p>转载自：&lt;a class="link" href="https://www.cloudsd.com/archives/25.html" target="_blank" rel="noopener"
 >Typecho博客handsome主题博客信息添加全站字数、在线人数、访客总数和网站加载耗时&lt;/a>&lt;/p>
 &lt;p>首先将以下代码加到themes/handsome/libs/Content.php中放在class Content{}[tag type=&amp;ldquo;danger&amp;rdquo;]之前[/tag]。&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-mysql" data-lang="mysql">&lt;span class="line">&lt;span class="cl">&lt;span class="w"> &lt;/span>&lt;span class="cm">/**
@@ -11824,7 +11824,7 @@ alt="0726全国雷达拼图"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&amp;lt;li class=&amp;#34;list-group-item&amp;#34;&amp;gt; &amp;lt;i class=&amp;#34;glyphicon glyphicon-user text-muted text-muted&amp;#34;&amp;gt;&amp;lt;/i&amp;gt; &amp;lt;span class=&amp;#34;badge pull-right&amp;#34;&amp;gt;&amp;lt;?php echo online_users() ?&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;?php _me(&amp;#34;在线人数&amp;#34;) ?&amp;gt;&amp;lt;/li&amp;gt;
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&amp;lt;li class=&amp;#34;list-group-item text-second&amp;#34;&amp;gt;&amp;lt;span class=&amp;#34;blog-info-icons&amp;#34;&amp;gt; &amp;lt;i data-feather=&amp;#34;user&amp;#34;&amp;gt;&amp;lt;/i&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span class=&amp;#34;badge pull-right&amp;#34;&amp;gt;&amp;lt;?php echo theAllViews();?&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;?php _me(&amp;#34;访客总数&amp;#34;) ?&amp;gt;&amp;lt;/li&amp;gt;
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&amp;lt;li class=&amp;#34;list-group-item text-second&amp;#34;&amp;gt;&amp;lt;span class=&amp;#34;blog-info-icons&amp;#34;&amp;gt; &amp;lt;i data-feather=&amp;#34;clock&amp;#34;&amp;gt;&amp;lt;/i&amp;gt;&amp;lt;/span&amp;gt; &amp;lt;span class=&amp;#34;badge pull-right&amp;#34;&amp;gt;&amp;lt;?php echo timer_stop();?&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;?php _me(&amp;#34;加载耗时&amp;#34;) ?&amp;gt;&amp;lt;/li&amp;gt;
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>关于航天系列文章的前言（开新坑）</title><link>https://blog.tama.guru/aerospace/space_00.html</link><pubDate>Fri, 22 Jul 2022 21:30:00 +0800</pubDate><guid>https://blog.tama.guru/aerospace/space_00.html</guid><description>&lt;p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>关于航天系列文章的前言（开新坑）</title><link>https://blog.shiroko.one/aerospace/space_00.html</link><pubDate>Fri, 22 Jul 2022 21:30:00 +0800</pubDate><guid>https://blog.shiroko.one/aerospace/space_00.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 关于航天系列文章的前言（开新坑）" />&lt;p>
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2022/10/15/634a5d761841f.jpg">
 &lt;img src="https://r2.337845818.best/oss-to-r2/2022/10/15/634a5d761841f.jpg" alt="62db7057ae6f8.png" />
@@ -11836,11 +11836,11 @@ alt="62db7057ae6f8.png"
 >
 对于航天，相信许多人的第一印象是拔地而起的火箭，尾部长长的火焰以及伴随而来的巨大轰鸣声。但可能大多数人的了解也仅限于此了。从上个世纪四十年代人类第一枚液体火箭V2，到现在已经八十年了，许多航天科技也已融入了日常生活。但大多数人对航天的了解仅限于“飞的很高很快”，而且存在许多奇怪的误解。最常见的误区如：火箭是一路垂直着飞上去的；太空不存在引力等。&lt;/p>
 &lt;p>事实上，科普的难度一点不比掌握这门知识更简单，甚至要做到深入浅出，还要理解的更透彻一些。而那些伪“科普”文章显然不具备这样的能力，只能在浅显的地方语焉不详，又在高深的地方复述晦涩的文字。这不仅达不到科普的目的，反而会让人们敬而远之。科普需要首先明确受众，并根据受众的情况对文章进行修改。只要做到让目标受众能快速准确的理解，就是好的科普。&lt;/p>
-&lt;p>因为以上两条原因，我打算写一系列文章来对航天领域进行基本的科普，目标受众是初中以上学历的人。如果他们能够仅靠我的系列文章大致理解航天，我的目的就达到了。如果能引起对航天领域的兴趣，那就更棒了。我在发布科普文章之前，会先让对应基础的人审稿若干遍，以确保文章的专业性与通俗性。&lt;/p></description></item><item><title>使用OBS自动添加字幕识别已经转自动语音</title><link>https://blog.tama.guru/record/obs-subtitles-audio.html</link><pubDate>Sun, 17 Jul 2022 12:38:00 +0800</pubDate><guid>https://blog.tama.guru/record/obs-subtitles-audio.html</guid><description>&lt;p>请直接参考作者文档：&lt;a class="link" href="https://github.com/summershrimp/obs-auto-subtitle/blob/master/README-zh.md" target="_blank" rel="noopener"
+&lt;p>因为以上两条原因，我打算写一系列文章来对航天领域进行基本的科普，目标受众是初中以上学历的人。如果他们能够仅靠我的系列文章大致理解航天，我的目的就达到了。如果能引起对航天领域的兴趣，那就更棒了。我在发布科普文章之前，会先让对应基础的人审稿若干遍，以确保文章的专业性与通俗性。&lt;/p></description></item><item><title>使用OBS自动添加字幕识别已经转自动语音</title><link>https://blog.shiroko.one/record/obs-subtitles-audio.html</link><pubDate>Sun, 17 Jul 2022 12:38:00 +0800</pubDate><guid>https://blog.shiroko.one/record/obs-subtitles-audio.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 使用OBS自动添加字幕识别已经转自动语音" />&lt;p>请直接参考作者文档：&lt;a class="link" href="https://github.com/summershrimp/obs-auto-subtitle/blob/master/README-zh.md" target="_blank" rel="noopener"
 >obs-auto-subtitle/README-zh.md at master · summershrimp/obs-auto-subtitle (github.com)&lt;/a>&lt;/p>
 &lt;p>自动转语音部分正在测试中&lt;/p>
 &lt;p>[scode type=&amp;ldquo;yellow&amp;rdquo;]注意：使用中如果出现OBS闪退，多半是因为KEY到期了，先把相关源禁用，再到滤镜里设置新的KEY就能正常使用了。[/scode]&lt;/p>
-&lt;p>[scode type=&amp;ldquo;red&amp;rdquo;]插件不支持obs 28.0及以上版本，如果在steam中误升级可右键obs 属性 测试版 选择27.X版本。[/scode]&lt;/p></description></item><item><title>handsome主题短代码</title><link>https://blog.tama.guru/record/hs-shortcode.html</link><pubDate>Tue, 12 Jul 2022 01:15:00 +0800</pubDate><guid>https://blog.tama.guru/record/hs-shortcode.html</guid><description>&lt;p>来源：&lt;a class="link" href="https://auth.ihewro.com/user/docs#/preference/shortCode" target="_blank" rel="noopener"
+&lt;p>[scode type=&amp;ldquo;red&amp;rdquo;]插件不支持obs 28.0及以上版本，如果在steam中误升级可右键obs 属性 测试版 选择27.X版本。[/scode]&lt;/p></description></item><item><title>handsome主题短代码</title><link>https://blog.shiroko.one/record/hs-shortcode.html</link><pubDate>Tue, 12 Jul 2022 01:15:00 +0800</pubDate><guid>https://blog.shiroko.one/record/hs-shortcode.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post handsome主题短代码" />&lt;p>来源：&lt;a class="link" href="https://auth.ihewro.com/user/docs#/preference/shortCode" target="_blank" rel="noopener"
 >短代码 - Handsome 使用文档 (ihewro.com)&lt;/a>&lt;/p>
 &lt;p>以下进行搬运：&lt;/p>
 &lt;ul>
@@ -12101,7 +12101,7 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">[scode type=&amp;#34;red&amp;#34; size=&amp;#34;small&amp;#34;]标题3[/scode]
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">[/block]
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">[/column]
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>OneCirclePro插件和handsome静态资源切换到国内服务器</title><link>https://blog.tama.guru/record/OneCirclePro-jscss.html</link><pubDate>Mon, 11 Jul 2022 22:52:00 +0800</pubDate><guid>https://blog.tama.guru/record/OneCirclePro-jscss.html</guid><description>&lt;p>体验了几天这个主题，发现资源加载是真的离谱，动不动10s+：&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>OneCirclePro插件和handsome静态资源切换到国内服务器</title><link>https://blog.shiroko.one/record/OneCirclePro-jscss.html</link><pubDate>Mon, 11 Jul 2022 22:52:00 +0800</pubDate><guid>https://blog.shiroko.one/record/OneCirclePro-jscss.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post OneCirclePro插件和handsome静态资源切换到国内服务器" />&lt;p>体验了几天这个主题，发现资源加载是真的离谱，动不动10s+：&lt;/p>
 &lt;img src="https://pic.tama.guru/i/2022/07/11/62cc370ea8a47.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>于是就想着把部分静态资源扔国内来了。&lt;/p>
 &lt;p>直接把包内&lt;code>themeCore\themes\default\statics&lt;/code>打包上传到国内服务器搭建的网站目录下，最好和其他资源间隔开来，比如&lt;code>https://hostname/cdn/OneCircle/&lt;/code>，然后修改&lt;code>themeCore/themes/default/apps/main/content.phtml&lt;/code>和&lt;code>themeCore/themes/default/apps/cpanel/content_nosidebar.phtml&lt;/code>把&lt;code>{%config theme_url%}&lt;/code>替换成&lt;code>https://hostname/cdn/OneCircle/&lt;/code>，再刷新即可。&lt;/p>
@@ -12122,7 +12122,7 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 &lt;ul>
 &lt;li>你需要把asset目录上传到你的cdn服务器上，比如CDN服务器的 handsome目录里，地址即为 &lt;code>https://cdn.ihewro.com/handsome/assets/&lt;/code>&lt;/li>
 &lt;li>在当前框中就填入该地址，主题就会引用你搭建的cdn上面的资源，而不再引用当前服务器上的资源&lt;/li>
-&lt;/ul>&lt;/blockquote></description></item><item><title>使用lskypro作为typecho图床</title><link>https://blog.tama.guru/record/lskypro.html</link><pubDate>Mon, 11 Jul 2022 20:46:00 +0800</pubDate><guid>https://blog.tama.guru/record/lskypro.html</guid><description>&lt;p>如果你的服务器在国外导致部分内容加载缓慢，同时因为CDN需要准备七七八八的(cloudflare除外，但是体验一样不好)，又信不过国内一众免费图床（稳定性和安全性问题），那么可以试着使用lskypro在国内服务器自建图床。&lt;/p>
+&lt;/ul>&lt;/blockquote></description></item><item><title>使用lskypro作为typecho图床</title><link>https://blog.shiroko.one/record/lskypro.html</link><pubDate>Mon, 11 Jul 2022 20:46:00 +0800</pubDate><guid>https://blog.shiroko.one/record/lskypro.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 使用lskypro作为typecho图床" />&lt;p>如果你的服务器在国外导致部分内容加载缓慢，同时因为CDN需要准备七七八八的(cloudflare除外，但是体验一样不好)，又信不过国内一众免费图床（稳定性和安全性问题），那么可以试着使用lskypro在国内服务器自建图床。&lt;/p>
 &lt;p>官网地址：&lt;a class="link" href="https://docs.lsky.pro/docs/v2/#%E4%BB%8B%E7%BB%8D" target="_blank" rel="noopener"
 >Lsky Pro V 2.x | Lsky Pro&lt;/a>&lt;/p>
 &lt;p>依赖：（推荐使用宝塔面板安装依赖插件，以下操作均在宝塔面板操作并通过测试）&lt;/p>
@@ -12180,7 +12180,7 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 &lt;p>其中链接填写&lt;code>https://hostname/api/v1/tokens&lt;/code> hostname是你的lskypro服务安装域名。&lt;/p>
 &lt;p>key填写&lt;code>email&lt;/code>和&lt;code>password&lt;/code>后面的value为lskypro安装注册时填写的管理员邮箱和密码，之后点击Send，下方会提示：&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc1b5f8d671.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
 &lt;p>此处即我们需要的token，填写进插件即可，后面就能正常使用了。&lt;/p>
-&lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]注意！如果提示500错误，极有可能是跨域设置问题，对于宝塔面板需要关掉防跨站攻击，对于lnmp需要进入&lt;/code>lnmp/tools&lt;code>目录执行&lt;/code>remove_open_basedir_restriction.sh&lt;code>，并输入图床源代码所在的目录，保存并执行&lt;/code>lnmp restart即可&lt;code>[/scode]&lt;/code>&lt;/p></description></item><item><title>handsome美化记录</title><link>https://blog.tama.guru/record/handsome-modify.html</link><pubDate>Sun, 10 Jul 2022 20:20:00 +0800</pubDate><guid>https://blog.tama.guru/record/handsome-modify.html</guid><description>&lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]此处备份handsome主题一些自定义的教程：[/scode]&lt;/code>&lt;/p>
+&lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]注意！如果提示500错误，极有可能是跨域设置问题，对于宝塔面板需要关掉防跨站攻击，对于lnmp需要进入&lt;/code>lnmp/tools&lt;code>目录执行&lt;/code>remove_open_basedir_restriction.sh&lt;code>，并输入图床源代码所在的目录，保存并执行&lt;/code>lnmp restart即可&lt;code>[/scode]&lt;/code>&lt;/p></description></item><item><title>handsome美化记录</title><link>https://blog.shiroko.one/record/handsome-modify.html</link><pubDate>Sun, 10 Jul 2022 20:20:00 +0800</pubDate><guid>https://blog.shiroko.one/record/handsome-modify.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post handsome美化记录" />&lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]此处备份handsome主题一些自定义的教程：[/scode]&lt;/code>&lt;/p>
 &lt;ul>
 &lt;li>彩色标签云：在&lt;code>开发者设置-自定义 JavaScript&lt;/code>填写：&lt;/li>
 &lt;/ul>
@@ -12233,7 +12233,7 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">.img-circle:hover {
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> transform: rotate(360deg);
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">}
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>唯一指定漫画阅读软件tachiyomi</title><link>https://blog.tama.guru/record/tachiyomi.html</link><pubDate>Sat, 09 Jul 2022 13:40:00 +0800</pubDate><guid>https://blog.tama.guru/record/tachiyomi.html</guid><description>&lt;p>项目地址：[tachiyomi](&lt;a class="link" href="https://github.com/tachiyomiorg/tachiyomi" target="_blank" rel="noopener"
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>唯一指定漫画阅读软件tachiyomi</title><link>https://blog.shiroko.one/record/tachiyomi.html</link><pubDate>Sat, 09 Jul 2022 13:40:00 +0800</pubDate><guid>https://blog.shiroko.one/record/tachiyomi.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 唯一指定漫画阅读软件tachiyomi" />&lt;p>项目地址：[tachiyomi](&lt;a class="link" href="https://github.com/tachiyomiorg/tachiyomi" target="_blank" rel="noopener"
 >tachiyomiorg/tachiyomi: Free and open source manga reader for Android. (github.com)&lt;/a>)&lt;/p>
 &lt;p>介绍：tachiyomi是一个开源的支持安卓6.0+的漫画阅读器，支持在线阅读漫画源内容，插件更新速度快，界面美观，更新中文/英文/日文插件（包括NSFW）&lt;/p>
 &lt;p>优点：插件更新快，覆盖内容广（包含dmzj等常见内容源，基本上正经漫画都能搜出来），MD界面，开源无广告&lt;/p>
@@ -12243,7 +12243,7 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 >tachiyomi-extensions/apk at repo · tachiyomiorg/tachiyomi-extensions (github.com)&lt;/a>手动下载或者开小飞机下载。&lt;/li>
 &lt;li>只支持安卓使用，其他设备使用需要一台服务器部署tachidesk服务：&lt;a class="link" href="https://github.com/Suwayomi/Tachidesk-Server" target="_blank" rel="noopener"
 >Suwayomi/Tachidesk-Server: A rewrite of Tachiyomi for the Desktop (github.com)&lt;/a>&lt;/li>
-&lt;/ul></description></item><item><title>添加acfun直播的颜文字（仅针对handsome主题）</title><link>https://blog.tama.guru/record/aclive-emotion.html</link><pubDate>Thu, 07 Jul 2022 00:59:00 +0800</pubDate><guid>https://blog.tama.guru/record/aclive-emotion.html</guid><description>&lt;p>很简单，直接把对应文件替换掉就好。
+&lt;/ul></description></item><item><title>添加acfun直播的颜文字（仅针对handsome主题）</title><link>https://blog.shiroko.one/record/aclive-emotion.html</link><pubDate>Thu, 07 Jul 2022 00:59:00 +0800</pubDate><guid>https://blog.shiroko.one/record/aclive-emotion.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 添加acfun直播的颜文字（仅针对handsome主题）" />&lt;p>很简单，直接把对应文件替换掉就好。
 后续会把ac娘也接入。
 [hide]https://blog.tama.guru/usr/themes/handsome/usr/OwO.json[/hide]&lt;/p>
 &lt;p>PS:AC娘图标包也已经实装
@@ -12256,7 +12256,7 @@ width: 30px;
 .comment-content-true img.emotion-funny {
 max-width: 100%!important;
 }
-&lt;/code>&lt;/pre></description></item><item><title>在异地服务器使用go-miraiqq教程</title><link>https://blog.tama.guru/record/miraiqq-remote.html</link><pubDate>Wed, 06 Jul 2022 09:11:45 +0800</pubDate><guid>https://blog.tama.guru/record/miraiqq-remote.html</guid><description>&lt;p>在异地直接扫码登录miraiqq会有“异常，建议在同一WIFI环境下使用”的提示，如果服务器在本地还好，但是买的服务器在外地就很难这样去处理了。
+&lt;/code>&lt;/pre></description></item><item><title>在异地服务器使用go-miraiqq教程</title><link>https://blog.shiroko.one/record/miraiqq-remote.html</link><pubDate>Wed, 06 Jul 2022 09:11:45 +0800</pubDate><guid>https://blog.shiroko.one/record/miraiqq-remote.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 在异地服务器使用go-miraiqq教程" />&lt;p>在异地直接扫码登录miraiqq会有“异常，建议在同一WIFI环境下使用”的提示，如果服务器在本地还好，但是买的服务器在外地就很难这样去处理了。
 解决的方式也很简单，因为go-cqhttp是通过检查运行目录下的 &lt;code>device.json&lt;/code>和 &lt;code>session.token&lt;/code>来验证数据的，因此只要在本地环境搭建好go-cqhttp环境并登陆，然后用本地生成的两个文件传输到远程服务器下替换掉原有文件就好了。&lt;/p>
 &lt;hr>
 &lt;p>具体步骤：&lt;/p>
@@ -12267,7 +12267,7 @@ max-width: 100%!important;
 &lt;li>之后修改 &lt;code>config.yml&lt;/code>，此处只需要填报QQ账号、密码 其他不要动。&lt;/li>
 &lt;li>修改好之后再运行 &lt;code>go-cqhttp.bat&lt;/code>一般会提示两个步骤：一是要滑动验证，直接复制生成的网址到浏览器并按要求处理即可；二是选择使用手机接收验证码。处理完两个步骤后提示正常运行即可关闭窗口，然后把目录下的 &lt;code>device.json&lt;/code>和 &lt;code>session.token&lt;/code>传输到服务器的miraiqq目录再运行对应程序即可（注意服务器的config文件中QQ账号、密码要和本地一致）。
 PS： linux大同小异。&lt;/li>
-&lt;/ol></description></item><item><title>阿巴阿巴阿巴</title><link>https://blog.tama.guru/record/wmdht_001.html</link><pubDate>Tue, 05 Jul 2022 23:08:02 +0800</pubDate><guid>https://blog.tama.guru/record/wmdht_001.html</guid><description>&lt;p>感谢万能小狼，我的账号密码终于回来了。（第一天就忘掉自己设置的密码，我是笨蛋&lt;/p></description></item><item><title>一些链接的备份</title><link>https://blog.tama.guru/record/somelinks.html</link><pubDate>Tue, 05 Jul 2022 02:00:00 +0800</pubDate><guid>https://blog.tama.guru/record/somelinks.html</guid><description>&lt;p>慢慢完善&lt;/p>
+&lt;/ol></description></item><item><title>阿巴阿巴阿巴</title><link>https://blog.shiroko.one/record/wmdht_001.html</link><pubDate>Tue, 05 Jul 2022 23:08:02 +0800</pubDate><guid>https://blog.shiroko.one/record/wmdht_001.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 阿巴阿巴阿巴" />&lt;p>感谢万能小狼，我的账号密码终于回来了。（第一天就忘掉自己设置的密码，我是笨蛋&lt;/p></description></item><item><title>一些链接的备份</title><link>https://blog.shiroko.one/record/somelinks.html</link><pubDate>Tue, 05 Jul 2022 02:00:00 +0800</pubDate><guid>https://blog.shiroko.one/record/somelinks.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 一些链接的备份" />&lt;p>慢慢完善&lt;/p>
 &lt;hr>
 &lt;p>资源类：&lt;/p>
 &lt;ul>
@@ -12287,7 +12287,7 @@ PS： linux大同小异。&lt;/li>
 &lt;li>雀魂网页版：&lt;a class="link" href="https://game.maj-soul.net/1/" target="_blank" rel="noopener"
 >雀魂麻將&lt;/a>&lt;/li>
 &lt;li>&lt;/li>
-&lt;/ul></description></item><item><title>格林花园的魔女-攻略-20220703</title><link>https://blog.tama.guru/method/witch_in_gleamgarden.html</link><pubDate>Sun, 03 Jul 2022 23:28:00 +0800</pubDate><guid>https://blog.tama.guru/method/witch_in_gleamgarden.html</guid><description>&lt;img src="https://blog.tama.guru/usr/uploads/2022/07/1590256436.png" alt="l55i4qo1.png" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;/ul></description></item><item><title>格林花园的魔女-攻略-20220703</title><link>https://blog.shiroko.one/method/witch_in_gleamgarden.html</link><pubDate>Sun, 03 Jul 2022 23:28:00 +0800</pubDate><guid>https://blog.shiroko.one/method/witch_in_gleamgarden.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 格林花园的魔女-攻略-20220703" />&lt;img src="https://blog.tama.guru/usr/uploads/2022/07/1590256436.png" alt="l55i4qo1.png" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>kr版本已出，记录下攻略&lt;/p>
 &lt;p>游戏下载链接：{cloud title=&amp;ldquo;格林花园的魔女krkr&amp;rdquo; type=&amp;ldquo;bd&amp;rdquo; url=&amp;ldquo;&lt;a class="link" href="https://pan.baidu.com/share/init?surl=Gok0LLjkBfEo-QS8-BtQiA%22" target="_blank" rel="noopener"
 >https://pan.baidu.com/share/init?surl=Gok0LLjkBfEo-QS8-BtQiA"&lt;/a> password=&amp;ldquo;hsly&amp;rdquo;/}&lt;/p>
@@ -12385,7 +12385,7 @@ PS： linux大同小异。&lt;/li>
 &lt;li>其他人&lt;/li>
 &lt;li>若叶&lt;/li>
 &lt;li>叫住她（此处需要所有支线完成）&lt;/li>
-&lt;/ul></description></item><item><title>关注人/圈子功能处于寄的状态</title><link>https://blog.tama.guru/record/follow-crash.html</link><pubDate>Sun, 03 Jul 2022 19:09:46 +0800</pubDate><guid>https://blog.tama.guru/record/follow-crash.html</guid><description>&lt;p>因为使用这个主题的时候是整个dev分支clone过来的，难免有一些bug（也确实看到作者刚在十几天前修了一些东西）
+&lt;/ul></description></item><item><title>关注人/圈子功能处于寄的状态</title><link>https://blog.shiroko.one/record/follow-crash.html</link><pubDate>Sun, 03 Jul 2022 19:09:46 +0800</pubDate><guid>https://blog.shiroko.one/record/follow-crash.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 关注人/圈子功能处于寄的状态" />&lt;p>因为使用这个主题的时候是整个dev分支clone过来的，难免有一些bug（也确实看到作者刚在十几天前修了一些东西）
 目前使用关注人/圈子会在后台显示&lt;code>post 500 error&lt;/code>
 错误位置：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"> var xhrSendProcessor = function()
@@ -12413,7 +12413,7 @@ PS： linux大同小异。&lt;/li>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> };
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>具体出错位置：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl"> return oldSend.apply(this, [].slice.call(arguments));
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>暂且记录问题。&lt;/p></description></item><item><title>做一下ddbot的记录</title><link>https://blog.tama.guru/record/ddbot-live.html</link><pubDate>Sun, 03 Jul 2022 16:43:00 +0800</pubDate><guid>https://blog.tama.guru/record/ddbot-live.html</guid><description>&lt;h2 id="避免服务器寄了群友d谁都忘了以下做个记录">避免服务器寄了群友d谁都忘了，以下做个记录
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>暂且记录问题。&lt;/p></description></item><item><title>做一下ddbot的记录</title><link>https://blog.shiroko.one/record/ddbot-live.html</link><pubDate>Sun, 03 Jul 2022 16:43:00 +0800</pubDate><guid>https://blog.shiroko.one/record/ddbot-live.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 做一下ddbot的记录" />&lt;h2 id="避免服务器寄了群友d谁都忘了以下做个记录">避免服务器寄了群友d谁都忘了，以下做个记录
 &lt;/h2>&lt;p>&lt;strong>订阅列表(截至20220703)&lt;/strong>&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">空灵晓 7491034
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">qyqx 378269
@@ -12449,7 +12449,7 @@ PS： linux大同小异。&lt;/li>
 &lt;p>今天吃什么选择器
 内容：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">KFC 拌面 包子 煲仔饭 肠粉 炒菜 炒饭 炒面 炒年糕 川菜 刀削面 盖浇饭 汉堡 汉堡王 黄焖鸡 黄焖鸡米饭 烩面 馄饨 火锅 鸡公煲 煎饼果子 饺子 咖喱饭 烤串 烤冷面 烤肉拌饭 烤肉饭 烤鸭 肯德基 拉面 兰州拉面 凉皮 凉皮儿 卤肉饭 螺狮粉 驴肉火烧 麻辣拌 麻辣烫 麻辣烫肉夹馍 麻辣香锅 麦当劳 冒菜 米线 牛肉面 泡面 披萨 热干面 沙县小吃 烧烤 生煎 石锅拌饭 手抓饼 寿司 水饺 酸菜鱼 酸辣粉 土豆粉 小碗菜 蟹黄包 羊肉汤 油泼面 炸鸡 炸酱面 重庆小面 粥 猪脚饭 粽子
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>如有需要后续会更新&lt;/p></description></item><item><title>记录一下15周年的录播</title><link>https://blog.tama.guru/videoshare/23.html</link><pubDate>Sun, 03 Jul 2022 01:13:00 +0800</pubDate><guid>https://blog.tama.guru/videoshare/23.html</guid><description>&lt;p>记录一下15周年的录播&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>如有需要后续会更新&lt;/p></description></item><item><title>记录一下15周年的录播</title><link>https://blog.shiroko.one/videoshare/23.html</link><pubDate>Sun, 03 Jul 2022 01:13:00 +0800</pubDate><guid>https://blog.shiroko.one/videoshare/23.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 记录一下15周年的录播" />&lt;p>记录一下15周年的录播&lt;/p>
 &lt;iframe style="min-width: 720px;min-height: 480px" src="https://www.acfun.cn/player/ac35443632" id="ACPlayer-re" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true">&lt;/iframe>
 &lt;p>实现步骤：&lt;/p>
 &lt;ol>
@@ -12503,7 +12503,7 @@ PS： linux大同小异。&lt;/li>
 &lt;li>插入代码（直接在编辑器中）：&lt;/li>
 &lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">&amp;lt;iframe style=&amp;#34;min-width: 720px;min-height: 480px&amp;#34; src=&amp;#34;https://www.acfun.cn/player/ac35443632&amp;#34; id=&amp;#34;ACPlayer-re&amp;#34; scrolling=&amp;#34;no&amp;#34; border=&amp;#34;0&amp;#34; frameborder=&amp;#34;no&amp;#34; framespacing=&amp;#34;0&amp;#34; allowfullscreen=&amp;#34;true&amp;#34;&amp;gt;&amp;lt;/iframe&amp;gt;
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>在debian11安装并使用wifite</title><link>https://blog.tama.guru/default/wifite_in_debian11.html</link><pubDate>Sat, 02 Jul 2022 20:24:31 +0800</pubDate><guid>https://blog.tama.guru/default/wifite_in_debian11.html</guid><description>&lt;p>在debian11直接apt install -y wifite 并运行会提示：
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>在debian11安装并使用wifite</title><link>https://blog.shiroko.one/default/wifite_in_debian11.html</link><pubDate>Sat, 02 Jul 2022 20:24:31 +0800</pubDate><guid>https://blog.shiroko.one/default/wifite_in_debian11.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 在debian11安装并使用wifite" />&lt;p>在debian11直接apt install -y wifite 并运行会提示：
 [!] Warning: Recommended app bully was not found. install @ &lt;a class="link" href="https://github.com/aanarchyy/bully" target="_blank" rel="noopener"
 >https://github.com/aanarchyy/bully&lt;/a>
 [!] Warning: Recommended app pyrit was not found. install @ &lt;a class="link" href="https://github.com/JPaulMora/Pyrit/wiki" target="_blank" rel="noopener"

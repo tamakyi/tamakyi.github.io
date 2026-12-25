@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Default on 狼的公告板 ver.Hugo</title><link>https://blog.tama.guru/categories/default.html</link><description>Recent content in Default on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 08:01:36 +0000</lastBuildDate><atom:link href="https://blog.tama.guru/categories/default/index.xml" rel="self" type="application/rss+xml"/><item><title>r2的安全性配置（主要是缓存）</title><link>https://blog.tama.guru/post/r2_waf_rules.html.html</link><pubDate>Tue, 20 Aug 2024 02:36:00 +0800</pubDate><guid>https://blog.tama.guru/post/r2_waf_rules.html.html</guid><description>&lt;p>因为本站使用的R2资源比较少，整个桶不过50M，一个月下来B类访问量也不足4W，之前基本上没考虑过什么盗刷的问题，昨天在文章下面有用户提到他的资源访问量比较大，一天下来就有我的数量级了，这种情况下一不小心可能就有机会给Cloudflare打钱。之前本站大部分资源都是仍在OSS上的，从上个月开始访问速度就非常不正常，试着把东西都扔到R2上整体访问速度居然还提升了&amp;hellip;阿里云的防盗刷配置还是比较简单的，R2就没那么直观，可以从以下几个方面入手：&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Default on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/default.html</link><description>Recent content in Default on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:45 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/default/index.xml" rel="self" type="application/rss+xml"/><item><title>r2的安全性配置（主要是缓存）</title><link>https://blog.shiroko.one/post/r2_waf_rules.html</link><pubDate>Tue, 20 Aug 2024 02:36:00 +0800</pubDate><guid>https://blog.shiroko.one/post/r2_waf_rules.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post r2的安全性配置（主要是缓存）" />&lt;p>因为本站使用的R2资源比较少，整个桶不过50M，一个月下来B类访问量也不足4W，之前基本上没考虑过什么盗刷的问题，昨天在文章下面有用户提到他的资源访问量比较大，一天下来就有我的数量级了，这种情况下一不小心可能就有机会给Cloudflare打钱。之前本站大部分资源都是仍在OSS上的，从上个月开始访问速度就非常不正常，试着把东西都扔到R2上整体访问速度居然还提升了&amp;hellip;阿里云的防盗刷配置还是比较简单的，R2就没那么直观，可以从以下几个方面入手：&lt;/p>
 &lt;h4 id="缓存">缓存
 &lt;/h4>&lt;p>对于资源的缓存配置好可以避免直接访问到桶里的数据，我看了下能配置的入口有两个：
 一是在存储桶内的设置项配置&lt;code>CORS策略&lt;/code>，主要是添加&lt;code>&amp;quot;MaxAgeSeconds&amp;quot;: 43200&lt;/code>这一项，在官方文档里的解释是：指定允许浏览器缓存 CORS 预检响应的时间（以秒为单位），最大值是43200，此举可能有一定帮助但不是很确定。
@@ -57,7 +57,7 @@ alt="被阻止了"
 &lt;/h4>&lt;ul>
 &lt;li>启用如图所示的防盗链规则的话有可能会出现配置允许的域名但是也无法访问的情况，因此建议考虑是否开启，我个人觉得有缓存这一级保护就差不多了。&lt;/li>
 &lt;li>启动规则之后在安全性-事件下会显示访问信息记录，包括IP 国家/区域 试图访问的链接等。我刚配置好就碰到个笨蛋扫我后台&amp;hellip;难崩&amp;hellip;&lt;/li>
-&lt;/ul></description></item><item><title>简评A380（显卡 不是飞机）</title><link>https://blog.tama.guru/default/a380-evaluation.html</link><pubDate>Thu, 21 Mar 2024 23:32:00 +0800</pubDate><guid>https://blog.tama.guru/default/a380-evaluation.html</guid><description>&lt;p>NAS换成2U服务器之后机箱空间剩了好多，本来想旧物利用，把&lt;del>从哥布林手里抢回来的失明女骑士&lt;/del>P106接上去玩点AI作图，或者是把百来块整的DG1接上做转码卡。结果根本装不进去&amp;hellip;而且DG1的兼容性问题很奇怪，只有第一次装驱动的时候会出现，后面就再也没出现过了&amp;hellip;
+&lt;/ul></description></item><item><title>简评A380（显卡 不是飞机）</title><link>https://blog.shiroko.one/default/a380-evaluation.html</link><pubDate>Thu, 21 Mar 2024 23:32:00 +0800</pubDate><guid>https://blog.shiroko.one/default/a380-evaluation.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 简评A380（显卡 不是飞机）" />&lt;p>NAS换成2U服务器之后机箱空间剩了好多，本来想旧物利用，把&lt;del>从哥布林手里抢回来的失明女骑士&lt;/del>P106接上去玩点AI作图，或者是把百来块整的DG1接上做转码卡。结果根本装不进去&amp;hellip;而且DG1的兼容性问题很奇怪，只有第一次装驱动的时候会出现，后面就再也没出现过了&amp;hellip;
 考虑到现在硬盘的价格和后续有转码的需求，于是去某鱼上搞了一张蓝戟半高A380（或者叫DG2）。&lt;/p>
 &lt;p>[scode type=&amp;ldquo;yellow&amp;rdquo;]请注意，在蓝戟官网并没有半高这个版本。[/scode]
 [scode type=&amp;ldquo;red&amp;rdquo;]无论是蓝戟官网驱动还是蓝厂官方驱动，安装完后均无法打开面板，貌似是通病。而且在安装后期程序会卡死，如果直接关掉会发现安装程序会还占着几十的CPU。[/scode]
@@ -132,7 +132,7 @@ alt="HandBrake"
 使用AV1（Intel QSV）编码，大概是10400的UHD630编码265的4-5倍&amp;hellip;，相同码率下导出的视频是原视频大小的1/2到1/3。但是还是很奇怪，CPU会跑到80-90的占用率，A380只跑了50-60的占用率&amp;hellip;
 其他的后面再测试。&lt;/p>
 &lt;/li>
-&lt;/ul></description></item><item><title>更换了tama.host的模板，现在更像个导航页了</title><link>https://blog.tama.guru/default/tama-host-remake.html</link><pubDate>Sat, 28 Oct 2023 01:03:08 +0800</pubDate><guid>https://blog.tama.guru/default/tama-host-remake.html</guid><description>&lt;p>导航站的地址不变，依旧是&lt;a class="link" href="https://tama.host/" target="_blank" rel="noopener"
+&lt;/ul></description></item><item><title>更换了tama.host的模板，现在更像个导航页了</title><link>https://blog.shiroko.one/default/tama-host-remake.html</link><pubDate>Sat, 28 Oct 2023 01:03:08 +0800</pubDate><guid>https://blog.shiroko.one/default/tama-host-remake.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 更换了tama.host的模板，现在更像个导航页了" />&lt;p>导航站的地址不变，依旧是&lt;a class="link" href="https://tama.host/" target="_blank" rel="noopener"
 >https://tama.host/&lt;/a>，只不过原来的版本就只有一个搜索框（其实右侧可以打开导航列表，但是不明显），而且当时脑子一抽用了黄黑做网站logo，我在外面打开自己的网站都脸红！
 而新的导航页基于&lt;a class="link" href="https://github.com/ch3nnn/webstack-go" target="_blank" rel="noopener"
 >webstack-go项目&lt;/a>，界面简洁干净，且可以选择后台添加内容（纯静态版本就需要手动修改html，上班时间我是打开一个小小的窗口一点点的改，里面天量的div一不小心就错删）。
@@ -150,7 +150,7 @@ alt="首页"
 &lt;li>把部分静态资源文件扔到OSS上。目前主要是CSS和JS文件以及部分的图片，字体因为阿里云跨域问题保留使用fontawesome和lineicons，至于图标，等以后添加得差不多了再上传。&lt;/li>
 &lt;li>原来本站的匿名提问箱使用的部分资源位于tama.host下，更换之后这部分无法访问（具体就是10月26日晚至27日中午访问提问箱会出现首页弹窗报错，部分内容不显示），现已新增二级域名并迁移。&lt;/li>
 &lt;li>把我edge浏览器上杂七杂八的标签整理汇总并分享，后续有好东西会慢慢增加。&lt;/li>
-&lt;/ul></description></item><item><title>AMD直播推流真的就是一坨答辩！</title><link>https://blog.tama.guru/default/adm_stream.html</link><pubDate>Sun, 07 May 2023 16:57:09 +0800</pubDate><guid>https://blog.tama.guru/default/adm_stream.html</guid><description>&lt;p>AMD在编解码这一块就是一坨大便！
+&lt;/ul></description></item><item><title>AMD直播推流真的就是一坨答辩！</title><link>https://blog.shiroko.one/default/adm_stream.html</link><pubDate>Sun, 07 May 2023 16:57:09 +0800</pubDate><guid>https://blog.shiroko.one/default/adm_stream.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post AMD直播推流真的就是一坨答辩！" />&lt;p>AMD在编解码这一块就是一坨大便！
 最近把平台从Intel转到AMD，现在家里的两台机器已经是清一色的红厂CPU了。&lt;/p>
 &lt;table>
 &lt;thead>
@@ -371,7 +371,7 @@ alt="DG1外观"
 &lt;/tr>
 &lt;/tbody>
 &lt;/table>
-看起来好像还真有点那回事。今天下单了一张，过段时间到货了测试看看。</description></item><item><title>在debian11安装并使用wifite</title><link>https://blog.tama.guru/default/wifite_in_debian11.html</link><pubDate>Sat, 02 Jul 2022 20:24:31 +0800</pubDate><guid>https://blog.tama.guru/default/wifite_in_debian11.html</guid><description>&lt;p>在debian11直接apt install -y wifite 并运行会提示：
+看起来好像还真有点那回事。今天下单了一张，过段时间到货了测试看看。</description></item><item><title>在debian11安装并使用wifite</title><link>https://blog.shiroko.one/default/wifite_in_debian11.html</link><pubDate>Sat, 02 Jul 2022 20:24:31 +0800</pubDate><guid>https://blog.shiroko.one/default/wifite_in_debian11.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 在debian11安装并使用wifite" />&lt;p>在debian11直接apt install -y wifite 并运行会提示：
 [!] Warning: Recommended app bully was not found. install @ &lt;a class="link" href="https://github.com/aanarchyy/bully" target="_blank" rel="noopener"
 >https://github.com/aanarchyy/bully&lt;/a>
 [!] Warning: Recommended app pyrit was not found. install @ &lt;a class="link" href="https://github.com/JPaulMora/Pyrit/wiki" target="_blank" rel="noopener"
