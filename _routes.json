@@ -1,5 +1,28 @@
 {
   "version": 1,
-  "include": ["/*.html"],
-  "exclude": []
+  "include": ["/*"],
+  "exclude": [
+    "/scss/*",
+    "/ts/*",
+    "/img/*",
+    "/*.ico",
+    "/*.png",
+    "/*.jpg",
+    "/*.jpeg",
+    "/*.gif",
+    "/*.svg",
+    "/*.webp",
+    "/*.css",
+    "/*.js",
+    "/*.json",
+    "/*.xml",
+    "/*.txt",
+    "/*.map",
+    "/*.woff",
+    "/*.woff2",
+    "/*.ttf",
+    "/*.otf",
+    "/*.eot",
+    "/*.mp4"
+  ]
 }
