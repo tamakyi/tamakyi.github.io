@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>HAM-A on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/ham-a.html</link><description>Recent content in HAM-A on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/ham-a/index.xml" rel="self" type="application/rss+xml"/><item><title>业余无线电（HAM）A类操作证考试教程(转载记录用）</title><link>https://blog.shiroko.one/reproduced/ham-a.html</link><pubDate>Sat, 23 Mar 2024 21:25:00 +0800</pubDate><guid>https://blog.shiroko.one/reproduced/ham-a.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 业余无线电（HAM）A类操作证考试教程(转载记录用）" />&lt;p>最近想考个Ham证，转载一下作为材料记录。能不能过靠你了！&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>HAM-A on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/ham-a.html</link><description>Recent content in HAM-A on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/ham-a/index.xml" rel="self" type="application/rss+xml"/><item><title>业余无线电（HAM）A类操作证考试教程(转载记录用）</title><link>https://blog.shiroko.one/reproduced/ham-a.html</link><pubDate>Sat, 23 Mar 2024 21:25:00 +0800</pubDate><guid>https://blog.shiroko.one/reproduced/ham-a.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 业余无线电（HAM）A类操作证考试教程(转载记录用）" />&lt;p>最近想考个Ham证，转载一下作为材料记录。能不能过靠你了！&lt;/p>
 &lt;p>本文GitHub地址是&lt;a class="link" href="https://github.com/jks-liu/zhihu/blob/master/ham-license-type-a.md" target="_blank" rel="noopener"
 >https://github.com/jks-liu/zhihu/blob/master/ham-license-type-a.md&lt;/a>。&lt;/p>
 &lt;p>本文力求用最简单的语言，详细介绍你需要掌握的所有内容。让你既知其然，又知其所以然。&lt;/p>
@@ -263,16 +263,10 @@ $$x\ dBm = (x-30)\ dBW$$&lt;ul>
 &lt;p>杂散域发射功率通常用发射机连接天馈线的输出端的杂散发射频率的峰包功率或平均功率表示，其参考测量带宽主要取决于发射机的无线业务种类。杂散域发射功率也可以用电场强度或地球表面功率通量密度（pfd）等效表示。&lt;/p>
 &lt;/li>
 &lt;/ul>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed73d955bc.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed73d955bc.png" alt="各种发射" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed73d955bc.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed73d955bc.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed73d955bc.png"
 loading="lazy"
 alt="各种发射"
->
+>&lt;/a>
 图片来自聂杏春的&lt;a class="link" href="http://www.cesi.cn/uploads/soft/120830/25-120S0092528.pdf" target="_blank" rel="noopener"
 >无线电设备杂散发射技术要求和测量方法&lt;/a>，版权归原作者所有。&lt;/p>
 &lt;p>比如一台发射机，工作频率为145.000MHz，但在435.000MHz的频率上也有发射，显然从上图可知属于杂散发射。&lt;/p>
@@ -302,16 +296,10 @@ alt="各种发射"
 &lt;/ul>
 &lt;p>&lt;strong>《中华人民共和国无线电频率划分规定》&lt;/strong> 规定了业余无线电台使用的频率。&lt;a class="link" href="http://www.npc.gov.cn/npc/c30834/202006/75ba6483b8344591abd07917e1d25cc8.shtml" target="_blank" rel="noopener"
 >《中华人民共和国民法典》&lt;/a>将于2021年正式生效，《物权法》将同时废止。&lt;strong>《中华人民共和国民法典》&lt;/strong> 第二百五十二条：无线电频谱资源属于国家所有。&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed763aa8b6.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed763aa8b6.png" alt="中国无线电协会业余无线电操作证书背面" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed763aa8b6.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed763aa8b6.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed763aa8b6.png"
 loading="lazy"
 alt="中国无线电协会业余无线电操作证书背面"
->
+>&lt;/a>
 注意上表中的单位。&lt;/p>
 &lt;p>&lt;a class="link" href="#Mark" >//&lt;/a>: # Mark&lt;/p>
 &lt;p>专用的频段（需要记忆），即上表粉色 Mark&lt;/p>
@@ -754,16 +742,10 @@ c) 可要求保护不受来自将来可能指配频率的同一业务或其他�
 &lt;p>直流电路欧姆定律是说&lt;strong>流过电阻的电流I，与两端的电压U成正比，与阻值R成反比&lt;/strong>。
 &lt;/p>
 $$I = \frac{U}{R}$$&lt;h2 id="a33-交流电路">A.3.3 交流电路
-&lt;/h2>&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed78a38a9a.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed78a38a9a.png" alt="正弦交流电" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed78a38a9a.png"
+&lt;/h2>&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed78a38a9a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed78a38a9a.png"
 loading="lazy"
 alt="正弦交流电"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;p>如上图所示的正弦交流电&lt;/p>
 &lt;ol>
 &lt;li>峰值 Peak, also amplitude&lt;/li>
@@ -827,24 +809,14 @@ $$\delta(x) = \begin{cases} +\infty, &amp; x = 0 \\ 0, &amp; x \ne 0 \end{cases}
 &lt;p>在零仰角附近具有主辐射瓣的垂直接地天线，其振子的长度应为&lt;strong>1/4波长的奇数倍&lt;/strong>。&lt;/p>
 &lt;p>通常把垂直偶极天线或者垂直接地天线称为“全向天线”，是因为&lt;strong>它们在水平方向没有指向性，但在立体空间有方向性&lt;/strong>。振子电气长度为1/4波长的垂直接地天线的最大辐射方向为&lt;strong>在水平方向没有指向性，在垂直方向指向水平面&lt;/strong>。垂直接地天线（GP）的构造为电气长度为1/4波长的垂直振子加一个“接地”反射体，因其简单而被大量应用于手持和车载业余电台，但这种天线的实际工作情况往往与理论值相差较大，尤其在频率较低的频段。最常见的原因是&lt;strong>缺乏有效的接地反射体&lt;/strong>。改善办法是&lt;strong>GP天线必须有足够大的接地反射体来形成振子镜像，否则谐振频率和阻抗都将与理论值有显著偏差，应尽量用大面积金属体与天线的接地端直接连接&lt;/strong>。&lt;/p>
 &lt;p>&lt;strong>在电缆外面套铁氧体磁环&lt;/strong>（磁珠）可以减少在音频同轴电缆屏蔽层外皮中的感应射频电流。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7bef1fb1.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7bef1fb1.png" alt="Cable end" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7bef1fb1.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7bef1fb1.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7bef1fb1.png"
 loading="lazy"
 alt="Cable end"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7d1e63a4.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7d1e63a4.png" alt="Ferrite_clamp-on" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7d1e63a4.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7d1e63a4.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7d1e63a4.png"
 loading="lazy"
 alt="Ferrite_clamp-on"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;ul>
 &lt;li>&lt;a class="link" href="https://zh.wikipedia.org/wiki/File:Cable_end.JPG" target="_blank" rel="noopener"
 >左图&lt;/a>作者是英语维基百科的&lt;a class="link" href="https://en.wikipedia.org/wiki/User:Stwalkerster" target="_blank" rel="noopener"
@@ -896,15 +868,10 @@ $$0\ dBd = 2.15\ dBi$$&lt;p>例LK0932：比较4.5 dBd和5.85 dBi。解&lt;/p>
 &lt;/h3>&lt;p>无线电波在真空中的速度（即&lt;strong>光速&lt;/strong>）299 792 458 米/秒，我们用字母，由于长度单位米时用光速，所以上面的值没有小数点。约为&lt;strong>3x10^8米/秒&lt;/strong>。电波在天线导线中的传播速度大约是&lt;strong>真空波速的0.95倍&lt;/strong>。常用业余频段的电波在同轴电缆中的传播速度大约是&lt;strong>真空波速的0.65倍&lt;/strong>。&lt;/p>
 &lt;h3 id="a3102-无线电波的传播规律简单计算和常见现象">A.3.10.2 无线电波的传播规律、简单计算和常见现象
 &lt;/h3>&lt;p>无线电波按传播方式可主要分为&lt;strong>地面波、天波、空间波、散射波等&lt;/strong>。注意虚线上面的实线和下面的实线都是空间波，一个是发射天线直接传给接受天线，一个是经地面反射。而地波（虚线）是沿着地球表面传播，也称地表波。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7f256c6e.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7f256c6e.png" alt="wave" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7f256c6e.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7f256c6e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7f256c6e.png"
 loading="lazy"
 alt="wave"
->
+>&lt;/a>
 图片来自&lt;a class="link" href="https://www.slideserve.com/geranium-virgil/1" target="_blank" rel="noopener"
 >高频电子技术 第 1 章&lt;/a>，版权归原作者所有。&lt;/p>
 &lt;p>地波的衰减因子取决于&lt;strong>电波频率、地面导电率和传播距离&lt;/strong>。&lt;/p>
@@ -1051,16 +1018,10 @@ $$波长 = \frac{300}{频率}$$&lt;p>如果你收到了一个从上千公里以�
 &lt;h1 id="a4-与业余无线电台有关的安全防护技术">A.4. 与业余无线电台有关的安全防护技术；
 &lt;/h1>&lt;h2 id="a41-用电安全">A.4.1 用电安全
 &lt;/h2>&lt;p>安全电压是指不致使人直接致死或致残的电压。标准国家标准GB3805－83《安全电压》，一般环境条件下允许持续接触的“安全特低电压”为&lt;strong>24V&lt;/strong>。&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed80e5a657.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed80e5a657.png" alt="AC" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed80e5a657.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed80e5a657.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed80e5a657.png"
 loading="lazy"
 alt="AC"
->
+>&lt;/a>
 上图来自&lt;a class="link" href="https://courses.lumenlearning.com/physics/chapter/20-6-electric-hazards-and-the-human-body/" target="_blank" rel="noopener"
 >Electric Hazards and the Human Body&lt;/a>，版权归原作者所有。&lt;/p>
 &lt;p>上图是交流电对人体危害与频率的关系。上面的绿线表示触电电流，下面的红线表示有感觉时的电流。可以看到，当频率在70Hz左右的时候，人体对其最敏感，也就是说最危险；而在高频（包括HF，VHF，UHF）时，危险反而更小。所以，在相同电压有效值时，我们把它们按危险程度由高到低排列是&lt;strong>工频（50 Hz）&amp;gt; 直流 &amp;gt; HF射频 &amp;gt; VHF射频 &amp;gt; UHF射频&lt;/strong>。可以这样理解（网上是这么说的，我不保证是对的），工频（50 Hz）由于和心脏的频率比较接近，所以最危险；高频电流直接从人体表面流过，所以伤害较小（但绝不是没有伤害），但&lt;strong>皮肤容易灼伤&lt;/strong>。&lt;/p>

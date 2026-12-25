@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Qq on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/qq.html</link><description>Recent content in Qq on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/qq/index.xml" rel="self" type="application/rss+xml"/><item><title>在debian安装配置redroid并安装shamrock的记录</title><link>https://blog.shiroko.one/record/redroid.html</link><pubDate>Wed, 24 Jan 2024 12:01:00 +0800</pubDate><guid>https://blog.shiroko.one/record/redroid.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 在debian安装配置redroid并安装shamrock的记录" />&lt;h3 id="前言">前言
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Qq on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/qq.html</link><description>Recent content in Qq on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/qq/index.xml" rel="self" type="application/rss+xml"/><item><title>在debian安装配置redroid并安装shamrock的记录</title><link>https://blog.shiroko.one/record/redroid.html</link><pubDate>Wed, 24 Jan 2024 12:01:00 +0800</pubDate><guid>https://blog.shiroko.one/record/redroid.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 在debian安装配置redroid并安装shamrock的记录" />&lt;h3 id="前言">前言
 &lt;/h3>&lt;p>由于某讯对第三方QQ机器人的大力追杀，原有的机器人框架（miraiqq和go-cqhttp）等基本上都无法使用了，登录会直接代码45封号。在此之后发展出shamrock等项目，此类项目的特点是需要虚拟机或实机进行操作，意味着至少需要一个桌面环境或者一台闲置手机，开销相比之前1c512m都能跑的时候高太多。在网上冲浪的时候发现了可以将安卓的Dalvik/ART移植到Linux桌面环境，借此运行安卓APK程序，因此需要用到redroid这个软件。&lt;/p>
 &lt;p>redroid即Remote anDroid，是一个架设云手机的方案，可以透过docker在linux系统上跑安卓系统容器。相比于虚拟机方案，其优势在于：&lt;/p>
 &lt;ul>
@@ -260,43 +260,23 @@
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>会进到安卓界面，先打开shizuku，会提示要启用，我们回退到adb窗口，执行：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">./adb shell sh /storage/emulated/0/Android/data/moe.shizuku.privileged.api/start.sh
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>然后shizuku提示&lt;code>shizuku is running&lt;/code>。然后把&lt;code>Authorized 0 applications&lt;/code>点开，勾选LSPatch，再打开LSPatch，到Manager&amp;ndash;Apps点击加号，选择New Patch-Select apk(s) from storage 找到QQ安装包，点击start patch
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d331552e6.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d331552e6.png" alt="shizuku" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d331552e6.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d331552e6.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d331552e6.png"
 loading="lazy"
 alt="shizuku"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3ce0b407.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3ce0b407.png" alt="lsp-patch" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3ce0b407.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3ce0b407.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3ce0b407.png"
 loading="lazy"
 alt="lsp-patch"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3edd100b.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3edd100b.png" alt="start patch" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3edd100b.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3edd100b.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3edd100b.png"
 loading="lazy"
 alt="start patch"
->
+>&lt;/a>
 等待打补丁完成，然后点击Install。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d43075df2.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d43075df2.png" alt="patch done" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d43075df2.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d43075df2.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d43075df2.png"
 loading="lazy"
 alt="patch done"
->
+>&lt;/a>
 安装完成后点击LSPatch里的QQ，找到module scope，把Shamrock打勾，即允许Shamrock对QQ生效。
 然后启动QQ，QQ就闪退了&amp;hellip;
 因为LSPatch目前已停止更新，后续是否会支持新版QQ尚未能明确，此文暂停更新。&lt;/p>

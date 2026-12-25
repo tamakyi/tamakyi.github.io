@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>越狱 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E8%B6%8A%E7%8B%B1.html</link><description>Recent content in 越狱 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E8%B6%8A%E7%8B%B1/index.xml" rel="self" type="application/rss+xml"/><item><title>一个新的kindle越狱方案（适用于5.16.2.1.1以下）</title><link>https://blog.shiroko.one/record/LanguageBreak.html</link><pubDate>Mon, 30 Oct 2023 11:56:00 +0800</pubDate><guid>https://blog.shiroko.one/record/LanguageBreak.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 一个新的kindle越狱方案（适用于5.16.2.1.1以下）" />&lt;p>10月29日，Github用户&lt;a class="link" href="https://github.com/notmarek" target="_blank" rel="noopener"
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>越狱 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E8%B6%8A%E7%8B%B1.html</link><description>Recent content in 越狱 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E8%B6%8A%E7%8B%B1/index.xml" rel="self" type="application/rss+xml"/><item><title>一个新的kindle越狱方案（适用于5.16.2.1.1以下）</title><link>https://blog.shiroko.one/record/LanguageBreak.html</link><pubDate>Mon, 30 Oct 2023 11:56:00 +0800</pubDate><guid>https://blog.shiroko.one/record/LanguageBreak.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 一个新的kindle越狱方案（适用于5.16.2.1.1以下）" />&lt;p>10月29日，Github用户&lt;a class="link" href="https://github.com/notmarek" target="_blank" rel="noopener"
 >notmarek&lt;/a>发布了一个仓库&lt;a class="link" href="https://github.com/notmarek/LanguageBreak" target="_blank" rel="noopener"
 >LanguageBreak&lt;/a>，内容是版本号&amp;lt;=5.16.2.1.1的kindle设备的越狱（截至10月30日官网最新版本号为5.16.4），而在此之前仅5.14.2及以下的版本才有机会越狱。&lt;/p>
 &lt;p>作者对此项目的介绍在：&lt;a class="link" href="https://www.mobileread.com/forums/showthread.php?t=356872" target="_blank" rel="noopener"
@@ -107,137 +107,70 @@ KPW2（5.12.2.2）
 &lt;li>SecureCRT&lt;/li>
 &lt;/ul>
 &lt;p>拆机过程不再赘述网上一抓一大把，拿出主板的时候注意从顶部抠开。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd38ff776cb.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd38ff776cb.png" alt="底部的充电口和电源会有卡槽，因此选择顶部拆除主板" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd38ff776cb.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd38ff776cb.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd38ff776cb.png"
 loading="lazy"
 alt="底部的充电口和电源会有卡槽，因此选择顶部拆除主板"
->
+>&lt;/a>
 安装好TTL的驱动并确定好COM端口号，配置SecureCRT如下图所示。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd39ced253e.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd39ced253e.png" alt="我的端口是COM4，SecureCRT配置一定要如图所示设置" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd39ced253e.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd39ced253e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd39ced253e.png"
 loading="lazy"
 alt="我的端口是COM4，SecureCRT配置一定要如图所示设置"
->
+>&lt;/a>
 接下来进行硬件连接，需要切换成3.3V模式，然后划出三根线，GND连接主板上任意部位，我连接到充电口；DEBUG接口左边为RX，连接到TTL的TX，中间为TX，连接到TTL的RX，最终如下图所示。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3b5343c36.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3b5343c36.png" alt="接线方式" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3b5343c36.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3b5343c36.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3b5343c36.png"
 loading="lazy"
 alt="接线方式"
->
+>&lt;/a>
 *正式刷写时此处应用烙铁飞出RX TX这两根线并固定好，否则刷到半断开了容易GG。
 此时重启KPW3，SecureCRT上应该会显示出一些信息，证明是连接成功了。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3c4f9ca10.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3c4f9ca10.png" alt="SecureCRT信息" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3c4f9ca10.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3c4f9ca10.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/23/64bd3c4f9ca10.png"
 loading="lazy"
 alt="SecureCRT信息"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;p>剩下的部分等我的烙铁到了再更新 ::acfun:11:: 。&lt;/p>
 &lt;hr>
 &lt;p>焊点太小了焊不上，此贴终结。&lt;/p>
 &lt;hr>
 &lt;p>买了个J焊头，这次焊上去了，继续更新。因为触点实在太小了，拉了两坨锡把触点搞大，好在没有连锡。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64da366c22.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64da366c22.png" alt="2023-07-30T11:46:40.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64da366c22.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64da366c22.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64da366c22.png"
 loading="lazy"
 alt="2023-07-30T11:46:40.png"
->
+>&lt;/a>
 长按电源10S重启，直到SecureCRT信息跳动，疯狂的按Enter（其实只要在&lt;code>Hit any key to stop autoboot:0&lt;/code>之前按住就行了，不然会进入正常启动流程。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64dfb2e960.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64dfb2e960.png" alt="2023-07-30T11:48:09.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64dfb2e960.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64dfb2e960.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c64dfb2e960.png"
 loading="lazy"
 alt="2023-07-30T11:48:09.png"
->
+>&lt;/a>
 然后电脑安装这个&lt;a class="link" href="https://359303267.github.io/files/kindle-02/Zadig.zip" target="_blank" rel="noopener"
 >驱动&lt;/a>，驱动选择&lt;code>libsub-win32&lt;/code>即可。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c654fdd287a.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c654fdd287a.png" alt="驱动安装" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c654fdd287a.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c654fdd287a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c654fdd287a.png"
 loading="lazy"
 alt="驱动安装"
->
+>&lt;/a>
 驱动安装完成后回到SecureCRT,在&lt;code>uboot&amp;gt;&lt;/code>后输入&lt;code>run bootcmd_diags&lt;/code>回车，然后再次疯狂回车，避免程序跑完后系统正常启动。注意，&lt;em>此时要把USB数据线与电脑连接。&lt;/em>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c655b86b3a3.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c655b86b3a3.png" alt="进入Recovery模式" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c655b86b3a3.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c655b86b3a3.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c655b86b3a3.png"
 loading="lazy"
 alt="进入Recovery模式"
->
+>&lt;/a>
 如果成功了，会弹出一个Menu菜单，这个菜单会有倒计时，10秒没有反应就正常启动，因此要快点按住&lt;code>e&lt;/code>，此时电脑会弹出一个Kindle的分区，把&lt;code>update_pw3_factory_5.8.9.0.1.bin&lt;/code>这个固件放进去，复制完成后按住&lt;code>1&lt;/code>，系统会进入恢复模式并自动升级。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656bd55ca9.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656bd55ca9.png" alt="复制到kindle" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656bd55ca9.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656bd55ca9.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656bd55ca9.png"
 loading="lazy"
 alt="复制到kindle"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656d7ad5cd.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656d7ad5cd.png" alt="复制到Kindle2" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656d7ad5cd.png"
+>&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656d7ad5cd.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c656d7ad5cd.png"
 loading="lazy"
 alt="复制到Kindle2"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c657074ccc8.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c657074ccc8.png" alt="开始升级" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c657074ccc8.png"
+>&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c657074ccc8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c657074ccc8.png"
 loading="lazy"
 alt="开始升级"
->
+>&lt;/a>
 在Kindle上可以看到显示正在安装更新。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c6575d5d9ee.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c6575d5d9ee.png" alt="正在安装更新" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c6575d5d9ee.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c6575d5d9ee.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c6575d5d9ee.png"
 loading="lazy"
 alt="正在安装更新"
->
+>&lt;/a>
 这个时间是比较久的，而且线路松动的话设备很容易寄，因此焊接必须要做好，保证线路不能松动。
 等大约二十分钟后系统自动重启，可以看到系统版本已经降下来了。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c65790d27fa.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c65790d27fa.png" alt="降级成功" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c65790d27fa.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/30/64c65790d27fa.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/30/64c65790d27fa.png"
 loading="lazy"
 alt="降级成功"
->&lt;/p></description></item></channel></rss>
+>&lt;/a>&lt;/p></description></item></channel></rss>

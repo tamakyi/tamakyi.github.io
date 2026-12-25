@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>邮件提醒 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E9%82%AE%E4%BB%B6%E6%8F%90%E9%86%92.html</link><description>Recent content in 邮件提醒 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E9%82%AE%E4%BB%B6%E6%8F%90%E9%86%92/index.xml" rel="self" type="application/rss+xml"/><item><title>给SSH添加邮件登录提醒</title><link>https://blog.shiroko.one/record/ssh_login_mail.html</link><pubDate>Tue, 26 Dec 2023 22:09:04 +0800</pubDate><guid>https://blog.shiroko.one/record/ssh_login_mail.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 给SSH添加邮件登录提醒" />&lt;p>影响SSH登录安全性的因素不外乎：禁用密码登录、密钥强度、修改默认端口、仅指定IP登录，但是如果每次登录的时候能够及时的发一封邮件提醒，可以更好的管控服务器登录状态，也能更安心些。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>邮件提醒 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E9%82%AE%E4%BB%B6%E6%8F%90%E9%86%92.html</link><description>Recent content in 邮件提醒 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E9%82%AE%E4%BB%B6%E6%8F%90%E9%86%92/index.xml" rel="self" type="application/rss+xml"/><item><title>给SSH添加邮件登录提醒</title><link>https://blog.shiroko.one/record/ssh_login_mail.html</link><pubDate>Tue, 26 Dec 2023 22:09:04 +0800</pubDate><guid>https://blog.shiroko.one/record/ssh_login_mail.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 给SSH添加邮件登录提醒" />&lt;p>影响SSH登录安全性的因素不外乎：禁用密码登录、密钥强度、修改默认端口、仅指定IP登录，但是如果每次登录的时候能够及时的发一封邮件提醒，可以更好的管控服务器登录状态，也能更安心些。&lt;/p>
 &lt;p>需要用到&lt;code>msmtp&lt;/code>和&lt;code>mutt&lt;/code>两个软件。&lt;/p>
 &lt;h4 id="安装所需软件">安装所需软件：
 &lt;/h4>&lt;p>对于Centos：
@@ -66,15 +66,10 @@
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">--&amp;gt; QUIT
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&amp;lt;-- 221 Bye
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>得到类似以上的信息，可以判定配置配置无误了。如果收件箱并没有看到邮件，需要到寄件邮箱查询是否被当成垃圾邮件拒收了。当然这并不影响后续使用，因为这本身就是一封只有英文标题无任何内容的邮件，很容易被ban掉。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/12/26/658adb8d00c1a.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/12/26/658adb8d00c1a.png" alt="被拦截了" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/12/26/658adb8d00c1a.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/12/26/658adb8d00c1a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/12/26/658adb8d00c1a.png"
 loading="lazy"
 alt="被拦截了"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;p>最后，我们还需要修改&lt;code>/etc/Muttrc&lt;/code>，在最后面加上：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">set sendmail=&amp;#34;/usr/bin/msmtp&amp;#34;
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">set use_from=yes
@@ -126,15 +121,10 @@ alt="被拦截了"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>保存后执行：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">bash /etc/ssh/ssh_alarm.sh
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>执行完毕不会有任何回显，但是收件端&lt;code>收件地址@qq.com&lt;/code>应该会收到邮件：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/12/26/658addbc2a019.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/12/26/658addbc2a019.png" alt="成功收到邮件" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/12/26/658addbc2a019.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/12/26/658addbc2a019.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/12/26/658addbc2a019.png"
 loading="lazy"
 alt="成功收到邮件"
->
+>&lt;/a>
 最后需要配置一个sshrc文件，这个文件的作用是当连接ssh时自动执行文件内的脚本：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">nano /etc/ssh/sshrc
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>文件内容如下：&lt;/p>

@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nekobox on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/nekobox.html</link><description>Recent content in Nekobox on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/nekobox/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.shiroko.one/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nekobox on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/nekobox.html</link><description>Recent content in Nekobox on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/nekobox/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.shiroko.one/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
 &lt;p>经过这一轮的大规模调整，现在 &lt;strong>Windows 桌面版、Android 原生版和 iPhone / iPad（PWA）&lt;/strong> 都能用了。三端共用同一个服务端和账号：&lt;strong>Windows&lt;/strong> 常驻系统托盘，&lt;strong>Android&lt;/strong> 常驻通知栏，&lt;strong>iPhone / iPad&lt;/strong> 不用装安装包，用 Safari 把站点“添加到主屏幕”就能像 App 一样使用。&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="./images/01-overview.png">
-&lt;img src="./images/01-overview.png" alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://blog.shiroko.one/images/01-overview.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_e719717d9cc9936b.png"
+width="1600"
+height="900"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_d3a6053b0178a320.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_e719717d9cc9936b.png 1024w"
 loading="lazy"
 alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad"
->&lt;/p>
+class="gallery-image"
+data-flex-grow="177"
+data-flex-basis="426px"
+>&lt;/a>&lt;/p>
 &lt;h2 id="三端怎么选">三端怎么选
 &lt;/h2>&lt;table>
 &lt;thead>
@@ -81,16 +81,16 @@ alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad"
 &lt;p>双击运行即可。首次打开会显示原生登录窗口：「导入密钥文件」或「扫码登录」。&lt;/p>
 &lt;/li>
 &lt;/ul>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="./images/windows-workspace.png">
-&lt;img src="./images/windows-workspace.png" alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中在一个窗口" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://blog.shiroko.one/images/windows-workspace.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_d0f23ce49625762b.png"
+width="1760"
+height="940"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_373fc8510cab2b5d.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_d0f23ce49625762b.png 1024w"
 loading="lazy"
 alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中在一个窗口"
->&lt;/p>
+class="gallery-image"
+data-flex-grow="187"
+data-flex-basis="449px"
+>&lt;/a>&lt;/p>
 &lt;h3 id="android-手机版">Android 手机版
 &lt;/h3>&lt;ul>
 &lt;li>&lt;strong>系统要求&lt;/strong>：Android 8.0 及以上；原生界面，不需要更新系统 WebView 或 Chrome 内核。&lt;/li>
@@ -110,29 +110,29 @@ alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中�
 &lt;li>回到主屏幕，点新出现的图标，从全屏页面登录你的站点账号。&lt;/li>
 &lt;li>点页面上的通知铃铛「开启新提问桌面通知」，在系统弹窗里选择「允许」。&lt;/li>
 &lt;/ol>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="./images/03-ios-install.png">
-&lt;img src="./images/03-ios-install.png" alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → 允许通知" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://blog.shiroko.one/images/03-ios-install.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_d3bee73ae8996d19.png"
+width="1400"
+height="1000"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_969fdf7c1c00711.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_d3bee73ae8996d19.png 1024w"
 loading="lazy"
 alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → 允许通知"
->&lt;/p>
+class="gallery-image"
+data-flex-grow="140"
+data-flex-basis="336px"
+>&lt;/a>&lt;/p>
 &lt;blockquote>
 &lt;p>&lt;strong>iOS 要求&lt;/strong>：后台网页推送需要 &lt;strong>iOS 16.4 及以上&lt;/strong>，并且站点使用 HTTPS 且已启用网页推送。普通 Safari 标签页、微信/QQ 内置浏览器或未从主屏图标打开的页面，可能无法接收后台通知。&lt;/p>&lt;/blockquote>
 &lt;h2 id="第一次登录电脑和-android-用密钥--扫码iphone-用账号登录">第一次登录：电脑和 Android 用密钥 / 扫码，iPhone 用账号登录
-&lt;/h2>&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="./images/02-login-flow.png">
-&lt;img src="./images/02-login-flow.png" alt="首次使用流程：Windows、Android 与 iPhone/iPad" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://blog.shiroko.one/images/02-login-flow.png"
+&lt;/h2>&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_edab9e30b27be56b.png"
+width="1600"
+height="1080"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_812789ed1f1585a1.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_edab9e30b27be56b.png 1024w"
 loading="lazy"
 alt="首次使用流程：Windows、Android 与 iPhone/iPad"
->&lt;/p>
+class="gallery-image"
+data-flex-grow="148"
+data-flex-basis="355px"
+>&lt;/a>&lt;/p>
 &lt;h3 id="网页后台准备-tbkeywindows--android-用">网页后台准备 &lt;code>.tbkey&lt;/code>（Windows / Android 用）
 &lt;/h3>&lt;ol>
 &lt;li>用浏览器登录你的提问箱账号，进入「&lt;strong>设置 → 防护设置 → 客户端登录&lt;/strong>」。&lt;/li>
@@ -226,16 +226,16 @@ alt="首次使用流程：Windows、Android 与 iPhone/iPad"
 &lt;li>&lt;strong>取消&lt;/strong>：先保留当前编辑现场，稍后再决定。&lt;/li>
 &lt;/ul>
 &lt;p>这个保护覆盖主回答、追问回答、投票元信息与选项、资料、设置、主题和标签。网页/PWA 表单遇到冲突时会显示同样的选择页；如果提交里包含密码、验证码或图片文件，出于安全只会提供“加载最新”，需要重新填写/上传。&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="./images/04-sync-conflict.png">
-&lt;img src="./images/04-sync-conflict.png" alt="多端同步与编辑冲突提示：覆盖、加载最新或取消" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://blog.shiroko.one/images/04-sync-conflict.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_c2c3c25b91baf5ce.png"
+width="1600"
+height="1060"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_44ae1f50deba754f.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_c2c3c25b91baf5ce.png 1024w"
 loading="lazy"
 alt="多端同步与编辑冲突提示：覆盖、加载最新或取消"
->&lt;/p>
+class="gallery-image"
+data-flex-grow="150"
+data-flex-basis="362px"
+>&lt;/a>&lt;/p>
 &lt;h2 id="安全与隐私请务必看完">安全与隐私，请务必看完
 &lt;/h2>&lt;ul>
 &lt;li>&lt;strong>&lt;code>.tbkey&lt;/code> 等同于你的登录密码。&lt;/strong> 谁拿到它，谁就能进入你的后台。导入完成后请删除下载目录里的 &lt;code>.tbkey&lt;/code> 副本；不要发给别人，也不要放在共享盘里。&lt;/li>
@@ -880,69 +880,36 @@ Windows 的 JSON 备份不包含客户端设备密钥、登录密码或两步验
 &lt;/tr>
 &lt;/tbody>
 &lt;/table></description></item><item><title>搭了个基于NekoBox的提问箱！</title><link>https://blog.shiroko.one/record/tamabox.html</link><pubDate>Sat, 03 Jun 2023 14:36:00 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 搭了个基于NekoBox的提问箱！" />&lt;p>之前接触过NekoBox这个匿名提问箱，非常小巧，界面简洁不花哨，非常有好感。但是因为一些不方便说明的原因，作者把原站关闭了（&lt;strong>更正，作者已经重新开放原站了&lt;/strong>），实在可惜。好在他有把源码放到github（引路：https://github.com/NekoWheel/NekoBox)，虽然基本上相当于没有教程，而且使用过程中有好多报错。经过搭建之后半天摸索，现在功能基本上都正常了。
-在此基础上，我引入并魔改了几个js实现了页面二维码以及自定义前景色背景色等小功能，另一方面则是尽量把可以部署的资源都部署到OSS上以实现更快速的访问。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4051a4908d.jpg">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4051a4908d.jpg" alt="一些修改" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4051a4908d.jpg"
+在此基础上，我引入并魔改了几个js实现了页面二维码以及自定义前景色背景色等小功能，另一方面则是尽量把可以部署的资源都部署到OSS上以实现更快速的访问。&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4051a4908d.jpg" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4051a4908d.jpg"
 loading="lazy"
 alt="一些修改"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4063f2a0ce.jpg">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4063f2a0ce.jpg" alt="二维码自定义颜色" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4063f2a0ce.jpg"
+>&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4063f2a0ce.jpg" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4063f2a0ce.jpg"
 loading="lazy"
 alt="二维码自定义颜色"
->
+>&lt;/a>
 底部加上了没什么用但是就想加上去的信息统计，至少看到数字有变化能盼我感受到:啊啊，原来还有人在用啊。。。&lt;/p>
 &lt;p>狼的提问箱：&lt;a class="link" href="https://box.shiroko.one" target="_blank" rel="noopener"
 >狼的提问箱&lt;/a> 欢迎访问和体验！&lt;/p>
 &lt;p>界面很简洁，很干净。&lt;/p>
 &lt;p>正如作者所说的“一个究极简洁的匿名问答箱。没有多余的社交元素，只是一问一答。不提醒，不打扰。你不需要下载 App，不需要绑定社交账号，甚至连邮箱都不需要是真的。”
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/06/03/647aded8a9a91.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647aded8a9a91.png" alt="2023-06-03T06:33:59.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647aded8a9a91.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/06/03/647aded8a9a91.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647aded8a9a91.png"
 loading="lazy"
 alt="2023-06-03T06:33:59.png"
->
+>&lt;/a>
 提问也不需要注册，如果是需要收到提醒就填个接收邮箱就行了：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/06/03/647adef1ce54b.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647adef1ce54b.png" alt="2023-06-03T06:34:24.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647adef1ce54b.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/06/03/647adef1ce54b.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647adef1ce54b.png"
 loading="lazy"
 alt="2023-06-03T06:34:24.png"
->
-再最近一次更新中也实现了图片评论回答功能，一般提问箱的功能基本上能够实现了（用的R2作为图床，别问为什么）:
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4070845834.jpg">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4070845834.jpg" alt="图片问答" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4070845834.jpg"
+>&lt;/a>
+再最近一次更新中也实现了图片评论回答功能，一般提问箱的功能基本上能够实现了（用的R2作为图床，别问为什么）:&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4070845834.jpg" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/27/65b4070845834.jpg"
 loading="lazy"
 alt="图片问答"
->
+>&lt;/a>
 可以自定义提问箱的背景和个人头像，怕被骚扰？也可惜设置仅允许注册用户向我提问，也可以把所有关于你的信息导出，如果想销号也是直接停用：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/06/03/647adf02a5ac4.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647adf02a5ac4.png" alt="2023-06-03T06:34:41.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647adf02a5ac4.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/06/03/647adf02a5ac4.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/06/03/647adf02a5ac4.png"
 loading="lazy"
 alt="2023-06-03T06:34:41.png"
->
+>&lt;/a>
 如果你正好需要这样一个提问箱，不妨试试，有需要的话也可以自己搭建，最后，欢迎大家向我提问 ::acfun:1001::
 &lt;a class="link" href="https://box.shiroko.one/_/tamakyi" target="_blank" rel="noopener"
 >小狼的提问箱 - 狼的提问箱&lt;/a>&lt;/p></description></item></channel></rss>

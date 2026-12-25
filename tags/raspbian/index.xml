@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Raspbian on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/raspbian.html</link><description>Recent content in Raspbian on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/raspbian/index.xml" rel="self" type="application/rss+xml"/><item><title>记录在raspbian上折腾pikvm的失败过程</title><link>https://blog.shiroko.one/record/pikvm_with_raspbian.html</link><pubDate>Thu, 10 Aug 2023 18:02:00 +0800</pubDate><guid>https://blog.shiroko.one/record/pikvm_with_raspbian.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 记录在raspbian上折腾pikvm的失败过程" />&lt;p>###前言
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Raspbian on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/raspbian.html</link><description>Recent content in Raspbian on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/raspbian/index.xml" rel="self" type="application/rss+xml"/><item><title>记录在raspbian上折腾pikvm的失败过程</title><link>https://blog.shiroko.one/record/pikvm_with_raspbian.html</link><pubDate>Thu, 10 Aug 2023 18:02:00 +0800</pubDate><guid>https://blog.shiroko.one/record/pikvm_with_raspbian.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post 记录在raspbian上折腾pikvm的失败过程" />&lt;p>###前言
 很久之前买过一款kvm套件，基于树莓派4b的拓展版，能够通过USB和跳线起到控制设备开关机以及远程操作的作用，但是&lt;a class="link" href="https://pikvm.org/" target="_blank" rel="noopener"
 >pikvm官方&lt;/a>只发布了基于32位archlinuxarm的固件，在其官网的QA处有这么一段描述：&lt;/p>
 &lt;blockquote>
@@ -8,29 +8,17 @@ PiKVM was born as a pet project, and the founder likes Arch the most.
 However, we plan to provide an alternative OS image based on Raspbian in the future - now it is quite stable.&lt;/p>&lt;/blockquote>
 &lt;p>大概意思就是pikvm起步早，当时raspbian还没成型，且raspbian的库中不能满足pikvm的依赖。&lt;strong>但是官方正在计划做基于raspbian的固件&lt;/strong>，简而言之就是现在没有。
 但对我来说，arch系的系统确实难用（&lt;strong>我是debian的狗&lt;/strong>），另一方面我个人觉得，32位系统并不能发挥4B的全部实力。于是今天在逛pikvm的github的时候发现了这么一个issus：&lt;a class="link" href="https://github.com/pikvm/pikvm/issues/374" target="_blank" rel="noopener"
->Running pikvm on top of another OS&lt;/a>下有个评论：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a19558178.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a19558178.png" alt="github issus" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a19558178.png"
+>Running pikvm on top of another OS&lt;/a>下有个评论：&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a19558178.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a19558178.png"
 loading="lazy"
 alt="github issus"
->
+>&lt;/a>
 &lt;a class="link" href="https://kvmnerds.com/RPiKVM/How_to_Install_PiKVM_onRaspbian_32-bit_OS.pdf" target="_blank" rel="noopener"
 >第一个PDF&lt;/a>介绍了用树莓派官方镜像刷写工具写入32位的raspios并安装pikvm的过程，为什么一定要32位？我不明白。因此决定刷个64位的系统按他的步骤试试看。
 ###刷个RaspiOS
-系统方面我选择的是基于debian 11于20230503更新的当前最新系统。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a2b421570.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a2b421570.png" alt="raspbian system flash" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a2b421570.png"
+系统方面我选择的是基于debian 11于20230503更新的当前最新系统。 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a2b421570.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4a2b421570.png"
 loading="lazy"
 alt="raspbian system flash"
->
+>&lt;/a>
 安装操作流程依照上面的PDF进行，需要注意的是其中提到的&lt;code>enable &amp;amp;quot;Skip first-run wizard&amp;amp;quot;&lt;/code>选项当前已经不存在。
 ###尝试安装pikvm
 进入SSH，下载&lt;code>https://kvmnerds.com/RPiKVM/install-pikvm-raspbian.sh&lt;/code>这个文件并赋予执行权限，然后直接&lt;code>./install-pikvm-raspbian.sh&lt;/code>，开始一长串的wget（请注意:kvmnerds.com这个域名不能直连，需要自配梯子）&lt;/p>
@@ -570,16 +558,10 @@ alt="raspbian system flash"
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s1">If it doesn&amp;#39;&lt;/span>t work, &lt;span class="k">then&lt;/span> reboot one last time.
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">Please make sure kvmd services are running after reboot.
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">Raspbian pikvm installer script completed on Thu &lt;span class="m">10&lt;/span> Aug 17:18:18 CST &lt;span class="m">2023&lt;/span>
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>好像是受上面的配置影响，字面上理解是OTG这部分出问题了，但是不管了，先进&lt;code>https://tama&lt;/code>看看 ：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4ac937ca7b.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4ac937ca7b.png" alt="500报错" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4ac937ca7b.png"
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>好像是受上面的配置影响，字面上理解是OTG这部分出问题了，但是不管了，先进&lt;code>https://tama&lt;/code>看看 ： &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4ac937ca7b.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4ac937ca7b.png"
 loading="lazy"
 alt="500报错"
-> 直接报错了&amp;hellip;查日志看看：&lt;/p>
+>&lt;/a> 直接报错了&amp;hellip;查日志看看：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">root@tama:~/pikvm# journalctl -fu kvmd
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">-- Journal begins at Wed 2023-05-03 11:23:19 CST. --
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">Aug 10 17:25:26 tama systemd[1]: kvmd.service: Main process exited, code=exited, status=1/FAILURE
@@ -623,15 +605,10 @@ alt="500报错"
 &lt;code># 5.6 05/24/23 - added override entry to fix the Invalid value '' for key 'kvmd/server/unix': None argument error&lt;/code>
 (|||ﾟДﾟ)?server报错是没有，但是还有个streamer报错啊？
 我上discord翻了下，发现有人也报过这个错误：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4b8cc9513b.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4b8cc9513b.png" alt="discord" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4b8cc9513b.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4b8cc9513b.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/10/64d4b8cc9513b.png"
 loading="lazy"
 alt="discord"
->
+>&lt;/a>
 我试着把他这句加到我的配置文件的streamer下面：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl"> streamer:
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> unix: /run/kvmd/kvmd.sock

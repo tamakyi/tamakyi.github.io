@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>实用工具 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7.html</link><description>Recent content in 实用工具 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml"/><item><title>[软件推荐]Windows下grep命令的替代品</title><link>https://blog.shiroko.one/software/grep-on-windows.html</link><pubDate>Wed, 11 Sep 2024 21:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/grep-on-windows.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post [软件推荐]Windows下grep命令的替代品" />&lt;p>grep 命令全名 &lt;strong>global regular expression print&lt;/strong>（全局正则表达式打印），可以搜索一个或多个（输入）文件，以查找与「给定模式」相匹配的行，并将每个匹配行写入标准输出，这在Linux下是一个非常常用的命令。无论是筛选文件还是命令输出，基本上都是一个grep搞定。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>实用工具 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7.html</link><description>Recent content in 实用工具 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml"/><item><title>[软件推荐]Windows下grep命令的替代品</title><link>https://blog.shiroko.one/software/grep-on-windows.html</link><pubDate>Wed, 11 Sep 2024 21:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/grep-on-windows.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post [软件推荐]Windows下grep命令的替代品" />&lt;p>grep 命令全名 &lt;strong>global regular expression print&lt;/strong>（全局正则表达式打印），可以搜索一个或多个（输入）文件，以查找与「给定模式」相匹配的行，并将每个匹配行写入标准输出，这在Linux下是一个非常常用的命令。无论是筛选文件还是命令输出，基本上都是一个grep搞定。&lt;/p>
 &lt;p>但是Windows下就没有这么好用的东西（至少自带程序里面没有），只能通过装第三方软件实现，以下推荐几个我在使用的替代品：&lt;/p>
 &lt;h4 id="gnu-grep">GNU Grep
 &lt;/h4>&lt;h5 id="官网">官网
@@ -103,16 +103,10 @@
 &lt;p>这是一个GUI化的grep，能够实现使用文本、正则表达式、XPath等查询搜索文本文件、Word 和 Excel 文档、PDF 和存档。dnGrep 包括搜索和替换、整个文件预览、文件资源管理器中的右键单击搜索等等。&lt;/p>
 &lt;p>使用方法：到&lt;a class="link" href="https://github.com/dnGrep/dnGrep/releases/latest" target="_blank" rel="noopener"
 >Github项目页面&lt;/a>下载对应版本的安装包安装即可，项目自带中文，安装完成后可以到设置里面配置。使用方法也很简单，无非就是选择查找范围，选择搜索方式和搜索条件，搜索结果会高亮展现：&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png" alt="dngrep" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png"
 loading="lazy"
 alt="dngrep"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h5 id="优点-1">优点
 &lt;/h5>&lt;ol>
 &lt;li>图形化操作，更直观&lt;/li>
@@ -128,16 +122,10 @@ alt="dngrep"
 >Git - Downloads (git-scm.com)&lt;/a>&lt;/p>
 &lt;h5 id="使用方法-1">使用方法
 &lt;/h5>&lt;p>下载安装对应版本即可，也提供了便携版(PortableGit)，解压即用。安装之后右键菜单会多出一个&lt;code>git bash&lt;/code>，在指定目录下点开会进入一个bash终端，在这里就直接能执行grep了。&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png" alt="git-scm" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png"
 loading="lazy"
 alt="git-scm"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;p>除了grep外，附带的其他命令可以在&lt;code>usr/bin/&lt;/code>下看到。&lt;/p>
 &lt;h5 id="优点-2">优点
 &lt;/h5>&lt;p>最真实的linux终端体验&lt;/p>

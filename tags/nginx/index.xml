@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nginx on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/nginx.html</link><description>Recent content in Nginx on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/nginx/index.xml" rel="self" type="application/rss+xml"/><item><title>Archlinux下安装并配置lnmp环境</title><link>https://blog.shiroko.one/record/archlinux_lnmp.html</link><pubDate>Thu, 30 Nov 2023 11:07:00 +0800</pubDate><guid>https://blog.shiroko.one/record/archlinux_lnmp.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post Archlinux下安装并配置lnmp环境" />&lt;p>最近把编译用的主机换个发行版，最开始用的是debian，结果现在桌面环境进不去了（而且是一引导完成就所有输入、输入都没反应，但是ssh能登陆，很奇怪），懒得去查原因就选择换个环境。本来用的almalinux，无奈真的不喜欢gnome，自己装了kde之后ibus无论怎样都打不出中文，最后还是上了arch。
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nginx on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/nginx.html</link><description>Recent content in Nginx on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/nginx/index.xml" rel="self" type="application/rss+xml"/><item><title>Archlinux下安装并配置lnmp环境</title><link>https://blog.shiroko.one/record/archlinux_lnmp.html</link><pubDate>Thu, 30 Nov 2023 11:07:00 +0800</pubDate><guid>https://blog.shiroko.one/record/archlinux_lnmp.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post Archlinux下安装并配置lnmp环境" />&lt;p>最近把编译用的主机换个发行版，最开始用的是debian，结果现在桌面环境进不去了（而且是一引导完成就所有输入、输入都没反应，但是ssh能登陆，很奇怪），懒得去查原因就选择换个环境。本来用的almalinux，无奈真的不喜欢gnome，自己装了kde之后ibus无论怎样都打不出中文，最后还是上了arch。
 无论是宝塔还是lnmp.org都没有对arch系进行适配，网上也有很多一步步排错安装的教程，但是看着一步步的报错再去核查原因着实难受，最后还是选择自己装最基础的nginx+php+mysql。&lt;/p>
 &lt;h4 id="安装nginx">安装nginx
 &lt;/h4>&lt;p>archlinux软件包里面有nginx和nginx-mainline（当前最新是1.25.3)两个版本，nginx版本较老且两个版本之间有冲突，故安装nginx-mainline。&lt;/p>
@@ -15,15 +15,10 @@
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>然后重启nginx：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">systemctl retstart nginx
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>就不会报错了，访问也没问题。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f220cd216.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f220cd216.png" alt="Nginx页面" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f220cd216.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f220cd216.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f220cd216.png"
 loading="lazy"
 alt="Nginx页面"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h4 id="安装php">安装php
 &lt;/h4>&lt;p>执行&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">pacman -S php-fpm
@@ -55,15 +50,10 @@ alt="Nginx页面"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">cd /usr/share/nginx/html
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">wget https://raw.githubusercontent.com/582033/monitor/master/monitor.php
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>然后访问ip/monitor.php：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f6f37060a.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f6f37060a.png" alt="php访问测试" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f6f37060a.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f6f37060a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/30/6567f6f37060a.png"
 loading="lazy"
 alt="php访问测试"
->
+>&lt;/a>
 如果显示得出来说明nginx和php-fpm已经对接上了。&lt;/p>
 &lt;h4 id="安装mysql">安装mysql
 &lt;/h4>&lt;p>先启动php下mysql的相关拓展：

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Typecho客户端 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/typecho%E5%AE%A2%E6%88%B7%E7%AB%AF.html</link><description>Recent content in Typecho客户端 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/typecho%E5%AE%A2%E6%88%B7%E7%AB%AF/index.xml" rel="self" type="application/rss+xml"/><item><title>使用ruleproject搭建自己的typecho程序客户端</title><link>https://blog.shiroko.one/record/ruleproject.html</link><pubDate>Fri, 17 Nov 2023 23:12:00 +0800</pubDate><guid>https://blog.shiroko.one/record/ruleproject.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 使用ruleproject搭建自己的typecho程序客户端" />&lt;p>卧槽牛皮，这东西牛啊！通过这个教程已经成功弄出了安卓端apk并正常使用！
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Typecho客户端 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/typecho%E5%AE%A2%E6%88%B7%E7%AB%AF.html</link><description>Recent content in Typecho客户端 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/typecho%E5%AE%A2%E6%88%B7%E7%AB%AF/index.xml" rel="self" type="application/rss+xml"/><item><title>使用ruleproject搭建自己的typecho程序客户端</title><link>https://blog.shiroko.one/record/ruleproject.html</link><pubDate>Fri, 17 Nov 2023 23:12:00 +0800</pubDate><guid>https://blog.shiroko.one/record/ruleproject.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 使用ruleproject搭建自己的typecho程序客户端" />&lt;p>卧槽牛皮，这东西牛啊！通过这个教程已经成功弄出了安卓端apk并正常使用！
 本站安卓客户端：&lt;a class="link" href="https://share.shiroko.one/d/App/Android/latest_release.apk" target="_blank" rel="noopener"
 >https://share.shiroko.one/d/App/Android/latest_release.apk&lt;/a>
 &lt;/br>本站自签证iOS端：&lt;a class="link" href="https://share.shiroko.one/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig" target="_blank" rel="noopener"
@@ -6,25 +6,14 @@
 &lt;h3 id="介绍">介绍
 &lt;/h3>&lt;p>RuleApi，基于typecho正式版数据库，使用JAVA语言Springboot框架，整合redis缓存数据库，COS、OSS对象存储，是目前typecho程序功能最全，接口最完善，用户体验最好，且性能最佳的API程序。集成了用户模块（登陆，注册，邮箱验证，用户查询，用户修改），文章模块，评论模块，分类模块，和上传模块（三合一上传方式，OSS，COS，本地上传均可），在安装完成后，可以进一步扩展typecho网站的功能，并实现更强大的性能，更全面的应用范围。&lt;/p>
 &lt;h3 id="截图">截图
-&lt;/h3>&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65576a92ee3f8.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576a92ee3f8.png" alt="安卓端安装" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576a92ee3f8.png"
+&lt;/h3>&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65576a92ee3f8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576a92ee3f8.png"
 loading="lazy"
 alt="安卓端安装"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65576aa82e79e.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576aa82e79e.png" alt="内容" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576aa82e79e.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65576aa82e79e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576aa82e79e.png"
 loading="lazy"
 alt="内容"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h3 id="搭建教程">搭建教程
 &lt;/h3>&lt;p>以下均为安卓端app的配置，ios端个人能力有限不使用。&lt;/p>
 &lt;h4 id="api端">API端
@@ -125,68 +114,37 @@ alt="内容"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> proxy_set_header REMOTE-HOST $remote_addr;
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">}
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>注意修改端口。之后访问https://rule.tama.host可以进入可视化管理页面。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577208c1bb8.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577208c1bb8.png" alt="可视化界面" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577208c1bb8.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577208c1bb8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577208c1bb8.png"
 loading="lazy"
 alt="可视化界面"
->
+>&lt;/a>
 首次进去先点击安装及更新，每次更新之后都要点这个。此处需要填写&lt;code>webinfo.key&lt;/code>中配置的key。更新完成后关闭界面可以进入管理中心。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557722f7f421.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557722f7f421.png" alt="安装及更新" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557722f7f421.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557722f7f421.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557722f7f421.png"
 loading="lazy"
 alt="安装及更新"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h4 id="管理中心配置">管理中心配置
 &lt;/h4>&lt;p>这里的参数很多，我的修改只为了保证程序的运行，其他细项可以自行修改。
 &lt;code>安全设置&lt;/code>建议打开机器人限制模式。
 &lt;code>应用模块-应用管理&lt;/code>是重要的步骤，内容可以按自己的设置添加修改：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557734790de7.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557734790de7.png" alt="应用设置1" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557734790de7.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557734790de7.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557734790de7.png"
 loading="lazy"
 alt="应用设置1"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655773783661e.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773783661e.png" alt="应用设置2" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773783661e.png"
+>&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655773783661e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773783661e.png"
 loading="lazy"
 alt="应用设置2"
->
+>&lt;/a>
 之后会得到一个&lt;code>应用key&lt;/code>。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655773af8f48f.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773af8f48f.png" alt="应用key" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773af8f48f.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655773af8f48f.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773af8f48f.png"
 loading="lazy"
 alt="应用key"
->
+>&lt;/a>
 之后还需要到存储模块设置一个上传文件/视频的方式，可以选择OSS/COS/FTP/本地上传。如果使用本地上传，需要把本地&amp;amp;FTP图片访问地址修改为：&lt;code>https://rule.tama.host/images/&lt;/code>，rule.tama.host修改成你ruleapi的地址。（来自：&lt;a class="link" href="https://www.ijkxs.com/9955.html" target="_blank" rel="noopener"
 >https://www.ijkxs.com/9955.html&lt;/a>）
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577452b2529.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577452b2529.png" alt="本地访问图片" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577452b2529.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577452b2529.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577452b2529.png"
 loading="lazy"
 alt="本地访问图片"
->
+>&lt;/a>
 至此api端算是配置完成了。&lt;/p>
 &lt;h3 id="app端">APP端
 &lt;/h3>&lt;h4 id="注册和配置dcloud">注册和配置dcloud
@@ -199,15 +157,10 @@ alt="本地访问图片"
 Github:&lt;a class="link" href="https://github.com/buxia97/RuleApi" target="_blank" rel="noopener"
 >https://github.com/buxia97/RuleApp&lt;/a>
 假设下载的目录是C:\Files\RuleApp，打开HBulderX，并执行&lt;code>文件&amp;gt;导入&amp;gt;从本地目录导入&lt;/code>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557762f65a2d.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557762f65a2d.png" alt="导入项目" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557762f65a2d.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557762f65a2d.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557762f65a2d.png"
 loading="lazy"
 alt="导入项目"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h4 id="修改配置项目">修改配置项目
 &lt;/h4>&lt;p>首先是&lt;code>utils\api.js&lt;/code>，这里主要填写对接到ruleapi的数据，主要修改以下内容：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="k">var&lt;/span> &lt;span class="n">API_URL&lt;/span> &lt;span class="o">=&lt;/span> &lt;span class="s1">&amp;#39;&amp;lt;ruleapi网址&amp;gt;&amp;#39;&lt;/span>&lt;span class="p">;&lt;/span>
@@ -223,77 +176,42 @@ alt="导入项目"
 3.app模块配置中根据需要选择Oauth如果没有配置的话把勾取消掉。
 如果不选择Push的话，每次启动app都会有弹窗提示，建议配置，配置需要到&lt;a class="link" href="https://dev.dcloud.net.cn/pages/app/detail" target="_blank" rel="noopener"
 >https://dev.dcloud.net.cn/pages/app/detail&lt;/a>中&lt;code>我的应用&amp;gt; 应用名称&amp;gt;Android云端证书&lt;/code>中查看证书详情，并记录sha1 sha256和md5值。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655778cf37399.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655778cf37399.png" alt="证书指纹" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655778cf37399.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655778cf37399.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655778cf37399.png"
 loading="lazy"
 alt="证书指纹"
->
+>&lt;/a>
 然后到&lt;code>各平台信息&lt;/code>中填写对应值，包名也要一并填写。
 然后把数值填写到&lt;code>uniPush&amp;gt;1.0&amp;gt;应用信息&lt;/code>选择APPID，填写应用名称和包名、选择平台并选择Android应用签名。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557798cb22be.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557798cb22be.png" alt="应用信息配置" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557798cb22be.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557798cb22be.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557798cb22be.png"
 loading="lazy"
 alt="应用信息配置"
->
+>&lt;/a>
 保存成功后进入&lt;code>uniPush&amp;gt;1.0&amp;gt;消息推送&amp;gt;配置管理&amp;gt;应用配置&lt;/code>下，把Appid Appkey MasterSectrt值填写到ruleapi的&lt;code>通知模块&amp;gt;UniPush配置&lt;/code>中。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a0903248.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a0903248.png" alt="应用配置" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a0903248.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a0903248.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a0903248.png"
 loading="lazy"
 alt="应用配置"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a30b67f8.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a30b67f8.png" alt="UniPushRuleapi端" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a30b67f8.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a30b67f8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a30b67f8.png"
 loading="lazy"
 alt="UniPushRuleapi端"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h4 id="调试">调试
 &lt;/h4>&lt;p>到HBulderX的运行中选择运行到浏览器，等几分钟会跳转到浏览器并打开页面，可以查看是否有误。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577acb6c90f.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577acb6c90f.png" alt="调试" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577acb6c90f.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577acb6c90f.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577acb6c90f.png"
 loading="lazy"
 alt="调试"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h4 id="编译">编译
 &lt;/h4>&lt;p>执行HBulderX的的发行&amp;gt;原生App-云打包。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b174db42.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b174db42.png" alt="发行" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b174db42.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b174db42.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b174db42.png"
 loading="lazy"
 alt="发行"
->
+>&lt;/a>
 填写包名并选择使用云端证书，点击打包，会提示下载相关依赖，下载完成后会自动启动打包，如果没有配置错误一般三到五分钟后就能生成apk包。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b62916d8.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b62916d8.png" alt="打包" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b62916d8.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b62916d8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b62916d8.png"
 loading="lazy"
 alt="打包"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">[HBuilder] 23:02:08.640 项目 &amp;#39;RuleApp-master&amp;#39; 开始编译...
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">[HBuilder] 23:02:10.336 3.96
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">[HBuilder] 23:02:10.336 正在编译中...

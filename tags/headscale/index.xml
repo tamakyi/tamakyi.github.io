@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Headscale on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/headscale.html</link><description>Recent content in Headscale on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/headscale/index.xml" rel="self" type="application/rss+xml"/><item><title>在debian下安装headscale的记录</title><link>https://blog.shiroko.one/record/headscale.html</link><pubDate>Thu, 14 Sep 2023 00:36:00 +0800</pubDate><guid>https://blog.shiroko.one/record/headscale.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 在debian下安装headscale的记录" />&lt;h5 id="什么是headscale">什么是headscale
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Headscale on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/headscale.html</link><description>Recent content in Headscale on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/headscale/index.xml" rel="self" type="application/rss+xml"/><item><title>在debian下安装headscale的记录</title><link>https://blog.shiroko.one/record/headscale.html</link><pubDate>Thu, 14 Sep 2023 00:36:00 +0800</pubDate><guid>https://blog.shiroko.one/record/headscale.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 在debian下安装headscale的记录" />&lt;h5 id="什么是headscale">什么是headscale
 &lt;/h5>&lt;p>&lt;code>An open source, self-hosted implementation of the Tailscale control server&lt;/code>
 要说headscale肯定就要先说tailscale，这是一项VPN服务，可让您拥有的设备和应用程序在世界任何地方安全，轻松地访问。它支持使用开源 WireGuard 协议进行加密的点对点连接，这意味着只有专用网络上的设备才能相互通信。
 也就意味着，在任意设备上安装tailscale之后，即可组建一个VPN网络，非常方便的达到内网穿透以及达成一些不可告人的目的。&lt;/p>
@@ -107,16 +107,10 @@
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">To authenticate, visit:
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> http://SERVERIP:PORT1/register/nodekey:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e2bfd7452.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e2bfd7452.png" alt="hs-in" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e2bfd7452.png"
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e2bfd7452.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e2bfd7452.png"
 loading="lazy"
 alt="hs-in"
->
+>&lt;/a>
 把其中的&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">headscale nodes register --user USERNAME --key nodekey:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>复制到服务器终端中，并修改&lt;code>USERNAME&lt;/code>为命名空间，比如上面我们设置的是&lt;code>default&lt;/code>。
@@ -147,63 +141,33 @@ alt="hs-in"
 >https://github.com/juanfont/headscale&lt;/a>。
 官方tailscale在1.30.0之后的版本基本都实现了自定义url。
 以安卓为例，打开应用程序后，必须反复打开和关闭右侧顶部栏上的烤肉串菜单图标（三个点），直到菜单中出现“更改服务器”选项。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8393b827.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8393b827.png" alt="狂点三个点" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8393b827.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8393b827.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8393b827.png"
 loading="lazy"
 alt="狂点三个点"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e854095bb.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e854095bb.png" alt="出现Change server" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e854095bb.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e854095bb.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e854095bb.png"
 loading="lazy"
 alt="出现Change server"
->
+>&lt;/a>
 可以在此处输入&lt;code>http://SERVERIP:PORT1&lt;/code>。保存返回上一步，然后选择&lt;code>Sign in with other&lt;/code>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8897db77.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8897db77.png" alt="Sign in with other" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8897db77.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8897db77.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8897db77.png"
 loading="lazy"
 alt="Sign in with other"
->
+>&lt;/a>
 然后就一如既往的404了，使用浏览器打开这个网页，添加端口到IP后面再访问。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8cc39e42.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8cc39e42.png" alt="404了" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8cc39e42.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8cc39e42.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8cc39e42.png"
 loading="lazy"
 alt="404了"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8f3822db.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8f3822db.png" alt="不404了" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8f3822db.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8f3822db.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e8f3822db.png"
 loading="lazy"
 alt="不404了"
->
+>&lt;/a>
 然后按照上面把那窜命令修改后复制到服务端执行，显示成功后安卓端杀掉tailscale进程，再重新进去之后就可以正常使用了。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e959e894c.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e959e894c.png" alt="正常使用了" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e959e894c.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e959e894c.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/09/14/6501e959e894c.png"
 loading="lazy"
 alt="正常使用了"
->
+>&lt;/a>
 ######4.打通局域网
 需求:假设本地里面有一台设备,headscale ip为&lt;code>10.64.0.5&lt;/code>，内网ip为&lt;code>192.168.50.79&lt;/code>，但是我不想内网每台设备都接入headscale，希望通过&lt;code>10.64.0.5&lt;/code>来打通局域网。
 客户端（10.64.0.5）配置:

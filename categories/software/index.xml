@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/software.html</link><description>Recent content in Software on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/software/index.xml" rel="self" type="application/rss+xml"/><item><title>[软件推荐]Windows下grep命令的替代品</title><link>https://blog.shiroko.one/software/grep-on-windows.html</link><pubDate>Wed, 11 Sep 2024 21:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/grep-on-windows.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post [软件推荐]Windows下grep命令的替代品" />&lt;p>grep 命令全名 &lt;strong>global regular expression print&lt;/strong>（全局正则表达式打印），可以搜索一个或多个（输入）文件，以查找与「给定模式」相匹配的行，并将每个匹配行写入标准输出，这在Linux下是一个非常常用的命令。无论是筛选文件还是命令输出，基本上都是一个grep搞定。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/software.html</link><description>Recent content in Software on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/software/index.xml" rel="self" type="application/rss+xml"/><item><title>[软件推荐]Windows下grep命令的替代品</title><link>https://blog.shiroko.one/software/grep-on-windows.html</link><pubDate>Wed, 11 Sep 2024 21:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/grep-on-windows.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post [软件推荐]Windows下grep命令的替代品" />&lt;p>grep 命令全名 &lt;strong>global regular expression print&lt;/strong>（全局正则表达式打印），可以搜索一个或多个（输入）文件，以查找与「给定模式」相匹配的行，并将每个匹配行写入标准输出，这在Linux下是一个非常常用的命令。无论是筛选文件还是命令输出，基本上都是一个grep搞定。&lt;/p>
 &lt;p>但是Windows下就没有这么好用的东西（至少自带程序里面没有），只能通过装第三方软件实现，以下推荐几个我在使用的替代品：&lt;/p>
 &lt;h4 id="gnu-grep">GNU Grep
 &lt;/h4>&lt;h5 id="官网">官网
@@ -103,16 +103,10 @@
 &lt;p>这是一个GUI化的grep，能够实现使用文本、正则表达式、XPath等查询搜索文本文件、Word 和 Excel 文档、PDF 和存档。dnGrep 包括搜索和替换、整个文件预览、文件资源管理器中的右键单击搜索等等。&lt;/p>
 &lt;p>使用方法：到&lt;a class="link" href="https://github.com/dnGrep/dnGrep/releases/latest" target="_blank" rel="noopener"
 >Github项目页面&lt;/a>下载对应版本的安装包安装即可，项目自带中文，安装完成后可以到设置里面配置。使用方法也很简单，无非就是选择查找范围，选择搜索方式和搜索条件，搜索结果会高亮展现：&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png" alt="dngrep" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a05b4dd4f.png"
 loading="lazy"
 alt="dngrep"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;h5 id="优点-1">优点
 &lt;/h5>&lt;ol>
 &lt;li>图形化操作，更直观&lt;/li>
@@ -128,16 +122,10 @@ alt="dngrep"
 >Git - Downloads (git-scm.com)&lt;/a>&lt;/p>
 &lt;h5 id="使用方法-1">使用方法
 &lt;/h5>&lt;p>下载安装对应版本即可，也提供了便携版(PortableGit)，解压即用。安装之后右键菜单会多出一个&lt;code>git bash&lt;/code>，在指定目录下点开会进入一个bash终端，在这里就直接能执行grep了。&lt;/p>
-&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png" alt="git-scm" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/09/11/66e1a0404ca95.png"
 loading="lazy"
 alt="git-scm"
->&lt;/p>
+>&lt;/a>&lt;/p>
 &lt;p>除了grep外，附带的其他命令可以在&lt;code>usr/bin/&lt;/code>下看到。&lt;/p>
 &lt;h5 id="优点-2">优点
 &lt;/h5>&lt;p>最真实的linux终端体验&lt;/p>
@@ -153,108 +141,54 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC版）
 &lt;/code>&lt;/pre>
 &lt;p>软件是好软件，有能力的话还是支持正版吧。
 打开之后点开菜单的&lt;code>Profile&lt;/code>下的&lt;code>Proxy Servers&lt;/code>进行代理服务器的配置：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44c2c4a43.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44c2c4a43.png" alt="菜单" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44c2c4a43.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44c2c4a43.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44c2c4a43.png"
 loading="lazy"
 alt="菜单"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44cfc52dc.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44cfc52dc.png" alt="代理服务器设置" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44cfc52dc.png"
+>&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44cfc52dc.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44cfc52dc.png"
 loading="lazy"
 alt="代理服务器设置"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44e78cf82.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44e78cf82.png" alt="代理服务器详细设置" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44e78cf82.png"
+>&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44e78cf82.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a44e78cf82.png"
 loading="lazy"
 alt="代理服务器详细设置"
->
+>&lt;/a>
 输入好地址 IP 协议 认证等参数即可。
 也可以先点击这个Proxy Checker检查代理服务器联通是否正常。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a455faaf9e.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a455faaf9e.png" alt="Proxy Checker" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a455faaf9e.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a455faaf9e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a455faaf9e.png"
 loading="lazy"
 alt="Proxy Checker"
->
+>&lt;/a>
 测试无误后，我们进入这个&lt;code>Proxification Rules&lt;/code>配置代理规则：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45aa5a338.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45aa5a338.png" alt="Proxification Rules" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45aa5a338.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45aa5a338.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45aa5a338.png"
 loading="lazy"
 alt="Proxification Rules"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45ee3562e.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45ee3562e.png" alt="规则设置" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45ee3562e.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45ee3562e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a45ee3562e.png"
 loading="lazy"
 alt="规则设置"
->
+>&lt;/a>
 点击&lt;code>Add&lt;/code>之后会跳出配置界面，&lt;code>Applications&lt;/code>即要代理的软件，支持&lt;code>xx.exe&lt;/code> &lt;code>C:\*.exe&lt;/code> &lt;code>xx*.exe&lt;/code> &lt;code>*.exe&lt;/code>等方式，即对应着单个exe、某目录下的所有exe、名字带xx的exe及所有exe等多种匹配方式。&lt;code>Target hosts&lt;/code>和&lt;code>Target ports&lt;/code>即代理的目标IP和端口。如果前面配置好了&lt;code>Proxy Servers&lt;/code>直接在下面的&lt;code>Action&lt;/code>选择即可。
 此时&lt;code>Proxification Rules&lt;/code>配置框会新增一个配置项，注意要把Default的Action改成Direct，不然他会默认选择使用代理服务器全局访问。
 保存好之后现在直接打开应用可以看到指定软件已经走代理了。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a484fadeb2.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a484fadeb2.png" alt="代理成功" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a484fadeb2.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/07/07/668a484fadeb2.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/07/07/668a484fadeb2.png"
 loading="lazy"
 alt="代理成功"
->&lt;/p></description></item><item><title>[好软推荐]不是很正经的手游加速器：和家亲</title><link>https://blog.shiroko.one/software/hejiaqin.html</link><pubDate>Sun, 28 Apr 2024 15:26:57 +0800</pubDate><guid>https://blog.shiroko.one/software/hejiaqin.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [好软推荐]不是很正经的手游加速器：和家亲" />&lt;h3 id="前言">前言
+>&lt;/a>&lt;/p></description></item><item><title>[好软推荐]不是很正经的手游加速器：和家亲</title><link>https://blog.shiroko.one/software/hejiaqin.html</link><pubDate>Sun, 28 Apr 2024 15:26:57 +0800</pubDate><guid>https://blog.shiroko.one/software/hejiaqin.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [好软推荐]不是很正经的手游加速器：和家亲" />&lt;h3 id="前言">前言
 &lt;/h3>&lt;p>发现这个软件的契机也是意外，之前装移动宽带的时候送了个摄像头，型号是中国移动V8A，这玩意必须要用和家亲这个APP绑定，摄像头素质是不错，夜拍清晰，声音洪亮，还有免费的7天事件上传，但是这玩意有一个大问题就是运维人员默认绑定到我所在的小区并共享，我就说吗惹法克？这玩意我扔家里用的难道在家里穿个裤衩子也要被全小区直播？好在关掉很容易，设置里点一下就关掉了，仔细一想很多人都是送了之后直接装上没管，甚至是都不知道这个APP的存在，有点细思极恐&amp;hellip;&lt;/p>
 &lt;p>这APP应该是想打造成和米家那类一样的智能家庭中枢，但是背靠移动，国企作风，无论是审美还是功能都给你塞得满满的，着实臃肿&amp;hellip;
 但也就是这样的APP，我发现了它一个奇特的地方：它支持免费给手机游戏加速。&lt;/p>
 &lt;h3 id="使用方法">使用方法
-&lt;/h3>&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9cba3d41.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9cba3d41.png" alt="路径" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9cba3d41.png"
+&lt;/h3>&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9cba3d41.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9cba3d41.png"
 loading="lazy"
 alt="路径"
->
+>&lt;/a>
 这个功能位于服务&amp;ndash;宽带服务&amp;ndash;家宽优选这个位置下的电竞宽带，点进去之后会进入一个手机游戏加速的页面，建议这个地方右上角三个点添加快捷方式到桌面，省得每次都要点进去这么深的地方。点击“添加游戏”，然后切换到外服，这里有一个搜索，常见的手游这里都能找得到（就连nikke这种奇怪的游戏都能加速），添加之后回到主界面点开始加速就可以了。测试了下使用还是挺稳定的，但是下载速度不到1MB，如果要把这个当做下载加速需要慎重考虑。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9e0623e1.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9e0623e1.png" alt="界面" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9e0623e1.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9e0623e1.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9e0623e1.png"
 loading="lazy"
 alt="界面"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9eb6025d.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9eb6025d.png" alt="添加游戏" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9eb6025d.png"
+>&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9eb6025d.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/04/28/662df9eb6025d.png"
 loading="lazy"
 alt="添加游戏"
->
+>&lt;/a>
 有时候点击开始加速时会提示你需要开通VIP获得更好体验，其实这个时候只要把窗口关掉再点击加速就能进去了，有点呃呃&amp;hellip;
 总的来说，这种奇奇怪怪的加速器肯定比不上UU之类的付费加速器，但聊胜于无，我用快两年期间只有其中一个月可能是业务维护的原因临时下线了这个服务。&lt;/p>
 &lt;h3 id="qa">QA
@@ -274,25 +208,15 @@ A：看样子只有手机端加速是免费的，PC有办法绑定但是需要�
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="k">const&lt;/span> &lt;span class="n">dinnerNames&lt;/span> &lt;span class="o">=&lt;/span> &lt;span class="p">[&lt;/span>&lt;span class="s2">&amp;#34;xxx&amp;#34;&lt;/span>&lt;span class="p">];&lt;/span>
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>效果图：
 使用前：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0b99ac2876.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0b99ac2876.png" alt="使用前" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0b99ac2876.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0b99ac2876.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0b99ac2876.png"
 loading="lazy"
 alt="使用前"
->
+>&lt;/a>
 使用后：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png" alt="使用后" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png"
 loading="lazy"
 alt="使用后"
->&lt;/p></description></item><item><title>[软件推荐]搭建简易代理服务器</title><link>https://blog.shiroko.one/software/3proxy.html</link><pubDate>Mon, 27 Nov 2023 11:10:00 +0800</pubDate><guid>https://blog.shiroko.one/software/3proxy.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [软件推荐]搭建简易代理服务器" />&lt;p>我在远端有一台服务器，因为某些原因需要用这台服务器作为流量出口，当然可以通过搭建某些软件配置成V*N访问，但是那不是我想要的（因为远端的服务器配置太低了）。除了传统的ss类软件，我找到了3proxy这个小东西。&lt;/p>
+>&lt;/a>&lt;/p></description></item><item><title>[软件推荐]搭建简易代理服务器</title><link>https://blog.shiroko.one/software/3proxy.html</link><pubDate>Mon, 27 Nov 2023 11:10:00 +0800</pubDate><guid>https://blog.shiroko.one/software/3proxy.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post [软件推荐]搭建简易代理服务器" />&lt;p>我在远端有一台服务器，因为某些原因需要用这台服务器作为流量出口，当然可以通过搭建某些软件配置成V*N访问，但是那不是我想要的（因为远端的服务器配置太低了）。除了传统的ss类软件，我找到了3proxy这个小东西。&lt;/p>
 &lt;p>软件是支持Windows和linux的，我在本地搭建了个debian虚拟机，根据我的配置安装软件：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-shell" data-lang="shell">&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># wget https://github.com/3proxy/3proxy/releases/download/0.9.4/3proxy-0.9.4.x86_64.deb&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="c1"># dpkg -i 3proxy-0.9.4.x86_64.deb &lt;/span>
@@ -401,97 +325,51 @@ alt="使用后"
 5.显卡驱动分为LLVMpipe(Software) Turnip+Zink和VirGL三种，按网上的说法Vrigl版兼容性更好，Turnip+Zink版速度快（但是turnip只支持部分高通gpu6的手机），LLVMpipe使用软件编解码，貌似占用资源更高，新手机建议用Vrigl减少兼容性问题。
 6.Box版本保留默认即可。
 7.处理器核心开关根据自己的手机选择，麒麟9000s默认只开CPU4-7，我保留这个配置使用无异常。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/65505f763eeec.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/65505f763eeec.png" alt="创建新容器" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/65505f763eeec.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/65505f763eeec.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/65505f763eeec.png"
 loading="lazy"
 alt="创建新容器"
->
+>&lt;/a>
 8.WINE注册表项和DX组件基本上只需要保留默认。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/6550648240862.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/6550648240862.png" alt="WINE注册表项" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/6550648240862.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/6550648240862.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/6550648240862.png"
 loading="lazy"
 alt="WINE注册表项"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655064bc36369.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655064bc36369.png" alt="DX组件" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655064bc36369.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655064bc36369.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655064bc36369.png"
 loading="lazy"
 alt="DX组件"
->
+>&lt;/a>
 9.环境变量这里如果游戏乱码可以设置LC_all这一项，也可以在容器内设置，其他保留默认即可。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655064dc4f24e.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655064dc4f24e.png" alt="环境变量" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655064dc4f24e.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655064dc4f24e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655064dc4f24e.png"
 loading="lazy"
 alt="环境变量"
->
+>&lt;/a>
 10.盘符默认把存储器下的Download文件夹（即下载默认目录）设置成D:，建议新建个文件夹来专门放置游戏并配置盘符。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655065379f824.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655065379f824.png" alt="驱动器（盘符）" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655065379f824.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655065379f824.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655065379f824.png"
 loading="lazy"
 alt="驱动器（盘符）"
->
+>&lt;/a>
 11.高级设置也只需要保持默认即可。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655065916c6c0.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655065916c6c0.png" alt="高级" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655065916c6c0.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655065916c6c0.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655065916c6c0.png"
 loading="lazy"
 alt="高级"
->
+>&lt;/a>
 配置完成后点击右下角的✔，返回到主界面找到刚刚生成的容器，选择右边的三个点点击运行容器就跑起来了。&lt;/p>
 &lt;h3 id="注意事项">注意事项
 &lt;/h3>&lt;ul>
 &lt;li>建议配置完成后安装&lt;a class="link" href="https://share.shiroko.one/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator/setup.exe" target="_blank" rel="noopener"
 >常见运行库包&lt;/a>以及&lt;a class="link" href="https://share.shiroko.one/d/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator/Chs%20Fonts%28zh_CN%29.exe" target="_blank" rel="noopener"
 >中文字体补丁&lt;/a>，安装运行库需要10分钟左右时间，安装中文字体补丁时可能会提示需要安装Wine Geckc，按要求点击安装即可，如果WiFi下载慢建议用流量下载。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655066d472356.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655066d472356.png" alt="运行库和字体补丁安装" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655066d472356.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655066d472356.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655066d472356.png"
 loading="lazy"
 alt="运行库和字体补丁安装"
->&lt;/li>
+>&lt;/a>&lt;/li>
 &lt;/ul>
 &lt;h3 id="使用截图">使用截图
-&lt;/h3>&lt;p>
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655067b1d3705.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655067b1d3705.png" alt="截图1" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655067b1d3705.png"
+&lt;/h3>&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655067b1d3705.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655067b1d3705.png"
 loading="lazy"
 alt="截图1"
->
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655067bee434d.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655067bee434d.png" alt="截图2" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655067bee434d.png"
+>&lt;/a>
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655067bee434d.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/12/655067bee434d.png"
 loading="lazy"
 alt="截图2"
->&lt;/p></description></item></channel></rss>
+>&lt;/a>&lt;/p></description></item></channel></rss>

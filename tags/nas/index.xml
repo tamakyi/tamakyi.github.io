@@ -1,25 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nas on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/nas.html</link><description>Recent content in Nas on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/nas/index.xml" rel="self" type="application/rss+xml"/><item><title>PVE安装后续优化</title><link>https://blog.shiroko.one/record/pve_install.html</link><pubDate>Sun, 12 Mar 2023 01:43:00 +0800</pubDate><guid>https://blog.shiroko.one/record/pve_install.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post PVE安装后续优化" />&lt;p>安装PVE并不复杂，相关操作网上一抓一大把此处不再赘述。
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nas on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/nas.html</link><description>Recent content in Nas on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 11:14:15 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/nas/index.xml" rel="self" type="application/rss+xml"/><item><title>PVE安装后续优化</title><link>https://blog.shiroko.one/record/pve_install.html</link><pubDate>Sun, 12 Mar 2023 01:43:00 +0800</pubDate><guid>https://blog.shiroko.one/record/pve_install.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post PVE安装后续优化" />&lt;p>安装PVE并不复杂，相关操作网上一抓一大把此处不再赘述。
 此处主要记录一些安装后碰上的问题以及对应的解决方案。
 #####&lt;center>开启硬件直通&lt;/center>#####
-1.首先确保CPU带有虚拟化能力。对于AMD平台，在&lt;code>BIOS的高级&amp;gt;CPU设置&lt;/code>查看是否有能开启&lt;code>SVM Mode&lt;/code>。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cb997ec1de.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cb997ec1de.png" alt="2023-03-11T17:25:44.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cb997ec1de.png"
+1.首先确保CPU带有虚拟化能力。对于AMD平台，在&lt;code>BIOS的高级&amp;gt;CPU设置&lt;/code>查看是否有能开启&lt;code>SVM Mode&lt;/code>。&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cb997ec1de.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cb997ec1de.png"
 loading="lazy"
 alt="2023-03-11T17:25:44.png"
->确认能打开后，到&lt;code>高级&amp;gt;AMD CBS&amp;gt;NBIO Common Options&amp;gt;NB Configuration&lt;/code>下把&lt;code>IOMMU&lt;/code>打开。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cba128c724.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cba128c724.png" alt="2023-03-11T17:27:47.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cba128c724.png"
+>&lt;/a>确认能打开后，到&lt;code>高级&amp;gt;AMD CBS&amp;gt;NBIO Common Options&amp;gt;NB Configuration&lt;/code>下把&lt;code>IOMMU&lt;/code>打开。&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cba128c724.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cba128c724.png"
 loading="lazy"
 alt="2023-03-11T17:27:47.png"
->
+>&lt;/a>
 2.进入系统控制台，修改grub启动时添加硬件直通功能。
 打开&lt;code>/etc/default/grub&lt;/code>
 将&lt;/p>
@@ -56,25 +44,15 @@ alt="2023-03-11T17:27:47.png"
 修改文件：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="o">/&lt;/span>&lt;span class="n">usr&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">share&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">javascript&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">proxmox&lt;/span>&lt;span class="o">-&lt;/span>&lt;span class="n">widget&lt;/span>&lt;span class="o">-&lt;/span>&lt;span class="n">toolkit&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">proxmoxlib&lt;/span>&lt;span class="o">.&lt;/span>&lt;span class="n">js&lt;/span>
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>搜索 &lt;code>data.status.toLowerCase&lt;/code>，并将框中内容删除：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbd6c8417c.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbd6c8417c.png" alt="2023-03-11T17:42:05.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbd6c8417c.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbd6c8417c.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbd6c8417c.png"
 loading="lazy"
 alt="2023-03-11T17:42:05.png"
->
+>&lt;/a>
 再次搜索 &lt;code>data.status.toLowerCase&lt;/code>，并将框中内容删除：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbda27355a.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbda27355a.png" alt="2023-03-11T17:42:59.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbda27355a.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbda27355a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640cbda27355a.png"
 loading="lazy"
 alt="2023-03-11T17:42:59.png"
->
+>&lt;/a>
 之后重启平台。
 #####&lt;center>无法使用mkfs格式化硬盘&lt;/center>#####
 如果提示：
@@ -96,96 +74,49 @@ alt="2023-03-11T17:42:59.png"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="n">cp&lt;/span> &lt;span class="o">/&lt;/span>&lt;span class="n">usr&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">share&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">perl5&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">PVE&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">APLInfo&lt;/span>&lt;span class="o">.&lt;/span>&lt;span class="n">pm&lt;/span> &lt;span class="o">/&lt;/span>&lt;span class="n">usr&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">share&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">perl5&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">PVE&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">APLInfo&lt;/span>&lt;span class="o">.&lt;/span>&lt;span class="n">pm_back&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="n">sed&lt;/span> &lt;span class="o">-&lt;/span>&lt;span class="n">i&lt;/span> &lt;span class="s1">&amp;#39;s|http://download.proxmox.com|https://mirrors.tuna.tsinghua.edu.cn/proxmox|g&amp;#39;&lt;/span> &lt;span class="o">/&lt;/span>&lt;span class="n">usr&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">share&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">perl5&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">PVE&lt;/span>&lt;span class="o">/&lt;/span>&lt;span class="n">APLInfo&lt;/span>&lt;span class="o">.&lt;/span>&lt;span class="n">pm&lt;/span>
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>更换完成后重启pve。
-2、接下来进入PVE网页端，按如下操作安装debian软件包。（选择的目录应有CT镜像功能）
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d92828b077.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d92828b077.png" alt="2023-03-12T08:51:14.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d92828b077.png"
+2、接下来进入PVE网页端，按如下操作安装debian软件包。（选择的目录应有CT镜像功能）&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d92828b077.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d92828b077.png"
 loading="lazy"
 alt="2023-03-12T08:51:14.png"
->之后等待窗口提示&lt;code>TASK OK&lt;/code>。
-3、点击右上角的&lt;code>创建CT&lt;/code>，配置常规选项：特别要记住&lt;code>CT ID&lt;/code>，并把&lt;code>无特权的容器&lt;/code>的勾取消掉。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93a5acf5c.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93a5acf5c.png" alt="2023-03-12T08:56:05.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93a5acf5c.png"
+>&lt;/a>之后等待窗口提示&lt;code>TASK OK&lt;/code>。
+3、点击右上角的&lt;code>创建CT&lt;/code>，配置常规选项：特别要记住&lt;code>CT ID&lt;/code>，并把&lt;code>无特权的容器&lt;/code>的勾取消掉。&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93a5acf5c.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93a5acf5c.png"
 loading="lazy"
 alt="2023-03-12T08:56:05.png"
->
+>&lt;/a>
 模板刚才下载的目录位置以及模板。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93cd17138.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93cd17138.png" alt="2023-03-12T08:56:45.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93cd17138.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93cd17138.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93cd17138.png"
 loading="lazy"
 alt="2023-03-12T08:56:45.png"
->
+>&lt;/a>
 磁盘空间根据实际情况给，建议20G以上。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93f8bccc7.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93f8bccc7.png" alt="2023-03-12T08:57:28.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93f8bccc7.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93f8bccc7.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d93f8bccc7.png"
 loading="lazy"
 alt="2023-03-12T08:57:28.png"
->
+>&lt;/a>
 核心数分配根据机器的实际情况配置。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9413db27b.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9413db27b.png" alt="2023-03-12T08:57:56.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9413db27b.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9413db27b.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9413db27b.png"
 loading="lazy"
 alt="2023-03-12T08:57:56.png"
->
+>&lt;/a>
 内存设置考虑到后期我需要运行的Docker内容较多，我设置为1024，如果配置较低或者使用负载较小可以设置512，Swap同理。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9459ae6d2.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9459ae6d2.png" alt="2023-03-12T08:59:05.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9459ae6d2.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9459ae6d2.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d9459ae6d2.png"
 loading="lazy"
 alt="2023-03-12T08:59:05.png"
->
+>&lt;/a>
 网络选项根据自己内网路由情况进行编辑，不建议使用DHCP，因为我经常找不到IP。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94b3dfa2c.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94b3dfa2c.png" alt="2023-03-12T09:00:35.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94b3dfa2c.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94b3dfa2c.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94b3dfa2c.png"
 loading="lazy"
 alt="2023-03-12T09:00:35.png"
->
+>&lt;/a>
 DNS设置使用默认即可。然后确认信息无误点击完成，等待&lt;code>TASK OK&lt;/code>。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94e514dbc.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94e514dbc.png" alt="2023-03-12T09:01:25.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94e514dbc.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94e514dbc.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d94e514dbc.png"
 loading="lazy"
 alt="2023-03-12T09:01:25.png"
->
+>&lt;/a>
 然后进入Docker的容器选项设置，把功能中以下内容勾选。
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d953d9bdd1.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d953d9bdd1.png" alt="2023-03-12T09:02:53.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d953d9bdd1.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d953d9bdd1.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d953d9bdd1.png"
 loading="lazy"
 alt="2023-03-12T09:02:53.png"
->
+>&lt;/a>
 接下来进入终端，修改配置文件，如我的lxc容器id是&lt;code>100&lt;/code>，则修改
 &lt;code>/etc/pve/lxc/100.conf&lt;/code>
 在文件末尾添加以下内容：&lt;/p>
@@ -197,15 +128,10 @@ alt="2023-03-12T09:02:53.png"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">lxc.cgroup2.devices.allow: c 10:200 rwm
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">lxc.mount.entry: /dev/net/tun dev/net/tun none bind,create=file
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>修改后整个文件应该看起来像：
-&lt;div class="post-img-view">
-&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d960b5a827.png">
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d960b5a827.png" alt="2023-03-12T09:06:19.png" />
-&lt;/a>
-&lt;/div>
-&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d960b5a827.png"
+&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/03/12/640d960b5a827.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/03/12/640d960b5a827.png"
 loading="lazy"
 alt="2023-03-12T09:06:19.png"
->
+>&lt;/a>
 接下来点击Docker界面的启动，等待启动完成。
 4、进入Docker的控制台，修改软件源：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">修改 /etc/apt/sources.list替换成以下内容：
