@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Reproduced on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/reproduced.html</link><description>Recent content in Reproduced on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:27:01 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/reproduced/index.xml" rel="self" type="application/rss+xml"/><item><title>业余无线电（HAM）A类操作证考试教程(转载记录用）</title><link>https://blog.shiroko.one/reproduced/ham-a.html</link><pubDate>Sat, 23 Mar 2024 21:25:00 +0800</pubDate><guid>https://blog.shiroko.one/reproduced/ham-a.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-bike.webp" alt="Featured image of post 业余无线电（HAM）A类操作证考试教程(转载记录用）" />&lt;p>最近想考个Ham证，转载一下作为材料记录。能不能过靠你了！&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Reproduced on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/reproduced.html</link><description>Recent content in Reproduced on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:42:05 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/reproduced/index.xml" rel="self" type="application/rss+xml"/><item><title>业余无线电（HAM）A类操作证考试教程(转载记录用）</title><link>https://blog.shiroko.one/reproduced/ham-a.html</link><pubDate>Sat, 23 Mar 2024 21:25:00 +0800</pubDate><guid>https://blog.shiroko.one/reproduced/ham-a.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-bike.webp" alt="Featured image of post 业余无线电（HAM）A类操作证考试教程(转载记录用）" />&lt;p>最近想考个Ham证，转载一下作为材料记录。能不能过靠你了！&lt;/p>
 &lt;p>本文GitHub地址是&lt;a class="link" href="https://github.com/jks-liu/zhihu/blob/master/ham-license-type-a.md" target="_blank" rel="noopener"
 >https://github.com/jks-liu/zhihu/blob/master/ham-license-type-a.md&lt;/a>。&lt;/p>
 &lt;p>本文力求用最简单的语言，详细介绍你需要掌握的所有内容。让你既知其然，又知其所以然。&lt;/p>
@@ -265,6 +265,7 @@ $$x\ dBm = (x-30)\ dBW$$&lt;ul>
 &lt;/ul>
 &lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed73d955bc.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed73d955bc.png"
 loading="lazy"
+decoding="async"
 alt="各种发射"
 >&lt;/a>
 图片来自聂杏春的&lt;a class="link" href="http://www.cesi.cn/uploads/soft/120830/25-120S0092528.pdf" target="_blank" rel="noopener"
@@ -298,6 +299,7 @@ alt="各种发射"
 >《中华人民共和国民法典》&lt;/a>将于2021年正式生效，《物权法》将同时废止。&lt;strong>《中华人民共和国民法典》&lt;/strong> 第二百五十二条：无线电频谱资源属于国家所有。&lt;/p>
 &lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed763aa8b6.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed763aa8b6.png"
 loading="lazy"
+decoding="async"
 alt="中国无线电协会业余无线电操作证书背面"
 >&lt;/a>
 注意上表中的单位。&lt;/p>
@@ -744,6 +746,7 @@ c) 可要求保护不受来自将来可能指配频率的同一业务或其他�
 $$I = \frac{U}{R}$$&lt;h2 id="a33-交流电路">A.3.3 交流电路
 &lt;/h2>&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed78a38a9a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed78a38a9a.png"
 loading="lazy"
+decoding="async"
 alt="正弦交流电"
 >&lt;/a>&lt;/p>
 &lt;p>如上图所示的正弦交流电&lt;/p>
@@ -811,10 +814,12 @@ $$\delta(x) = \begin{cases} +\infty, &amp; x = 0 \\ 0, &amp; x \ne 0 \end{cases}
 &lt;p>&lt;strong>在电缆外面套铁氧体磁环&lt;/strong>（磁珠）可以减少在音频同轴电缆屏蔽层外皮中的感应射频电流。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7bef1fb1.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7bef1fb1.png"
 loading="lazy"
+decoding="async"
 alt="Cable end"
 >&lt;/a>
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7d1e63a4.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7d1e63a4.png"
 loading="lazy"
+decoding="async"
 alt="Ferrite_clamp-on"
 >&lt;/a>&lt;/p>
 &lt;ul>
@@ -870,6 +875,7 @@ $$0\ dBd = 2.15\ dBi$$&lt;p>例LK0932：比较4.5 dBd和5.85 dBi。解&lt;/p>
 &lt;/h3>&lt;p>无线电波按传播方式可主要分为&lt;strong>地面波、天波、空间波、散射波等&lt;/strong>。注意虚线上面的实线和下面的实线都是空间波，一个是发射天线直接传给接受天线，一个是经地面反射。而地波（虚线）是沿着地球表面传播，也称地表波。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7f256c6e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed7f256c6e.png"
 loading="lazy"
+decoding="async"
 alt="wave"
 >&lt;/a>
 图片来自&lt;a class="link" href="https://www.slideserve.com/geranium-virgil/1" target="_blank" rel="noopener"
@@ -1020,6 +1026,7 @@ $$波长 = \frac{300}{频率}$$&lt;p>如果你收到了一个从上千公里以�
 &lt;/h2>&lt;p>安全电压是指不致使人直接致死或致残的电压。标准国家标准GB3805－83《安全电压》，一般环境条件下允许持续接触的“安全特低电压”为&lt;strong>24V&lt;/strong>。&lt;/p>
 &lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed80e5a657.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/23/65fed80e5a657.png"
 loading="lazy"
+decoding="async"
 alt="AC"
 >&lt;/a>
 上图来自&lt;a class="link" href="https://courses.lumenlearning.com/physics/chapter/20-6-electric-hazards-and-the-human-body/" target="_blank" rel="noopener"

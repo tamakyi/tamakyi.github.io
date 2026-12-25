@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Github on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/github.html</link><description>Recent content in Github on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:27:01 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/github/index.xml" rel="self" type="application/rss+xml"/><item><title>[好软推荐] Cloudpaste-开源在线文本/文件分享平台</title><link>https://blog.shiroko.one/record/cloudpaste.html</link><pubDate>Fri, 18 Jul 2025 10:21:11 +0800</pubDate><guid>https://blog.shiroko.one/record/cloudpaste.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-bike.webp" alt="Featured image of post [好软推荐] Cloudpaste-开源在线文本/文件分享平台" />&lt;p>之前看到有人推荐了&lt;a class="link" href="https://github.com/ling-drag0n/CloudPaste" target="_blank" rel="noopener"
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Github on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/github.html</link><description>Recent content in Github on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:42:05 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/github/index.xml" rel="self" type="application/rss+xml"/><item><title>[好软推荐] Cloudpaste-开源在线文本/文件分享平台</title><link>https://blog.shiroko.one/record/cloudpaste.html</link><pubDate>Fri, 18 Jul 2025 10:21:11 +0800</pubDate><guid>https://blog.shiroko.one/record/cloudpaste.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-bike.webp" alt="Featured image of post [好软推荐] Cloudpaste-开源在线文本/文件分享平台" />&lt;p>之前看到有人推荐了&lt;a class="link" href="https://github.com/ling-drag0n/CloudPaste" target="_blank" rel="noopener"
 >cloudpaste&lt;/a>这个项目，主要作用是能够提供简单的文本及文件分享服务，前后端部分使用GitHub Action+Cloudflare Worker，存储桶部分使用Cloudflare R2等免费服务，即可实现免费使用。除了在国内因为众所周知的原因Worker域名无法访问，需要自行配置域名。&lt;/p>
 &lt;p>前后端配置基本可以直接参照项目内文档：&lt;/p>
 &lt;h5 id="github-仓库fork和后端配置">GitHub 仓库fork和后端配置
@@ -61,10 +61,12 @@ D1和R2都有免费额度，可以大胆使用。&lt;/p>
 使用前：
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0b99ac2876.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0b99ac2876.png"
 loading="lazy"
+decoding="async"
 alt="使用前"
 >&lt;/a>
 使用后：
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/02/17/65d0bc62d9eb2.png"
 loading="lazy"
+decoding="async"
 alt="使用后"
 >&lt;/a>&lt;/p></description></item></channel></rss>

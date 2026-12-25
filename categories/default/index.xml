@@ -1,19 +1,22 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Default on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/default.html</link><description>Recent content in Default on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:27:01 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/default/index.xml" rel="self" type="application/rss+xml"/><item><title>r2的安全性配置（主要是缓存）</title><link>https://blog.shiroko.one/post/r2_waf_rules.html</link><pubDate>Tue, 20 Aug 2024 02:36:00 +0800</pubDate><guid>https://blog.shiroko.one/post/r2_waf_rules.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-snow.webp" alt="Featured image of post r2的安全性配置（主要是缓存）" />&lt;p>因为本站使用的R2资源比较少，整个桶不过50M，一个月下来B类访问量也不足4W，之前基本上没考虑过什么盗刷的问题，昨天在文章下面有用户提到他的资源访问量比较大，一天下来就有我的数量级了，这种情况下一不小心可能就有机会给Cloudflare打钱。之前本站大部分资源都是仍在OSS上的，从上个月开始访问速度就非常不正常，试着把东西都扔到R2上整体访问速度居然还提升了&amp;hellip;阿里云的防盗刷配置还是比较简单的，R2就没那么直观，可以从以下几个方面入手：&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Default on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/default.html</link><description>Recent content in Default on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:42:05 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/default/index.xml" rel="self" type="application/rss+xml"/><item><title>r2的安全性配置（主要是缓存）</title><link>https://blog.shiroko.one/post/r2_waf_rules.html</link><pubDate>Tue, 20 Aug 2024 02:36:00 +0800</pubDate><guid>https://blog.shiroko.one/post/r2_waf_rules.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-snow.webp" alt="Featured image of post r2的安全性配置（主要是缓存）" />&lt;p>因为本站使用的R2资源比较少，整个桶不过50M，一个月下来B类访问量也不足4W，之前基本上没考虑过什么盗刷的问题，昨天在文章下面有用户提到他的资源访问量比较大，一天下来就有我的数量级了，这种情况下一不小心可能就有机会给Cloudflare打钱。之前本站大部分资源都是仍在OSS上的，从上个月开始访问速度就非常不正常，试着把东西都扔到R2上整体访问速度居然还提升了&amp;hellip;阿里云的防盗刷配置还是比较简单的，R2就没那么直观，可以从以下几个方面入手：&lt;/p>
 &lt;h4 id="缓存">缓存
 &lt;/h4>&lt;p>对于资源的缓存配置好可以避免直接访问到桶里的数据，我看了下能配置的入口有两个：
 一是在存储桶内的设置项配置&lt;code>CORS策略&lt;/code>，主要是添加&lt;code>&amp;quot;MaxAgeSeconds&amp;quot;: 43200&lt;/code>这一项，在官方文档里的解释是：指定允许浏览器缓存 CORS 预检响应的时间（以秒为单位），最大值是43200，此举可能有一定帮助但不是很确定。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38c20c94af.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38c20c94af.png"
 loading="lazy"
+decoding="async"
 alt="CORS策略"
 >&lt;/a>
 二是利用Cloudflare的页面规则功能，为R2域名添加缓存设置项：
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38d1e83739.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38d1e83739.png"
 loading="lazy"
+decoding="async"
 alt="缓存设置项"
 >&lt;/a>
 因为我的资源都放在&lt;code>r2.****.***&lt;/code>下，所以我配置的域名是&lt;code>r2.****.***/*&lt;/code>，缓存基本都拉到最大值，经过测试开启后确实也是从本地读取资源了。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38dad3b00a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38dad3b00a.png"
 loading="lazy"
+decoding="async"
 alt="资源测试"
 >&lt;/a>
 另外缓存配置下也有个Cache Rules，不知道和上面有没有冲突，我是一并配置了。&lt;/p>
@@ -21,11 +24,13 @@ alt="资源测试"
 &lt;/h4>&lt;p>防盗链一般使用的是安全性下的WAF-自定义功能，配置的规则方式为：字段：&lt;code>引用方 不包含 允许的域名1&lt;/code> Or &lt;code>引用方 不包含 允许的域名2&lt;/code>&amp;hellip; And &lt;code>主机名 包含 r2地址&lt;/code> 时采取 &lt;code>阻止&lt;/code> 的措施，比如我图中的配置：
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38f9d3e332.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/08/20/66c38f9d3e332.png"
 loading="lazy"
+decoding="async"
 alt="防盗链配置"
 >&lt;/a>
 这样就是当不包含blog.shiroko.one或tama.host的引用方去访问我的r2域名时，进行阻止，此时直接访问桶内资源已经是提示被ban了。这里的https://可以不要。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/08/20/66c3900eaa9ce.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/08/20/66c3900eaa9ce.png"
 loading="lazy"
+decoding="async"
 alt="被阻止了"
 >&lt;/a>&lt;/p>
 &lt;h4 id="其他事项">其他事项
@@ -39,6 +44,7 @@ alt="被阻止了"
 20240331更新：使用最新版DDU卸载原驱动并安装Intel官方提供的最新驱动，目前已经能安装成功了。如果使用的是Windows自带的安全软件，DDU卸载过程中&lt;code>Antimalware Service Executable&lt;/code>会持续占用CPU并造成卸载过程卡住，需要到安全中心把&lt;code>病毒和威胁防护设置&lt;/code>下的&lt;code>实时保护&lt;/code>等全部关闭，等待卸载完成后再手动开启。驱动安装过程也是如此，全部关闭了之后貌似没有再出现什么问题。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/31/6608fe9d84571.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/31/6608fe9d84571.png"
 loading="lazy"
+decoding="async"
 alt="病毒防护设置"
 >&lt;/a>
 [scode type=&amp;ldquo;yellow&amp;rdquo;]面板在点击最大化按钮时会闪退，目前不清楚时系统问题还是ARK软件问题。[/scode]&lt;/p>
@@ -56,6 +62,7 @@ PCI® Express4.0 支持 1 x
 &lt;p>在GPU-Z下的信息：
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc4dd9cd1da.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc4dd9cd1da.png"
 loading="lazy"
+decoding="async"
 alt="GPU-Z"
 >&lt;/a>
 值得注意的是它提示能在8&lt;em>4下运行，但只工作在8&lt;/em>3。
@@ -65,10 +72,12 @@ alt="GPU-Z"
 &lt;p>NEAV1E
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc50a11d4dc.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc50a11d4dc.png"
 loading="lazy"
+decoding="async"
 alt="NEAV1E1"
 >&lt;/a>
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc50c19deb8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc50c19deb8.png"
 loading="lazy"
+decoding="async"
 alt="NEAV1E2"
 >&lt;/a>
 这玩意无论使用什么转码方式都不能调用显卡，全程CPU编码（而且CPU都跑不满），很奇怪。&lt;/p>
@@ -77,6 +86,7 @@ alt="NEAV1E2"
 &lt;p>HandBrake
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc522e5fcd0.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/03/21/65fc522e5fcd0.png"
 loading="lazy"
+decoding="async"
 alt="HandBrake"
 >&lt;/a>
 使用AV1（Intel QSV）编码，大概是10400的UHD630编码265的4-5倍&amp;hellip;，相同码率下导出的视频是原视频大小的1/2到1/3。但是还是很奇怪，CPU会跑到80-90的占用率，A380只跑了50-60的占用率&amp;hellip;
@@ -88,6 +98,7 @@ alt="HandBrake"
 >webstack-go项目&lt;/a>，界面简洁干净，且可以选择后台添加内容（纯静态版本就需要手动修改html，上班时间我是打开一个小小的窗口一点点的改，里面天量的div一不小心就错删）。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/10/28/653beb5662d21.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/10/28/653beb5662d21.png"
 loading="lazy"
+decoding="async"
 alt="首页"
 >&lt;/a>
 现在我所做的修改包括：&lt;/p>
@@ -148,6 +159,7 @@ AMD有这么拉吗？我平台都换了，总不能再换回去吧...
 >https://zhuanlan.zhihu.com/p/617531197&lt;/a>这个文章，第一次知道有外置核显这种玩意 ::acfun:02::
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/05/07/645766a9cb0b8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/05/07/645766a9cb0b8.png"
 loading="lazy"
+decoding="async"
 alt="DG1外观"
 >&lt;/a>
 参数（来源&lt;a class="link" href="https://ark.intel.com/content/www/tw/zh/ark/products/211014/intel-iris-xe-dedicated-graphics-card-80-eu.html" target="_blank" rel="noopener"

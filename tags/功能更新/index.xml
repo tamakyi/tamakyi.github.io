@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>功能更新 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E5%8A%9F%E8%83%BD%E6%9B%B4%E6%96%B0.html</link><description>Recent content in 功能更新 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Sat, 26 Dec 2026 02:19:14 +0800</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E5%8A%9F%E8%83%BD%E6%9B%B4%E6%96%B0/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.shiroko.one/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-client-user.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-snow.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
 &lt;p>经过这一轮的大规模调整，现在 &lt;strong>Windows 桌面版、Android 原生版和 iPhone / iPad（PWA）&lt;/strong> 都能用了。三端共用同一个服务端和账号：&lt;strong>Windows&lt;/strong> 常驻系统托盘，&lt;strong>Android&lt;/strong> 常驻通知栏，&lt;strong>iPhone / iPad&lt;/strong> 不用装安装包，用 Safari 把站点“添加到主屏幕”就能像 App 一样使用。&lt;/p>
-&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_e719717d9cc9936b.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_a153e407a45462c9.webp" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_a153e407a45462c9.webp"
 width="1600"
 height="900"
-srcset="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_d3a6053b0178a320.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_e719717d9cc9936b.png 1024w"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_1379b7dfefd0eb4c.webp 480w, https://blog.shiroko.one/record/tamabox-client-user/images/01-overview_hu_a153e407a45462c9.webp 1024w"
+sizes="(max-width: 768px) 100vw, 800px"
 loading="lazy"
+decoding="async"
 alt="一个账号，三种打开方式：Windows、Android 与 iPhone / iPad"
 class="gallery-image"
 data-flex-grow="177"
@@ -81,11 +83,13 @@ data-flex-basis="426px"
 &lt;p>双击运行即可。首次打开会显示原生登录窗口：「导入密钥文件」或「扫码登录」。&lt;/p>
 &lt;/li>
 &lt;/ul>
-&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_d0f23ce49625762b.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_ddc2176852e8114e.webp" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_ddc2176852e8114e.webp"
 width="1760"
 height="940"
-srcset="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_373fc8510cab2b5d.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_d0f23ce49625762b.png 1024w"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_26ca1e7be8e194c.webp 480w, https://blog.shiroko.one/record/tamabox-client-user/images/windows-workspace_hu_ddc2176852e8114e.webp 1024w"
+sizes="(max-width: 768px) 100vw, 800px"
 loading="lazy"
+decoding="async"
 alt="Windows 原生工作台：提问、回答、私聊、投票、设置集中在一个窗口"
 class="gallery-image"
 data-flex-grow="187"
@@ -110,11 +114,13 @@ data-flex-basis="449px"
 &lt;li>回到主屏幕，点新出现的图标，从全屏页面登录你的站点账号。&lt;/li>
 &lt;li>点页面上的通知铃铛「开启新提问桌面通知」，在系统弹窗里选择「允许」。&lt;/li>
 &lt;/ol>
-&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_d3bee73ae8996d19.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_6eb4a6821d9d4ab9.webp" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_6eb4a6821d9d4ab9.webp"
 width="1400"
 height="1000"
-srcset="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_969fdf7c1c00711.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_d3bee73ae8996d19.png 1024w"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_18769ad3c8a8b1e8.webp 480w, https://blog.shiroko.one/record/tamabox-client-user/images/03-ios-install_hu_6eb4a6821d9d4ab9.webp 1024w"
+sizes="(max-width: 768px) 100vw, 800px"
 loading="lazy"
+decoding="async"
 alt="iPhone / iPad：Safari 分享 → 添加到主屏幕 → 打开登录 → 允许通知"
 class="gallery-image"
 data-flex-grow="140"
@@ -123,11 +129,13 @@ data-flex-basis="336px"
 &lt;blockquote>
 &lt;p>&lt;strong>iOS 要求&lt;/strong>：后台网页推送需要 &lt;strong>iOS 16.4 及以上&lt;/strong>，并且站点使用 HTTPS 且已启用网页推送。普通 Safari 标签页、微信/QQ 内置浏览器或未从主屏图标打开的页面，可能无法接收后台通知。&lt;/p>&lt;/blockquote>
 &lt;h2 id="第一次登录电脑和-android-用密钥--扫码iphone-用账号登录">第一次登录：电脑和 Android 用密钥 / 扫码，iPhone 用账号登录
-&lt;/h2>&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_edab9e30b27be56b.png"
+&lt;/h2>&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_4e12e5ca19ce3db0.webp" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_4e12e5ca19ce3db0.webp"
 width="1600"
 height="1080"
-srcset="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_812789ed1f1585a1.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_edab9e30b27be56b.png 1024w"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_326b518f657070ec.webp 480w, https://blog.shiroko.one/record/tamabox-client-user/images/02-login-flow_hu_4e12e5ca19ce3db0.webp 1024w"
+sizes="(max-width: 768px) 100vw, 800px"
 loading="lazy"
+decoding="async"
 alt="首次使用流程：Windows、Android 与 iPhone/iPad"
 class="gallery-image"
 data-flex-grow="148"
@@ -226,11 +234,13 @@ data-flex-basis="355px"
 &lt;li>&lt;strong>取消&lt;/strong>：先保留当前编辑现场，稍后再决定。&lt;/li>
 &lt;/ul>
 &lt;p>这个保护覆盖主回答、追问回答、投票元信息与选项、资料、设置、主题和标签。网页/PWA 表单遇到冲突时会显示同样的选择页；如果提交里包含密码、验证码或图片文件，出于安全只会提供“加载最新”，需要重新填写/上传。&lt;/p>
-&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict.png" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_c2c3c25b91baf5ce.png"
+&lt;p>&lt;a data-fancybox="gallery" href="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_b422f01ee2b5a479.webp" >&lt;img src="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_b422f01ee2b5a479.webp"
 width="1600"
 height="1060"
-srcset="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_44ae1f50deba754f.png 480w, https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_c2c3c25b91baf5ce.png 1024w"
+srcset="https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_c6f5520b0e6b7b7f.webp 480w, https://blog.shiroko.one/record/tamabox-client-user/images/04-sync-conflict_hu_b422f01ee2b5a479.webp 1024w"
+sizes="(max-width: 768px) 100vw, 800px"
 loading="lazy"
+decoding="async"
 alt="多端同步与编辑冲突提示：覆盖、加载最新或取消"
 class="gallery-image"
 data-flex-grow="150"

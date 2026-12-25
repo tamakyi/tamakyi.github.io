@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>云服务器 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8.html</link><description>Recent content in 云服务器 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:27:01 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8/index.xml" rel="self" type="application/rss+xml"/><item><title>丂渐云性能测试</title><link>https://blog.shiroko.one/record/idc-rbt.html</link><pubDate>Mon, 01 Jan 2024 13:28:44 +0800</pubDate><guid>https://blog.shiroko.one/record/idc-rbt.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-desk.webp" alt="Featured image of post 丂渐云性能测试" />&lt;p>站内UP弄的丂渐云，今天看到有台CN2，8C8G一年才370不到，马上下单试了下.&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>云服务器 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8.html</link><description>Recent content in 云服务器 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:42:05 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8/index.xml" rel="self" type="application/rss+xml"/><item><title>丂渐云性能测试</title><link>https://blog.shiroko.one/record/idc-rbt.html</link><pubDate>Mon, 01 Jan 2024 13:28:44 +0800</pubDate><guid>https://blog.shiroko.one/record/idc-rbt.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-desk.webp" alt="Featured image of post 丂渐云性能测试" />&lt;p>站内UP弄的丂渐云，今天看到有台CN2，8C8G一年才370不到，马上下单试了下.&lt;/p>
 &lt;p>测试脚本：
 测试结果：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="o">----------------------------------------------------------------------&lt;/span>
@@ -46,6 +46,7 @@
 申请之后一段时间会收到这个提示：
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2ceba25477.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2ceba25477.png"
 loading="lazy"
+decoding="async"
 alt="2023-07-15T16:52:09.png"
 >&lt;/a>
 其中有提到这个计划的启动时间和结束时间，但是有网友问过客服，如果到期了再次审核满足条件的话是能继续续下去的。
@@ -55,6 +56,7 @@ alt="2023-07-15T16:52:09.png"
 &lt;/ol>
 &lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2cf27838d7.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2cf27838d7.png"
 loading="lazy"
+decoding="async"
 alt="D1"
 >&lt;/a>&lt;/p>
 &lt;ul>
@@ -62,6 +64,7 @@ alt="D1"
 &lt;p>选择Regular Performance
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2cf6e27c7a.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2cf6e27c7a.png"
 loading="lazy"
+decoding="async"
 alt="D2"
 >&lt;/a>&lt;/p>
 &lt;/li>
@@ -69,9 +72,11 @@ alt="D2"
 &lt;p>选择Server Location。需要注意的是，免费计划只适用于美国西雅图、迈阿密和德国法兰克福，选择其他地方是不会在Server Size出现&amp;quot;Free Tier&amp;quot;这个选项的。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2d0139c2d4.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2d0139c2d4.png"
 loading="lazy"
+decoding="async"
 alt="D3"
 >&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2d0213b511.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/07/16/64b2d0213b511.png"
 loading="lazy"
+decoding="async"
 alt="D4"
 >&lt;/a>
 新建成功之后去PING了一下IP，居然是通的 (ﾟ∀。)，记得几年前Vultr家的服务器是一封一大片。&lt;/p>

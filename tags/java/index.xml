@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Java on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/java.html</link><description>Recent content in Java on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:27:01 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/java/index.xml" rel="self" type="application/rss+xml"/><item><title>搭建自己的轨迹记录程序 Traccar</title><link>https://blog.shiroko.one/record/traccar.html</link><pubDate>Sun, 20 Apr 2025 05:57:00 +0800</pubDate><guid>https://blog.shiroko.one/record/traccar.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-bike.webp" alt="Featured image of post 搭建自己的轨迹记录程序 Traccar" />&lt;p>今天外出玩耍的时候突发奇想我能不能每天记录一下自己每天的生活轨迹，百度了下已经有很多成熟的应用了，但是这种比较私密的数据要发送到别人的服务器上说实话我是不太想的，然后去github上找了下，发现了好几个方案，都尝试了一遍，主要是&lt;a class="link" href="https://github.com/cctyl/TrackRecord" target="_blank" rel="noopener"
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Java on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/java.html</link><description>Recent content in Java on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:42:05 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/java/index.xml" rel="self" type="application/rss+xml"/><item><title>搭建自己的轨迹记录程序 Traccar</title><link>https://blog.shiroko.one/record/traccar.html</link><pubDate>Sun, 20 Apr 2025 05:57:00 +0800</pubDate><guid>https://blog.shiroko.one/record/traccar.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-bike.webp" alt="Featured image of post 搭建自己的轨迹记录程序 Traccar" />&lt;p>今天外出玩耍的时候突发奇想我能不能每天记录一下自己每天的生活轨迹，百度了下已经有很多成熟的应用了，但是这种比较私密的数据要发送到别人的服务器上说实话我是不太想的，然后去github上找了下，发现了好几个方案，都尝试了一遍，主要是&lt;a class="link" href="https://github.com/cctyl/TrackRecord" target="_blank" rel="noopener"
 >https://github.com/cctyl/TrackRecord&lt;/a>，搭完发现太简陋了，不适合我，其他几个更是已经几年没更新了，最后尝试了下traccar，感觉算是比较成熟的方案，也符合我的需求。&lt;/p>
 &lt;h4 id="正常安装">正常安装
 &lt;/h4>&lt;p>其官网位于：&lt;a class="link" href="https://www.traccar.org/" target="_blank" rel="noopener"
@@ -79,10 +79,12 @@
 &lt;h3 id="截图">截图
 &lt;/h3>&lt;p>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65576a92ee3f8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576a92ee3f8.png"
 loading="lazy"
+decoding="async"
 alt="安卓端安装"
 >&lt;/a>
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65576aa82e79e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65576aa82e79e.png"
 loading="lazy"
+decoding="async"
 alt="内容"
 >&lt;/a>&lt;/p>
 &lt;h3 id="搭建教程">搭建教程
@@ -187,11 +189,13 @@ alt="内容"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>注意修改端口。之后访问https://rule.tama.host可以进入可视化管理页面。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577208c1bb8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577208c1bb8.png"
 loading="lazy"
+decoding="async"
 alt="可视化界面"
 >&lt;/a>
 首次进去先点击安装及更新，每次更新之后都要点这个。此处需要填写&lt;code>webinfo.key&lt;/code>中配置的key。更新完成后关闭界面可以进入管理中心。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557722f7f421.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557722f7f421.png"
 loading="lazy"
+decoding="async"
 alt="安装及更新"
 >&lt;/a>&lt;/p>
 &lt;h4 id="管理中心配置">管理中心配置
@@ -200,20 +204,24 @@ alt="安装及更新"
 &lt;code>应用模块-应用管理&lt;/code>是重要的步骤，内容可以按自己的设置添加修改：
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557734790de7.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557734790de7.png"
 loading="lazy"
+decoding="async"
 alt="应用设置1"
 >&lt;/a>&lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655773783661e.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773783661e.png"
 loading="lazy"
+decoding="async"
 alt="应用设置2"
 >&lt;/a>
 之后会得到一个&lt;code>应用key&lt;/code>。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655773af8f48f.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655773af8f48f.png"
 loading="lazy"
+decoding="async"
 alt="应用key"
 >&lt;/a>
 之后还需要到存储模块设置一个上传文件/视频的方式，可以选择OSS/COS/FTP/本地上传。如果使用本地上传，需要把本地&amp;amp;FTP图片访问地址修改为：&lt;code>https://rule.tama.host/images/&lt;/code>，rule.tama.host修改成你ruleapi的地址。（来自：&lt;a class="link" href="https://www.ijkxs.com/9955.html" target="_blank" rel="noopener"
 >https://www.ijkxs.com/9955.html&lt;/a>）
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577452b2529.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577452b2529.png"
 loading="lazy"
+decoding="async"
 alt="本地访问图片"
 >&lt;/a>
 至此api端算是配置完成了。&lt;/p>
@@ -230,6 +238,7 @@ Github:&lt;a class="link" href="https://github.com/buxia97/RuleApi" target="_bla
 假设下载的目录是C:\Files\RuleApp，打开HBulderX，并执行&lt;code>文件&amp;gt;导入&amp;gt;从本地目录导入&lt;/code>
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557762f65a2d.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557762f65a2d.png"
 loading="lazy"
+decoding="async"
 alt="导入项目"
 >&lt;/a>&lt;/p>
 &lt;h4 id="修改配置项目">修改配置项目
@@ -249,38 +258,45 @@ alt="导入项目"
 >https://dev.dcloud.net.cn/pages/app/detail&lt;/a>中&lt;code>我的应用&amp;gt; 应用名称&amp;gt;Android云端证书&lt;/code>中查看证书详情，并记录sha1 sha256和md5值。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/655778cf37399.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/655778cf37399.png"
 loading="lazy"
+decoding="async"
 alt="证书指纹"
 >&lt;/a>
 然后到&lt;code>各平台信息&lt;/code>中填写对应值，包名也要一并填写。
 然后把数值填写到&lt;code>uniPush&amp;gt;1.0&amp;gt;应用信息&lt;/code>选择APPID，填写应用名称和包名、选择平台并选择Android应用签名。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/6557798cb22be.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/6557798cb22be.png"
 loading="lazy"
+decoding="async"
 alt="应用信息配置"
 >&lt;/a>
 保存成功后进入&lt;code>uniPush&amp;gt;1.0&amp;gt;消息推送&amp;gt;配置管理&amp;gt;应用配置&lt;/code>下，把Appid Appkey MasterSectrt值填写到ruleapi的&lt;code>通知模块&amp;gt;UniPush配置&lt;/code>中。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a0903248.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a0903248.png"
 loading="lazy"
+decoding="async"
 alt="应用配置"
 >&lt;/a>
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a30b67f8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577a30b67f8.png"
 loading="lazy"
+decoding="async"
 alt="UniPushRuleapi端"
 >&lt;/a>&lt;/p>
 &lt;h4 id="调试">调试
 &lt;/h4>&lt;p>到HBulderX的运行中选择运行到浏览器，等几分钟会跳转到浏览器并打开页面，可以查看是否有误。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577acb6c90f.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577acb6c90f.png"
 loading="lazy"
+decoding="async"
 alt="调试"
 >&lt;/a>&lt;/p>
 &lt;h4 id="编译">编译
 &lt;/h4>&lt;p>执行HBulderX的的发行&amp;gt;原生App-云打包。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b174db42.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b174db42.png"
 loading="lazy"
+decoding="async"
 alt="发行"
 >&lt;/a>
 填写包名并选择使用云端证书，点击打包，会提示下载相关依赖，下载完成后会自动启动打包，如果没有配置错误一般三到五分钟后就能生成apk包。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b62916d8.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/11/17/65577b62916d8.png"
 loading="lazy"
+decoding="async"
 alt="打包"
 >&lt;/a>&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">[HBuilder] 23:02:08.640 项目 &amp;#39;RuleApp-master&amp;#39; 开始编译...

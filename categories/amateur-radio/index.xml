@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Amateur-Radio on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/amateur-radio.html</link><description>Recent content in Amateur-Radio on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:27:01 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/amateur-radio/index.xml" rel="self" type="application/rss+xml"/><item><title>记一次A证操作证考取和执照申领的过程</title><link>https://blog.shiroko.one/amateur-radio/ham-licence.html</link><pubDate>Sat, 15 Jun 2024 12:03:00 +0800</pubDate><guid>https://blog.shiroko.one/amateur-radio/ham-licence.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-snow.webp" alt="Featured image of post 记一次A证操作证考取和执照申领的过程" />&lt;p>老早就计划考个证了，设备提前买了小半年，期间一直都在守听，PTT一直没能按下去。今年年中碰上市内组织考试，顺利通过。在此分享以下考试和领证过程。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Amateur-Radio on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/amateur-radio.html</link><description>Recent content in Amateur-Radio on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:42:05 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/amateur-radio/index.xml" rel="self" type="application/rss+xml"/><item><title>记一次A证操作证考取和执照申领的过程</title><link>https://blog.shiroko.one/amateur-radio/ham-licence.html</link><pubDate>Sat, 15 Jun 2024 12:03:00 +0800</pubDate><guid>https://blog.shiroko.one/amateur-radio/ham-licence.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-snow.webp" alt="Featured image of post 记一次A证操作证考取和执照申领的过程" />&lt;p>老早就计划考个证了，设备提前买了小半年，期间一直都在守听，PTT一直没能按下去。今年年中碰上市内组织考试，顺利通过。在此分享以下考试和领证过程。&lt;/p>
 &lt;h4 id="考前准备">考前准备
 &lt;/h4>&lt;p>其实考A证并不难，总题库也就三百多，建议就是先把所有题目先过一遍，看自己不懂的题目主要分布在哪些地方，再重点记忆就行了。当然，如果你是真的希望去了解无线电相关知识，可以去购买一些相关书籍。&lt;a class="link" href="https://blog.shiroko.one/reproduced/ham-a.html" target="_blank" rel="noopener"
 >这篇文章&lt;/a>记录了A证考试的主要知识点，也可以针对性的记忆。
@@ -6,6 +6,7 @@
 >智谱&lt;/a>，该应用在各大应用商店都有提供，除了刷题，还能用来报名考试、使用一些自带的小工具等等。刷题只要按模拟实战的模式多刷几遍再重点记忆错题就没啥问题了。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/06/15/666d0831d6e0d.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/06/15/666d0831d6e0d.png"
 loading="lazy"
+decoding="async"
 alt="刷题模块"
 >&lt;/a>&lt;/p>
 &lt;h4 id="报名考试">报名考试
@@ -38,6 +39,7 @@ alt="刷题模块"
 可以选择网办或者预约线下办理，我选择的是网办，事前准备好材料之后按要求提交到指定位置再提交就行了。事项的办结时限是20天，各地实际承诺的办理实现会有所不同，我这里显示承诺8个工作日办结，但其实材料提交当天预审就结束了，进入受理环节，再过两天我上去看的时候显示已办结了&amp;hellip;
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/06/15/666d104ae306b.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/06/15/666d104ae306b.png"
 loading="lazy"
+decoding="async"
 alt="网办流程"
 >&lt;/a>
 他提供的办结材料是一个PDF格式的执照，打开可以看到自己的呼号&amp;hellip;最后我只能自己打印出来再去淘宝上买个壳子装起来了，仪式感总是要有的。

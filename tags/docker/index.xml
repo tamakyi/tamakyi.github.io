@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Docker on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/docker.html</link><description>Recent content in Docker on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:27:01 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/docker/index.xml" rel="self" type="application/rss+xml"/><item><title>使用Alpine linux在爱快中作为虚拟机运行Docker</title><link>https://blog.shiroko.one/record/alpine_docker_on_ikuai.html</link><pubDate>Tue, 09 Sep 2025 15:09:11 +0800</pubDate><guid>https://blog.shiroko.one/record/alpine_docker_on_ikuai.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-park.webp" alt="Featured image of post 使用Alpine linux在爱快中作为虚拟机运行Docker" />&lt;p>[TOC]&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Docker on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/docker.html</link><description>Recent content in Docker on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:42:05 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/docker/index.xml" rel="self" type="application/rss+xml"/><item><title>使用Alpine linux在爱快中作为虚拟机运行Docker</title><link>https://blog.shiroko.one/record/alpine_docker_on_ikuai.html</link><pubDate>Tue, 09 Sep 2025 15:09:11 +0800</pubDate><guid>https://blog.shiroko.one/record/alpine_docker_on_ikuai.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-park.webp" alt="Featured image of post 使用Alpine linux在爱快中作为虚拟机运行Docker" />&lt;p>[TOC]&lt;/p>
 &lt;h4 id="前言">前言
 &lt;/h4>&lt;p>  自从爱快添加Docker插件之后我有第一时间就安装，使用一段时间后感觉这玩意问题蛮多的，首先就是功能残废，系统提供的界面只能实现修改镜像源、配置存储位置这些基础功能（修改镜像源还是最近几个版本才添加，原来直连官方国内已经无法访问）；然后就是访问异常，我使用Chromium内核的浏览器（包括但不限于Chrome、Edge）访问Docker的管理页面，总是会莫名其妙的跳出来，每点一下就跳一次，拉个镜像配置完参数硬是要花我几分钟时间。而且Docker功能需要到云服务端去手动开启，一直搞不懂为什么要这样。&lt;br>
   但是现在多个路子，就是通过自带的虚拟机虚拟linux环境专门来跑docker，听说它自带的虚拟机也有一些问题，长期使用会影响到宿主系统的性能，但是我使用一段时间之后并没有感觉，日常使用占用CPU最多也就跑到40%，内存我限制了1G，感觉基本够用了。
@@ -604,19 +604,23 @@ Bootstrap DNS 服务器则修改为：&lt;/p>
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>然后shizuku提示&lt;code>shizuku is running&lt;/code>。然后把&lt;code>Authorized 0 applications&lt;/code>点开，勾选LSPatch，再打开LSPatch，到Manager&amp;ndash;Apps点击加号，选择New Patch-Select apk(s) from storage 找到QQ安装包，点击start patch
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d331552e6.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d331552e6.png"
 loading="lazy"
+decoding="async"
 alt="shizuku"
 >&lt;/a>
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3ce0b407.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3ce0b407.png"
 loading="lazy"
+decoding="async"
 alt="lsp-patch"
 >&lt;/a>
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3edd100b.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d3edd100b.png"
 loading="lazy"
+decoding="async"
 alt="start patch"
 >&lt;/a>
 等待打补丁完成，然后点击Install。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d43075df2.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2024/01/24/65b0d43075df2.png"
 loading="lazy"
+decoding="async"
 alt="patch done"
 >&lt;/a>
 安装完成后点击LSPatch里的QQ，找到module scope，把Shamrock打勾，即允许Shamrock对QQ生效。
@@ -630,6 +634,7 @@ alt="patch done"
 >一次云服务器内核升级之旅 - 知乎 (zhihu.com)&lt;/a>&lt;/p></description></item><item><title>Debian12下通过docker安装homeassistant-hacs</title><link>https://blog.shiroko.one/record/homeassistant-hacs-debian12.html</link><pubDate>Fri, 25 Aug 2023 11:58:39 +0800</pubDate><guid>https://blog.shiroko.one/record/homeassistant-hacs-debian12.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/char-desk.webp" alt="Featured image of post Debian12下通过docker安装homeassistant-hacs" />&lt;p>HACS即&lt;code>Home Assistant Community Store&lt;/code>，整合了很多homeassistant的第三方集成，比如说米家的相关设备，如果使用官方自带的集成，一般只能识别出几个传感器，而且无法控制，如果想要把米家的设备完全接入就需要安装HACS下面的Xiaomi Miot Auto这个集成，安装之后效果如图所示，基本上能实现HASS管理全部米家设备的想法。
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/08/25/64e820b842fb5.png" >&lt;img src="https://r2.337845818.best/oss-to-r2/2023/08/25/64e820b842fb5.png"
 loading="lazy"
+decoding="async"
 alt="安装集成之后的页面"
 >&lt;/a>
 安装HACS难的地方在于需要homeassistant supervised版本，要么在物理机上安装hassos，要么弄个虚拟机给hass，还有一种方法是在debian系的系统上通过docker实现，因为前面两种方法影响太大，我选择第三个。
