@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Typecho on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/typecho.html</link><description>Recent content in Typecho on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:45 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/typecho/index.xml" rel="self" type="application/rss+xml"/><item><title>再见了 TypeCho</title><link>https://blog.shiroko.one/new-record/typecho.html</link><pubDate>Tue, 01 Jul 2025 21:46:00 +0800</pubDate><guid>https://blog.shiroko.one/new-record/typecho.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 再见了 TypeCho" />&lt;p>在经历过wordpress、zblog等一系列重型动态博客后，我切换到typecho并持续使用了很长一段时间。
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Typecho on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/typecho.html</link><description>Recent content in Typecho on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/typecho/index.xml" rel="self" type="application/rss+xml"/><item><title>再见了 TypeCho</title><link>https://blog.shiroko.one/new-record/typecho.html</link><pubDate>Tue, 01 Jul 2025 21:46:00 +0800</pubDate><guid>https://blog.shiroko.one/new-record/typecho.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 再见了 TypeCho" />&lt;p>在经历过wordpress、zblog等一系列重型动态博客后，我切换到typecho并持续使用了很长一段时间。
 typecho很好，它很轻量，超棒的插件和主题到处都是，我甚至入正了handsome主题。&lt;br>
 但是，typecho更新实在太慢，属于是没有重大BUG几年不见更新一次那种，在我升级到php8.x之后经常冒出莫名其妙的错误，再加上驱动typecho需要nginx+php+mysql环境，对我的小鸡来说负担太重了，而且网站的访问量并不大，没必要占用这么大服务器资源，如果只是为了时不时写点东西，那还不如用静态博客好了。&lt;br>
 hexo用过一段时间，现在的导航页就是基于hexo搭建的，这次尝试一下hugo。&lt;br>
 总而言之，文章基本都迁移过来了，剩下的评论再看看怎么导入waline，就基本完成了迁移工作。&lt;br>
 也许以后不会再见，还是谢谢你两年的陪伴。&lt;/p></description></item><item><title>使用ruleproject搭建自己的typecho程序客户端</title><link>https://blog.shiroko.one/record/ruleproject.html</link><pubDate>Fri, 17 Nov 2023 23:12:00 +0800</pubDate><guid>https://blog.shiroko.one/record/ruleproject.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 使用ruleproject搭建自己的typecho程序客户端" />&lt;p>卧槽牛皮，这东西牛啊！通过这个教程已经成功弄出了安卓端apk并正常使用！
-本站安卓客户端：&lt;a class="link" href="https://share.tama.guru/d/App/Android/latest_release.apk" target="_blank" rel="noopener"
->https://share.tama.guru/d/App/Android/latest_release.apk&lt;/a>
-&lt;/br>本站自签证iOS端：&lt;a class="link" href="https://share.tama.guru/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig" target="_blank" rel="noopener"
->https://share.tama.guru/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig&lt;/a>&lt;/p>
+本站安卓客户端：&lt;a class="link" href="https://share.shiroko.one/d/App/Android/latest_release.apk" target="_blank" rel="noopener"
+>https://share.shiroko.one/d/App/Android/latest_release.apk&lt;/a>
+&lt;/br>本站自签证iOS端：&lt;a class="link" href="https://share.shiroko.one/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig" target="_blank" rel="noopener"
+>https://share.shiroko.one/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig&lt;/a>&lt;/p>
 &lt;h3 id="介绍">介绍
 &lt;/h3>&lt;p>RuleApi，基于typecho正式版数据库，使用JAVA语言Springboot框架，整合redis缓存数据库，COS、OSS对象存储，是目前typecho程序功能最全，接口最完善，用户体验最好，且性能最佳的API程序。集成了用户模块（登陆，注册，邮箱验证，用户查询，用户修改），文章模块，评论模块，分类模块，和上传模块（三合一上传方式，OSS，COS，本地上传均可），在安装完成后，可以进一步扩展typecho网站的功能，并实现更强大的性能，更全面的应用范围。&lt;/p>
 &lt;h3 id="截图">截图
@@ -36,7 +36,7 @@ alt="内容"
 &lt;/h4>&lt;p>基本上可以参考官方项目的说明，官方提供centos使用的&lt;a class="link" href="http://shell.ruletree.club/ruleapi.sh" target="_blank" rel="noopener"
 >一键脚本&lt;/a>，因为我用的debian，用的是手动安装。以下操作也是基础手动安装。&lt;/p>
 &lt;h4 id="安装依赖环境">安装依赖环境
-&lt;/h4>&lt;p>首先是JAVA，官方建议安装8u311版本，可以去网上找，也可以使用我下载下来的&lt;a class="link" href="https://share.tama.guru/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject/java" target="_blank" rel="noopener"
+&lt;/h4>&lt;p>首先是JAVA，官方建议安装8u311版本，可以去网上找，也可以使用我下载下来的&lt;a class="link" href="https://share.shiroko.one/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject/java" target="_blank" rel="noopener"
 >文件&lt;/a>。下载之后解压到&lt;code>/opt&lt;/code>并命名为&lt;code>jdk1.8&lt;/code>，整个路径看起来应该像：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl"># ls /opt/jdk1.8/ bin COPYRIGHT include javafx-src.zip jmc.txt jre legal lib LICENSE man README.html release src.zip THIRDPARTYLICENSEREADME-JAVAFX.txt THIRDPARTYLICENSEREADME.txt
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>然后配置环境，修改&lt;code>/etc/profile&lt;/code>，添加下面的语句到最后：&lt;/p>
@@ -55,7 +55,7 @@ alt="内容"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">#ls /opt/ruleapi
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">apiResult.php application.properties RuleApi.jar
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">然后需要把`apiResult.php`复制到typecho的根目录。
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">相关文件也已经上传云盘:[https://share.tama.guru/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject][7]
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">相关文件也已经上传云盘:[https://share.shiroko.one/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject][7]
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h4 id="修改ruleapi配置">修改ruleapi配置
 &lt;/h4>&lt;p>修改&lt;code>application.properties&lt;/code>，主要修改以下几项：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="n">server&lt;/span>&lt;span class="o">.&lt;/span>&lt;span class="n">port&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="mi">8080&lt;/span> &lt;span class="c1">#ruleapi运行的端口，如果8080被占用了就手动改。&lt;/span>
@@ -373,19 +373,19 @@ alt="打包"
 &lt;p>如无问题，即可进入账户设置和服务器链接的界面。&lt;/p>
 &lt;hr>
 &lt;p>安装完成后默认是所有人都能上传的，这可能会导致一些问题，因此最好是设置一个管理员群组：&lt;/p>
-&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc175c060a8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc175c060a8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>在设置中关闭游客上传和注册功能：&lt;/p>
-&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc17b76b256.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc17b76b256.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>接口打开留着以便后面使用。&lt;/p>
 &lt;hr>
 &lt;p>接入typecho：&lt;/p>
 &lt;p>&lt;a class="link" href="https://www.coldyun.cn/archives/140.html" target="_blank" rel="noopener"
 >typecho兰空（LskyPro）图床插件 - Cold' Blog (coldyun.cn)&lt;/a>在莫言的1.0版本插件基础上新增了对lskypro2.0版本的支持，直接到他的博客下载附件上传到typecho下的plugin安装即可。插件需要填写&lt;code>Api&lt;/code>和&lt;code>Token&lt;/code>两项，其中&lt;code>Token&lt;/code>与上面的接口有关，我们需要通过post的方式获得&lt;code>token&lt;/code>：此处使用&lt;a class="link" href="https://www.postman.com/" target="_blank" rel="noopener"
 >Postman&lt;/a>：&lt;/p>
-&lt;p>注册成功后在左侧的collections点击加号，在New Collection点击&lt;code>GET New Request&lt;/code>&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc19d910ed0.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
+&lt;p>注册成功后在左侧的collections点击加号，在New Collection点击&lt;code>GET New Request&lt;/code>&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc19d910ed0.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
 &lt;p>接下来在右侧把GET切换成POST：&lt;/p>
-&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc1a8d574f8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc1a8d574f8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>其中链接填写&lt;code>https://hostname/api/v1/tokens&lt;/code> hostname是你的lskypro服务安装域名。&lt;/p>
-&lt;p>key填写&lt;code>email&lt;/code>和&lt;code>password&lt;/code>后面的value为lskypro安装注册时填写的管理员邮箱和密码，之后点击Send，下方会提示：&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc1b5f8d671.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
+&lt;p>key填写&lt;code>email&lt;/code>和&lt;code>password&lt;/code>后面的value为lskypro安装注册时填写的管理员邮箱和密码，之后点击Send，下方会提示：&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc1b5f8d671.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
 &lt;p>此处即我们需要的token，填写进插件即可，后面就能正常使用了。&lt;/p>
 &lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]注意！如果提示500错误，极有可能是跨域设置问题，对于宝塔面板需要关掉防跨站攻击，对于lnmp需要进入&lt;/code>lnmp/tools&lt;code>目录执行&lt;/code>remove_open_basedir_restriction.sh&lt;code>，并输入图床源代码所在的目录，保存并执行&lt;/code>lnmp restart即可&lt;code>[/scode]&lt;/code>&lt;/p></description></item></channel></rss>

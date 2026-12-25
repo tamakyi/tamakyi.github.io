@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tamabox on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/tamabox.html</link><description>Recent content in Tamabox on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:45 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/tamabox/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.shiroko.one/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tamabox on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/tamabox.html</link><description>Recent content in Tamabox on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/tamabox/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad</title><link>https://blog.shiroko.one/record/tamabox-client-user.html</link><pubDate>Thu, 17 Dec 2026 10:32:54 +0800</pubDate><guid>https://blog.shiroko.one/record/tamabox-client-user.html</guid><description>&lt;img src="https://images.337845818.best/20250806/6b0378c33ae92cb2cc02a8a7bce5a2fa.webp" alt="Featured image of post 狼的提问箱客户端使用说明：Windows、Android 与 iPhone / iPad" />&lt;p>之所以做这个项目，是因为有用户提了一个很实际的需求：&lt;strong>偶尔登录后台时，不想每次都输一遍密码&lt;/strong>。于是就有了现在这套客户端方案——从网页后台导出一把长期设备密钥（&lt;code>.tbkey&lt;/code>），在客户端里免密进入自己的提问箱；常驻时有人提问就弹通知，点一下直接跳到那条提问，作为邮件提醒之外的补充。&lt;/p>
 &lt;p>经过这一轮的大规模调整，现在 &lt;strong>Windows 桌面版、Android 原生版和 iPhone / iPad（PWA）&lt;/strong> 都能用了。三端共用同一个服务端和账号：&lt;strong>Windows&lt;/strong> 常驻系统托盘，&lt;strong>Android&lt;/strong> 常驻通知栏，&lt;strong>iPhone / iPad&lt;/strong> 不用装安装包，用 Safari 把站点“添加到主屏幕”就能像 App 一样使用。&lt;/p>
 &lt;p>
 &lt;div class="post-img-view">
@@ -1100,7 +1100,7 @@ loading="lazy"
 alt="二维码自定义颜色"
 >
 底部加上了没什么用但是就想加上去的信息统计，至少看到数字有变化能盼我感受到:啊啊，原来还有人在用啊。。。&lt;/p>
-&lt;p>狼的提问箱：&lt;a class="link" href="https://box.tama.guru" target="_blank" rel="noopener"
+&lt;p>狼的提问箱：&lt;a class="link" href="https://box.shiroko.one" target="_blank" rel="noopener"
 >狼的提问箱&lt;/a> 欢迎访问和体验！&lt;/p>
 &lt;p>界面很简洁，很干净。&lt;/p>
 &lt;p>正如作者所说的“一个究极简洁的匿名问答箱。没有多余的社交元素，只是一问一答。不提醒，不打扰。你不需要下载 App，不需要绑定社交账号，甚至连邮箱都不需要是真的。”
@@ -1144,5 +1144,5 @@ loading="lazy"
 alt="2023-06-03T06:34:41.png"
 >
 如果你正好需要这样一个提问箱，不妨试试，有需要的话也可以自己搭建，最后，欢迎大家向我提问 ::acfun:1001::
-&lt;a class="link" href="https://box.tama.guru/_/tamakyi" target="_blank" rel="noopener"
+&lt;a class="link" href="https://box.shiroko.one/_/tamakyi" target="_blank" rel="noopener"
 >小狼的提问箱 - 狼的提问箱&lt;/a>&lt;/p></description></item></channel></rss>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>虚拟 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E8%99%9A%E6%8B%9F.html</link><description>Recent content in 虚拟 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:46 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E8%99%9A%E6%8B%9F/index.xml" rel="self" type="application/rss+xml"/><item><title>[好软推荐]Winlator 在安卓上运行exe程序的更好方案</title><link>https://blog.shiroko.one/software/Winlator.html</link><pubDate>Sun, 12 Nov 2023 13:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/Winlator.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post [好软推荐]Winlator 在安卓上运行exe程序的更好方案" />&lt;p>20250507注：建议直接用盖世游戏，相对更友好，详见
-&lt;a href="https://blog.tama.guru/record/gamehub.html">盖世游戏-意外好用的windows游戏模拟器&lt;/a>&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>虚拟 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E8%99%9A%E6%8B%9F.html</link><description>Recent content in 虚拟 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E8%99%9A%E6%8B%9F/index.xml" rel="self" type="application/rss+xml"/><item><title>[好软推荐]Winlator 在安卓上运行exe程序的更好方案</title><link>https://blog.shiroko.one/software/Winlator.html</link><pubDate>Sun, 12 Nov 2023 13:51:00 +0800</pubDate><guid>https://blog.shiroko.one/software/Winlator.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post [好软推荐]Winlator 在安卓上运行exe程序的更好方案" />&lt;p>20250507注：建议直接用盖世游戏，相对更友好，详见
+&lt;a href="https://blog.shiroko.one/record/gamehub.html">盖世游戏-意外好用的windows游戏模拟器&lt;/a>&lt;/p>
 &lt;p>从安卓4.x时代开始我便开始想着能不能在手机上运行一些电脑上的游戏，比如红色警戒还有某些Galgame，但是受制于当时的硬件机能，exgear这类的软件运行起来效果并不好，最直观的体现就是卡顿，或者就是直接跑不起来。网上流传的exgear版本非常多，就算放到现在实际体验下来也经常碰到这样那样的毛病。在体验了几天Winlator之后，感觉相对于exgear更稳定一些，偶尔有闪退（我用的鸿蒙4.0，不知道有没有这方面的关系），但还是挺不错的，出门在外想推点小游戏也不用带笨重的掌机了。&lt;/p>
 &lt;h3 id="项目地址">项目地址
 &lt;/h3>&lt;p>&lt;a class="link" href="https://github.com/brunodev85/winlator" target="_blank" rel="noopener"
@@ -9,8 +9,8 @@
 &lt;h3 id="安装方法">安装方法
 &lt;/h3>&lt;ul>
 &lt;li>直接到&lt;a class="link" href="https://github.com/brunodev85/winlator/releases" target="_blank" rel="noopener"
->Github&lt;/a>下载最新版本的安装包和对应数据包，如最新版本的是2.0，对应的数据包是main.2.com.winlator.obb，如果下载速度太慢，可以到&lt;a class="link" href="https://share.tama.guru/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator" target="_blank" rel="noopener"
->狼的共享盘&lt;/a>下载。（原版是英文的，但是不影响使用） 20240819更新7.1汉化整合包：&lt;a class="link" href="https://share.tama.guru/AliShare/Winlator_7.1_f63.apk" target="_blank" rel="noopener"
+>Github&lt;/a>下载最新版本的安装包和对应数据包，如最新版本的是2.0，对应的数据包是main.2.com.winlator.obb，如果下载速度太慢，可以到&lt;a class="link" href="https://share.shiroko.one/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator" target="_blank" rel="noopener"
+>狼的共享盘&lt;/a>下载。（原版是英文的，但是不影响使用） 20240819更新7.1汉化整合包：&lt;a class="link" href="https://share.shiroko.one/AliShare/Winlator_7.1_f63.apk" target="_blank" rel="noopener"
 >AliShare&lt;/a>&lt;/li>
 &lt;li>先安装Winlator2.0-UPDATED_f26.apk，安装完成后打开程序，会闪退并提示：&amp;ldquo;obb数据包不存在&amp;rdquo;，然后需要安装Solid Explorer这个文件管理器（很多文件管理器在安卓13之后就无法访问Android文件夹了，这会影响后续的操作），进入&lt;code>内部存储器&amp;gt;ANDROID&amp;gt;OBB&amp;gt;COM.WINLATOR&lt;/code>文件夹，把下载下来的main.2.com.winlator.obb复制到这里（过程中会提示是否允许授予允许管理所有文件的权限，这里选允许）。&lt;/li>
 &lt;li>重新打开Winlator程序，这时会提示正在安装正在安装obb映像，通常一分钟左右就完成了。&lt;/li>
@@ -84,8 +84,8 @@ alt="高级"
 配置完成后点击右下角的✔，返回到主界面找到刚刚生成的容器，选择右边的三个点点击运行容器就跑起来了。&lt;/p>
 &lt;h3 id="注意事项">注意事项
 &lt;/h3>&lt;ul>
-&lt;li>建议配置完成后安装&lt;a class="link" href="https://share.tama.guru/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator/setup.exe" target="_blank" rel="noopener"
->常见运行库包&lt;/a>以及&lt;a class="link" href="https://share.tama.guru/d/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator/Chs%20Fonts%28zh_CN%29.exe" target="_blank" rel="noopener"
+&lt;li>建议配置完成后安装&lt;a class="link" href="https://share.shiroko.one/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator/setup.exe" target="_blank" rel="noopener"
+>常见运行库包&lt;/a>以及&lt;a class="link" href="https://share.shiroko.one/d/AliDisk/%E8%BD%AF%E4%BB%B6%E5%88%86%E4%BA%AB/Winlator/Chs%20Fonts%28zh_CN%29.exe" target="_blank" rel="noopener"
 >中文字体补丁&lt;/a>，安装运行库需要10分钟左右时间，安装中文字体补丁时可能会提示需要安装Wine Geckc，按要求点击安装即可，如果WiFi下载慢建议用流量下载。
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2023/11/12/655066d472356.png">

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Record on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/record.html</link><description>Recent content in Record on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:46 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/record/index.xml" rel="self" type="application/rss+xml"/><item><title>[好软推荐] 盖世游戏-意外好用的windows游戏模拟器</title><link>https://blog.shiroko.one/record/gamehub.html</link><pubDate>Wed, 07 May 2025 00:26:00 +0800</pubDate><guid>https://blog.shiroko.one/record/gamehub.html</guid><description>&lt;img src="https://r2.337845818.best/tamabox/2025/07/02/686410ca3aae0.png" alt="Featured image of post [好软推荐] 盖世游戏-意外好用的windows游戏模拟器" />&lt;p>20260626更新：还真上线配置共享了，目前尝试了下8e5大部分旮旯给木都能运行。&lt;br>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Record on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/categories/record.html</link><description>Recent content in Record on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/categories/record/index.xml" rel="self" type="application/rss+xml"/><item><title>[好软推荐] 盖世游戏-意外好用的windows游戏模拟器</title><link>https://blog.shiroko.one/record/gamehub.html</link><pubDate>Wed, 07 May 2025 00:26:00 +0800</pubDate><guid>https://blog.shiroko.one/record/gamehub.html</guid><description>&lt;img src="https://r2.337845818.best/tamabox/2025/07/02/686410ca3aae0.png" alt="Featured image of post [好软推荐] 盖世游戏-意外好用的windows游戏模拟器" />&lt;p>20260626更新：还真上线配置共享了，目前尝试了下8e5大部分旮旯给木都能运行。&lt;br>
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://cloudpaste.0c99c40b475a65b393abaca3ca91731b.r2.cloudflarestorage.com/de6eec56729af82d3422742b3859f119.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;amp;X-Amz-Credential=b63a8e64f5981e223ca1fe95c25d4dcd%2F20260626%2Fapac%2Fs3%2Faws4_request&amp;amp;X-Amz-Date=20260626T070528Z&amp;amp;X-Amz-Expires=3600&amp;amp;X-Amz-Signature=be1349aa79f6ac10d42a9266fab7bccb4242aaeadbc8a112f6fbeceae3e7c02f&amp;amp;X-Amz-SignedHeaders=host&amp;amp;response-content-disposition=attachment%3B%20filename%3D%22de6eec56729af82d3422742b3859f119.jpg%22&amp;amp;response-content-type=image%2Fjpeg&amp;amp;x-id=GetObject">
 &lt;img src="https://cloudpaste.0c99c40b475a65b393abaca3ca91731b.r2.cloudflarestorage.com/de6eec56729af82d3422742b3859f119.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;amp;X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&amp;amp;X-Amz-Credential=b63a8e64f5981e223ca1fe95c25d4dcd%2F20260626%2Fapac%2Fs3%2Faws4_request&amp;amp;X-Amz-Date=20260626T070528Z&amp;amp;X-Amz-Expires=3600&amp;amp;X-Amz-Signature=be1349aa79f6ac10d42a9266fab7bccb4242aaeadbc8a112f6fbeceae3e7c02f&amp;amp;X-Amz-SignedHeaders=host&amp;amp;response-content-disposition=attachment%3B%20filename%3D%22de6eec56729af82d3422742b3859f119.jpg%22&amp;amp;response-content-type=image%2Fjpeg&amp;amp;x-id=GetObject" alt="配置分享" />
@@ -9,7 +9,7 @@ loading="lazy"
 alt="配置分享"
 >&lt;/p>
 &lt;h4 id="前言">前言
-&lt;/h4>&lt;p>放以前啊，如果要在手机上玩galgame，基本都要等krkr ons Artemis这类能够移植到多平台的引起。再后来出现了exgear、winlator等一系列模拟器，通过wine环境模拟windows运行的必要组件实现galgame的运行，但这类软件总是有一些问题，最常见的就是缺少运行库、没有中文字体等，需要自己手动打补丁，因此也有很多网友制作了“整合包”，比如&lt;a href="https://blog.tama.guru/software/Winlator">Winlator-在安卓上运行exe程序的更好方案&lt;/a>这里提供的7.1汉化整合包，能够满足部分游戏的运行要求。但是wine哪怕不同版本，不同系统也经常有一台手机能跑另一台又跑不了的情况，而这个盖世游戏能够提供不少环境组合，貌似是目前的最优解。&lt;/p>
+&lt;/h4>&lt;p>放以前啊，如果要在手机上玩galgame，基本都要等krkr ons Artemis这类能够移植到多平台的引起。再后来出现了exgear、winlator等一系列模拟器，通过wine环境模拟windows运行的必要组件实现galgame的运行，但这类软件总是有一些问题，最常见的就是缺少运行库、没有中文字体等，需要自己手动打补丁，因此也有很多网友制作了“整合包”，比如&lt;a href="https://blog.shiroko.one/software/Winlator">Winlator-在安卓上运行exe程序的更好方案&lt;/a>这里提供的7.1汉化整合包，能够满足部分游戏的运行要求。但是wine哪怕不同版本，不同系统也经常有一台手机能跑另一台又跑不了的情况，而这个盖世游戏能够提供不少环境组合，貌似是目前的最优解。&lt;/p>
 &lt;h4 id="软件介绍">软件介绍
 &lt;/h4>&lt;p>提起盖世大家应该多少听说过小鸡模拟器这东西，后面还做了手柄啥的，我手里的g3s从大一买到现在都还能用,个人对这个牌子还挺有好感的。
 那什么是盖世游戏？&lt;/p>
@@ -141,7 +141,7 @@ alt="你的眼眸命中我心头"
 &lt;li>需要注册才能使用（关键也没什么需要注册才能用的地方），有精神洁癖估计受不了&lt;/li>
 &lt;li>按国内软件的尿性保不齐啥时候就需要开始收费了&lt;/li>
 &lt;li>烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫&lt;/li>
-&lt;/ul></description></item><item><title>关于AcFun礼物统计网页的说明</title><link>https://blog.shiroko.one/record/acfun-gift-count.html</link><pubDate>Sun, 04 May 2025 04:11:00 +0800</pubDate><guid>https://blog.shiroko.one/record/acfun-gift-count.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 关于AcFun礼物统计网页的说明" />&lt;p>服务地址：&lt;a class="link" href="http://acfun.tama.guru/acfun-tools/acfun-gift.html" target="_blank" rel="noopener"
+&lt;/ul></description></item><item><title>关于AcFun礼物统计网页的说明</title><link>https://blog.shiroko.one/record/acfun-gift-count.html</link><pubDate>Sun, 04 May 2025 04:11:00 +0800</pubDate><guid>https://blog.shiroko.one/record/acfun-gift-count.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 关于AcFun礼物统计网页的说明" />&lt;p>服务地址：&lt;a class="link" href="http://acfun.shiroko.one/acfun-tools/acfun-gift.html" target="_blank" rel="noopener"
 >AcFun礼物统计&lt;/a>&lt;/p>
 &lt;p>注意！！！网站不需要你提供账号密码或cookie等隐私信息，网站也不存储用户提供的任何信息，请做好个人隐私保护！！！&lt;/p>
 &lt;h4 id="前言">前言
@@ -552,9 +552,9 @@ alt="资产管理"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">cat &lt;span class="s">&amp;lt;&amp;lt;EOF
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s">&amp;lt;/div&amp;gt;
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s">&amp;lt;div class=&amp;#39;footer&amp;#39;&amp;gt;
-&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> &amp;lt;a href=&amp;#34;https://blog.tama.guru&amp;#34;&amp;gt;公告板&amp;lt;/a&amp;gt; |
-&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> &amp;lt;a href=&amp;#34;https://box.tama.guru&amp;#34;&amp;gt;提问箱&amp;lt;/a&amp;gt; |
-&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> &amp;lt;a href=&amp;#34;https://share.tama.guru&amp;#34;&amp;gt;盘&amp;lt;/a&amp;gt;
+&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> &amp;lt;a href=&amp;#34;https://blog.shiroko.one&amp;#34;&amp;gt;公告板&amp;lt;/a&amp;gt; |
+&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> &amp;lt;a href=&amp;#34;https://box.shiroko.one&amp;#34;&amp;gt;提问箱&amp;lt;/a&amp;gt; |
+&lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s"> &amp;lt;a href=&amp;#34;https://share.shiroko.one&amp;#34;&amp;gt;盘&amp;lt;/a&amp;gt;
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s">&amp;lt;/div&amp;gt;
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s">&amp;lt;/body&amp;gt;&amp;lt;/html&amp;gt;
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="s">EOF&lt;/span>
@@ -879,7 +879,7 @@ alt="资产管理"
 loading="lazy"
 alt="主界面"
 >
-是的，又搭怪东西了，这次上线的是&lt;a class="link" href="https://diary.tama.guru/diary" target="_blank" rel="noopener"
+是的，又搭怪东西了，这次上线的是&lt;a class="link" href="https://diary.shiroko.one/diary" target="_blank" rel="noopener"
 >日记&lt;/a>。
 搭这玩意完全是因为昨晚上准备睡觉前突发奇想，我要不要记一下每天的生活和杂事，省得哪天突然会忘记什么重要的事情。但是日记这东西属于是比较隐私的东西，肯定不能直接往博客里扔，一是时间一长不打理后台会变得乱糟糟的，另一方面我不可能每次都要给文章上密码，就为了写几个字，那样太费劲了。我也曾想过去应用商店找一些APP，但很多都只提供云端备份服务，没办法本地导出，这意味着我需要注册一个账号，提供邮箱甚至手机号等信息，然后还要把我那些屁话上传，反正我是有点精神洁癖，不希望我比较隐私的数据不被自己管控。当然，最重要的一点是&lt;del>鸿蒙Next用户没那么多选择&lt;/del>。所以，我的需求就成了：&lt;/p>
 &lt;ul>
@@ -1313,10 +1313,10 @@ export DP_Key=&amp;ldquo;QWERTYUIOPASADFGHJKL&amp;rdquo;
 acme.sh &amp;ndash;register-account -m &lt;a class="link" href="mailto:your@zerosslaccount.com" >your@zerosslaccount.com&lt;/a> &amp;ndash;server zerossl
 这里会生成一个&lt;code>ACCOUNT_THUMBPRINT&lt;/code>，一般用不到，可以忽略。
 到此就可以进行证书申请操作了：
-比如我要申请的证书域名是&lt;code>*.tama.guru&lt;/code>，那么需要执行：
-acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.tama.guru -d tama.guru
+比如我要申请的证书域名是&lt;code>*.shiroko.one&lt;/code>，那么需要执行：
+acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.shiroko.one -d tama.guru
 如果执行过程中报错可以执行：
-acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.tama.guru -d tama.guru &amp;ndash;debug
+acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.shiroko.one -d tama.guru &amp;ndash;debug
 来检查是什么步骤报错。
 如果没有任何错误，目录结构应该如下：&lt;/p>
 &lt;pre>&lt;code>-********- 8 root root 187 May 20 17:17 .
@@ -1330,9 +1330,9 @@ acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.tama.guru -d tama.guru &amp;
 -********- 1 root root 221 May 20 17:17 fetch.sh
 -********- 1 root root 393 May 20 16:56 http.header
 -********- 2 root root 4096 May 20 16:29 notify
--********- 2 root root 162 May 20 16:56 '*.tama.guru_ecc'
+-********- 2 root root 162 May 20 16:56 '*.shiroko.one_ecc'
 &lt;/code>&lt;/pre>
-&lt;p>我们的证书就保存在&lt;code>'*.tama.guru_ecc'&lt;/code>内，配置&lt;code>*.tama.guru.key&lt;/code>和&lt;code>fullchain.cer&lt;/code>到nginx/apache上即可。&lt;/p>
+&lt;p>我们的证书就保存在&lt;code>'*.shiroko.one_ecc'&lt;/code>内，配置&lt;code>*.shiroko.one.key&lt;/code>和&lt;code>fullchain.cer&lt;/code>到nginx/apache上即可。&lt;/p>
 &lt;h3 id="自动化">自动化
 &lt;/h3>&lt;p>根据上面的步骤基本上就知道自动化脚本怎么写了:
 # nano /root/.acme.sh/autocert.sh&lt;/p>
@@ -1341,7 +1341,7 @@ cd /root/.acme.sh #根据acme安装路径选择
 export DP_Id=&amp;quot;XXXXXX&amp;quot;
 export DP_Key=&amp;quot;QWERTYUIOPASADFGHJKL&amp;quot;
 #./acme.sh --register-account -m your@zerosslaccount.com --server zerossl
-./acme.sh --dns dns_dp --issue -d *.tama.guru -d tama.guru
+./acme.sh --dns dns_dp --issue -d *.shiroko.one -d tama.guru
 &lt;/code>&lt;/pre>
 &lt;p>然后添加到crontab:
 0 23 1 * * sh nano /root/.acme.sh/autocert.sh #每月1号的23点执行以上脚本
@@ -2365,7 +2365,7 @@ Time Connected:00:01
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="nx">module&lt;/span>&lt;span class="p">.&lt;/span>&lt;span class="nx">exports&lt;/span> &lt;span class="o">=&lt;/span> &lt;span class="nx">Application&lt;/span>&lt;span class="p">({&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="nx">plugins&lt;/span>&lt;span class="o">:&lt;/span> &lt;span class="p">[],&lt;/span>
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="c1">//secureDomains: &amp;#39;*.tama.guru&amp;#39;,
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="c1">//secureDomains: &amp;#39;*.shiroko.one&amp;#39;,
 &lt;/span>&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="c1">&lt;/span> &lt;span class="nx">COMMENT_AUDIT&lt;/span>&lt;span class="o">:&lt;/span> &lt;span class="kc">true&lt;/span>&lt;span class="p">,&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="nx">forbiddenWords&lt;/span>&lt;span class="o">:&lt;/span> &lt;span class="p">[&lt;/span>&lt;span class="s1">&amp;#39;***&amp;#39;&lt;/span>&lt;span class="p">,&lt;/span> &lt;span class="s1">&amp;#39;***&amp;#39;&lt;/span>&lt;span class="p">],&lt;/span>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="p">});&lt;/span>
@@ -3517,10 +3517,10 @@ alt="php访问测试"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>修改成&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">extension=/usr/lib/php/modules/mysqli.so
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>重启php-fpm服务即可正常运行。&lt;/p></description></item><item><title>使用ruleproject搭建自己的typecho程序客户端</title><link>https://blog.shiroko.one/record/ruleproject.html</link><pubDate>Fri, 17 Nov 2023 23:12:00 +0800</pubDate><guid>https://blog.shiroko.one/record/ruleproject.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 使用ruleproject搭建自己的typecho程序客户端" />&lt;p>卧槽牛皮，这东西牛啊！通过这个教程已经成功弄出了安卓端apk并正常使用！
-本站安卓客户端：&lt;a class="link" href="https://share.tama.guru/d/App/Android/latest_release.apk" target="_blank" rel="noopener"
->https://share.tama.guru/d/App/Android/latest_release.apk&lt;/a>
-&lt;/br>本站自签证iOS端：&lt;a class="link" href="https://share.tama.guru/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig" target="_blank" rel="noopener"
->https://share.tama.guru/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig&lt;/a>&lt;/p>
+本站安卓客户端：&lt;a class="link" href="https://share.shiroko.one/d/App/Android/latest_release.apk" target="_blank" rel="noopener"
+>https://share.shiroko.one/d/App/Android/latest_release.apk&lt;/a>
+&lt;/br>本站自签证iOS端：&lt;a class="link" href="https://share.shiroko.one/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig" target="_blank" rel="noopener"
+>https://share.shiroko.one/d/App/iOS/%E7%8B%BC%E7%9A%84%E5%85%AC%E5%91%8A%E6%9D%BF.mobileconfig&lt;/a>&lt;/p>
 &lt;h3 id="介绍">介绍
 &lt;/h3>&lt;p>RuleApi，基于typecho正式版数据库，使用JAVA语言Springboot框架，整合redis缓存数据库，COS、OSS对象存储，是目前typecho程序功能最全，接口最完善，用户体验最好，且性能最佳的API程序。集成了用户模块（登陆，注册，邮箱验证，用户查询，用户修改），文章模块，评论模块，分类模块，和上传模块（三合一上传方式，OSS，COS，本地上传均可），在安装完成后，可以进一步扩展typecho网站的功能，并实现更强大的性能，更全面的应用范围。&lt;/p>
 &lt;h3 id="截图">截图
@@ -3549,7 +3549,7 @@ alt="内容"
 &lt;/h4>&lt;p>基本上可以参考官方项目的说明，官方提供centos使用的&lt;a class="link" href="http://shell.ruletree.club/ruleapi.sh" target="_blank" rel="noopener"
 >一键脚本&lt;/a>，因为我用的debian，用的是手动安装。以下操作也是基础手动安装。&lt;/p>
 &lt;h4 id="安装依赖环境">安装依赖环境
-&lt;/h4>&lt;p>首先是JAVA，官方建议安装8u311版本，可以去网上找，也可以使用我下载下来的&lt;a class="link" href="https://share.tama.guru/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject/java" target="_blank" rel="noopener"
+&lt;/h4>&lt;p>首先是JAVA，官方建议安装8u311版本，可以去网上找，也可以使用我下载下来的&lt;a class="link" href="https://share.shiroko.one/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject/java" target="_blank" rel="noopener"
 >文件&lt;/a>。下载之后解压到&lt;code>/opt&lt;/code>并命名为&lt;code>jdk1.8&lt;/code>，整个路径看起来应该像：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl"># ls /opt/jdk1.8/ bin COPYRIGHT include javafx-src.zip jmc.txt jre legal lib LICENSE man README.html release src.zip THIRDPARTYLICENSEREADME-JAVAFX.txt THIRDPARTYLICENSEREADME.txt
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>然后配置环境，修改&lt;code>/etc/profile&lt;/code>，添加下面的语句到最后：&lt;/p>
@@ -3568,7 +3568,7 @@ alt="内容"
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">#ls /opt/ruleapi
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">apiResult.php application.properties RuleApi.jar
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">然后需要把`apiResult.php`复制到typecho的根目录。
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">相关文件也已经上传云盘:[https://share.tama.guru/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject][7]
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">相关文件也已经上传云盘:[https://share.shiroko.one/%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD%EF%BC%88%E4%BB%93%E5%BA%93%EF%BC%89/ruleproject][7]
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h4 id="修改ruleapi配置">修改ruleapi配置
 &lt;/h4>&lt;p>修改&lt;code>application.properties&lt;/code>，主要修改以下几项：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span class="line">&lt;span class="cl">&lt;span class="n">server&lt;/span>&lt;span class="o">.&lt;/span>&lt;span class="n">port&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="mi">8080&lt;/span> &lt;span class="c1">#ruleapi运行的端口，如果8080被占用了就手动改。&lt;/span>
@@ -6115,7 +6115,7 @@ loading="lazy"
 alt="二维码自定义颜色"
 >
 底部加上了没什么用但是就想加上去的信息统计，至少看到数字有变化能盼我感受到:啊啊，原来还有人在用啊。。。&lt;/p>
-&lt;p>狼的提问箱：&lt;a class="link" href="https://box.tama.guru" target="_blank" rel="noopener"
+&lt;p>狼的提问箱：&lt;a class="link" href="https://box.shiroko.one" target="_blank" rel="noopener"
 >狼的提问箱&lt;/a> 欢迎访问和体验！&lt;/p>
 &lt;p>界面很简洁，很干净。&lt;/p>
 &lt;p>正如作者所说的“一个究极简洁的匿名问答箱。没有多余的社交元素，只是一问一答。不提醒，不打扰。你不需要下载 App，不需要绑定社交账号，甚至连邮箱都不需要是真的。”
@@ -6159,13 +6159,13 @@ loading="lazy"
 alt="2023-06-03T06:34:41.png"
 >
 如果你正好需要这样一个提问箱，不妨试试，有需要的话也可以自己搭建，最后，欢迎大家向我提问 ::acfun:1001::
-&lt;a class="link" href="https://box.tama.guru/_/tamakyi" target="_blank" rel="noopener"
+&lt;a class="link" href="https://box.shiroko.one/_/tamakyi" target="_blank" rel="noopener"
 >小狼的提问箱 - 狼的提问箱&lt;/a>&lt;/p></description></item><item><title>在技嘉B550M上成功点亮并使用（但不完美）DG1教程</title><link>https://blog.shiroko.one/record/dg1_with_b550m.html</link><pubDate>Wed, 10 May 2023 23:24:00 +0800</pubDate><guid>https://blog.shiroko.one/record/dg1_with_b550m.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post 在技嘉B550M上成功点亮并使用（但不完美）DG1教程" />&lt;p>先上结果：
 &lt;img src="https://r2.337845818.best/oss-to-r2/2023/05/10/645bafc914fe4.png" alt="image0" loading="lazy" style="max-width: 100%; height: auto;">
 所以网上关于这张卡无法在AMD的平台上跑这个说法基本上宣告破产了&amp;hellip;&amp;hellip;
 但是在我B550M这个平台上安装上这卡并不容易，不仅是兼容性层面，还有物理层面问题（我的主卡3060ti实在是太大，直接把两个PCIe口占据了。。。而直接用PCIe延长线也是因为底座过高而无法安装。
 接下来说说装这张卡碰到的坑。
-大前提肯定是把ResizeBAR打开了，详情看之前的文章：&lt;a href="https://blog.tama.guru/record/3060ti_vbiosupdate_sizebar">记一次VBios的升级和resize bar的开启&lt;/a>
+大前提肯定是把ResizeBAR打开了，详情看之前的文章：&lt;a href="https://blog.shiroko.one/record/3060ti_vbiosupdate_sizebar">记一次VBios的升级和resize bar的开启&lt;/a>
 首先我是插在A320M+2200G平台上的（这是NAS机，之前我想把这做推流机），插上去之后显示无输出，但是PiKVM能看到硬盘灯在闪烁，判断系统是正常运行了，于是从远程桌面进去发现能正常，安装驱动之后能够正确识别型号（设备管理器中有一个PCI设备一直显示无驱动且找不到驱动），发现NDI推流延迟较高，故放弃，转战主机。
 主机上主显卡是3060TI，这玩意非常的大，大到把主板底部的大多数接口都盖住了。
 &lt;img src="https://r2.337845818.best/oss-to-r2/2023/05/10/645bb1d9637ac.png" alt="image1" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
@@ -6416,7 +6416,7 @@ loading="lazy"
 alt="2023-04-19T14:34:51.png"
 >
 大概就长这样，一个USB口，四个串口，一个SIM卡槽，一个天线接口，没了。
-在WIN下直接插上会直接当作USB网卡使用，但是任务管理器下面的&lt;code>AT Interface&lt;/code>和&lt;code>Diag Interface&lt;/code>会有感叹号，这意味着无法进行AT指令交互，也就只能当作一块无线网卡使用。只需要把&lt;a class="link" href="https://share.tama.guru/LocalShare/GitCode/EC200A%E9%A9%B1%E5%8A%A8.rar" target="_blank" rel="noopener"
+在WIN下直接插上会直接当作USB网卡使用，但是任务管理器下面的&lt;code>AT Interface&lt;/code>和&lt;code>Diag Interface&lt;/code>会有感叹号，这意味着无法进行AT指令交互，也就只能当作一块无线网卡使用。只需要把&lt;a class="link" href="https://share.shiroko.one/LocalShare/GitCode/EC200A%E9%A9%B1%E5%8A%A8.rar" target="_blank" rel="noopener"
 >这个驱动&lt;/a>打上就正常了。
 先不管WIN下使用AT怎样怎样，买这块板子的初衷就是给树莓派用的，然后我就把板子拔下来插树莓派上了。
 先说下环境，因为我要用到pikvm，所以使用的系统是魔改的archlinuxarm，内核版本&lt;code>5.15.68-3-rpi-ARCH&lt;/code>。
@@ -7099,8 +7099,8 @@ alt="2022-11-26T17:15:01.png"
 &lt;hr>
 &lt;p>上面的作者整合包Github被DMCA了，目前可以考虑&lt;a class="link" href="https://github.com/Yuanbanba/Atmosphere" target="_blank" rel="noopener"
 >https://github.com/Yuanbanba/Atmosphere&lt;/a>这个版本，更新方法一样，保留好SD卡内的Emutendo和Nentendo文件夹（如果没有了也不要紧），其他删掉，再把整合包解压覆盖到SD卡根目录，此包支持系统版本为最高17.0.1，更新方法和上面一样。
-为避免惨剧再次发生，以上文件已在云盘做备份：&lt;a class="link" href="https://share.tama.guru/AliDisk/Switch_Games/ROM/17.0.1" target="_blank" rel="noopener"
->https://share.tama.guru/AliDisk/Switch_Games/ROM/17.0.1&lt;/a>&lt;/p></description></item><item><title>Win11安装优化那些事</title><link>https://blog.shiroko.one/record/win11_new_setup.html</link><pubDate>Sun, 06 Nov 2022 23:08:00 +0800</pubDate><guid>https://blog.shiroko.one/record/win11_new_setup.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post Win11安装优化那些事" />&lt;p>坚持了大半年的WIN10今天终于因为不明原因无法启动了（开机无限转圈圈，进入修复模式修复失败无解），于是干脆就把系统换成Win11。自从上次直接从10升11出现一堆bug之后，&lt;del>以及我对阿三一直以来抱有的一种不信任感&lt;/del>让我这半年基本没摸过11，这次就全新安装，给它个面子，看看它能不能给我个面子。&lt;/p>
+为避免惨剧再次发生，以上文件已在云盘做备份：&lt;a class="link" href="https://share.shiroko.one/AliDisk/Switch_Games/ROM/17.0.1" target="_blank" rel="noopener"
+>https://share.shiroko.one/AliDisk/Switch_Games/ROM/17.0.1&lt;/a>&lt;/p></description></item><item><title>Win11安装优化那些事</title><link>https://blog.shiroko.one/record/win11_new_setup.html</link><pubDate>Sun, 06 Nov 2022 23:08:00 +0800</pubDate><guid>https://blog.shiroko.one/record/win11_new_setup.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-book.webp" alt="Featured image of post Win11安装优化那些事" />&lt;p>坚持了大半年的WIN10今天终于因为不明原因无法启动了（开机无限转圈圈，进入修复模式修复失败无解），于是干脆就把系统换成Win11。自从上次直接从10升11出现一堆bug之后，&lt;del>以及我对阿三一直以来抱有的一种不信任感&lt;/del>让我这半年基本没摸过11，这次就全新安装，给它个面子，看看它能不能给我个面子。&lt;/p>
 &lt;p>[scode type=&amp;ldquo;lblue&amp;rdquo;]安装信息[/scode]
 使用的是22H2的消费者版本镜像。安装选择的是Win11专业工作站版。
 磁力链：&lt;code>magnet:?xt=urn:btih:85730cfa4be6b8c3e655d76becc2f6d32f261ce4&amp;amp;dn=zh-cn_windows_11_business_editions_version_22h2_updated_oct_2022_x64_dvd_b4e3a4f8.iso&amp;amp;xl=5515886592&lt;/code>&lt;/p>
@@ -7156,7 +7156,7 @@ alt="2022-11-06T15:08:26.png"
 &lt;p>[tag type=&amp;ldquo;info&amp;rdquo;]“圈子”是什么？[/tag]
 这是一个Typecho上的插件，能够实现类似twitter或者广场的效果，目前本站圈子部分开放注册。
 [tag type=&amp;ldquo;info&amp;rdquo;]我该如何注册？是否需要实名？[/tag]
-只需要到&lt;a class="link" href="https://blog.tama.guru/guest?auth=signup" target="_blank" rel="noopener"
+只需要到&lt;a class="link" href="https://blog.shiroko.one/guest?auth=signup" target="_blank" rel="noopener"
 >这里&lt;/a>像一般网站那样填写信息就行了，请确认电子邮箱是正确的，因为涉及到消息提醒、账号找回都需要通过注册时使用的邮箱。本站不需要填写任何关于实名的信息，如果有，那么你可能碰到骗子了。
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2022/10/22/63539c332a3a0.png">
@@ -7762,7 +7762,7 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">[/block]
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">[/column]
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>OneCirclePro插件和handsome静态资源切换到国内服务器</title><link>https://blog.shiroko.one/record/OneCirclePro-jscss.html</link><pubDate>Mon, 11 Jul 2022 22:52:00 +0800</pubDate><guid>https://blog.shiroko.one/record/OneCirclePro-jscss.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post OneCirclePro插件和handsome静态资源切换到国内服务器" />&lt;p>体验了几天这个主题，发现资源加载是真的离谱，动不动10s+：&lt;/p>
-&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc370ea8a47.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc370ea8a47.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>于是就想着把部分静态资源扔国内来了。&lt;/p>
 &lt;p>直接把包内&lt;code>themeCore\themes\default\statics&lt;/code>打包上传到国内服务器搭建的网站目录下，最好和其他资源间隔开来，比如&lt;code>https://hostname/cdn/OneCircle/&lt;/code>，然后修改&lt;code>themeCore/themes/default/apps/main/content.phtml&lt;/code>和&lt;code>themeCore/themes/default/apps/cpanel/content_nosidebar.phtml&lt;/code>把&lt;code>{%config theme_url%}&lt;/code>替换成&lt;code>https://hostname/cdn/OneCircle/&lt;/code>，再刷新即可。&lt;/p>
 &lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]注意！部分资源位于&lt;/code>themeCore\themes\default\apps\cpanel\statics&lt;code>下，此部分资源和上面的不一样，也需要提取到国内服务器上并进行替换。（说的就是你！&lt;/code>themeCore/themes/default/apps/cpanel/content_nosidebar.phtml&lt;code> 你mua的！）[/scode]&lt;/code>&lt;/p>
@@ -7825,20 +7825,20 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 &lt;p>如无问题，即可进入账户设置和服务器链接的界面。&lt;/p>
 &lt;hr>
 &lt;p>安装完成后默认是所有人都能上传的，这可能会导致一些问题，因此最好是设置一个管理员群组：&lt;/p>
-&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc175c060a8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc175c060a8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>在设置中关闭游客上传和注册功能：&lt;/p>
-&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc17b76b256.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc17b76b256.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>接口打开留着以便后面使用。&lt;/p>
 &lt;hr>
 &lt;p>接入typecho：&lt;/p>
 &lt;p>&lt;a class="link" href="https://www.coldyun.cn/archives/140.html" target="_blank" rel="noopener"
 >typecho兰空（LskyPro）图床插件 - Cold' Blog (coldyun.cn)&lt;/a>在莫言的1.0版本插件基础上新增了对lskypro2.0版本的支持，直接到他的博客下载附件上传到typecho下的plugin安装即可。插件需要填写&lt;code>Api&lt;/code>和&lt;code>Token&lt;/code>两项，其中&lt;code>Token&lt;/code>与上面的接口有关，我们需要通过post的方式获得&lt;code>token&lt;/code>：此处使用&lt;a class="link" href="https://www.postman.com/" target="_blank" rel="noopener"
 >Postman&lt;/a>：&lt;/p>
-&lt;p>注册成功后在左侧的collections点击加号，在New Collection点击&lt;code>GET New Request&lt;/code>&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc19d910ed0.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
+&lt;p>注册成功后在左侧的collections点击加号，在New Collection点击&lt;code>GET New Request&lt;/code>&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc19d910ed0.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
 &lt;p>接下来在右侧把GET切换成POST：&lt;/p>
-&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc1a8d574f8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
+&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc1a8d574f8.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">
 &lt;p>其中链接填写&lt;code>https://hostname/api/v1/tokens&lt;/code> hostname是你的lskypro服务安装域名。&lt;/p>
-&lt;p>key填写&lt;code>email&lt;/code>和&lt;code>password&lt;/code>后面的value为lskypro安装注册时填写的管理员邮箱和密码，之后点击Send，下方会提示：&lt;img src="https://pic.tama.guru/i/2022/07/11/62cc1b5f8d671.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
+&lt;p>key填写&lt;code>email&lt;/code>和&lt;code>password&lt;/code>后面的value为lskypro安装注册时填写的管理员邮箱和密码，之后点击Send，下方会提示：&lt;img src="https://pic.shiroko.one/i/2022/07/11/62cc1b5f8d671.png" alt="请输入图片描述" loading="lazy" style="max-width: 100%; height: auto;">&lt;/p>
 &lt;p>此处即我们需要的token，填写进插件即可，后面就能正常使用了。&lt;/p>
 &lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]注意！如果提示500错误，极有可能是跨域设置问题，对于宝塔面板需要关掉防跨站攻击，对于lnmp需要进入&lt;/code>lnmp/tools&lt;code>目录执行&lt;/code>remove_open_basedir_restriction.sh&lt;code>，并输入图床源代码所在的目录，保存并执行&lt;/code>lnmp restart即可&lt;code>[/scode]&lt;/code>&lt;/p></description></item><item><title>handsome美化记录</title><link>https://blog.shiroko.one/record/handsome-modify.html</link><pubDate>Sun, 10 Jul 2022 20:20:00 +0800</pubDate><guid>https://blog.shiroko.one/record/handsome-modify.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post handsome美化记录" />&lt;p>&lt;code>[scode type=&amp;quot;yellow&amp;quot;]此处备份handsome主题一些自定义的教程：[/scode]&lt;/code>&lt;/p>
 &lt;ul>
@@ -7905,7 +7905,7 @@ cover：（选填）外链网站的介绍图片地址&lt;/p>
 >Suwayomi/Tachidesk-Server: A rewrite of Tachiyomi for the Desktop (github.com)&lt;/a>&lt;/li>
 &lt;/ul></description></item><item><title>添加acfun直播的颜文字（仅针对handsome主题）</title><link>https://blog.shiroko.one/record/aclive-emotion.html</link><pubDate>Thu, 07 Jul 2022 00:59:00 +0800</pubDate><guid>https://blog.shiroko.one/record/aclive-emotion.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post 添加acfun直播的颜文字（仅针对handsome主题）" />&lt;p>很简单，直接把对应文件替换掉就好。
 后续会把ac娘也接入。
-[hide]https://blog.tama.guru/usr/themes/handsome/usr/OwO.json[/hide]&lt;/p>
+[hide]https://blog.shiroko.one/usr/themes/handsome/usr/OwO.json[/hide]&lt;/p>
 &lt;p>PS:AC娘图标包也已经实装
 只需要把[hide]https://cdn.aixifan.com/dotnet/20130418/project/emot/package2.0/acfun_emoji.zip[/hide]下载到服务器解压并将压缩包下&lt;code>图片集&lt;/code>文件夹移动到&lt;code>usr/themes/handsome/assets/img/emotion&lt;/code>改名为&lt;code>acfun&lt;/code>再用上面的文件替换即可。&lt;/p>
 &lt;p>如果觉得显示的表情过大了，可以在主题设置中的自定义css添加：&lt;/p>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pages on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/page.html</link><description>Recent content in Pages on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 29 Aug 2025 17:19:13 +0800</lastBuildDate><atom:link href="https://blog.shiroko.one/page/index.xml" rel="self" type="application/rss+xml"/><item><title>Archives | 档案</title><link>https://blog.shiroko.one/archives.html</link><pubDate>Tue, 28 May 2019 00:00:00 +0800</pubDate><guid>https://blog.shiroko.one/archives.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post Archives | 档案" /></description></item><item><title>About | 关于</title><link>https://blog.shiroko.one/about-%E5%85%B3%E4%BA%8E.html</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://blog.shiroko.one/about-%E5%85%B3%E4%BA%8E.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post About | 关于" />&lt;p>欢迎来到狼的公告板！&lt;br>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pages on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/page.html</link><description>Recent content in Pages on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 18:33:29 +0800</lastBuildDate><atom:link href="https://blog.shiroko.one/page/index.xml" rel="self" type="application/rss+xml"/><item><title>Archives | 档案</title><link>https://blog.shiroko.one/archives.html</link><pubDate>Tue, 28 May 2019 00:00:00 +0800</pubDate><guid>https://blog.shiroko.one/archives.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post Archives | 档案" /></description></item><item><title>About | 关于</title><link>https://blog.shiroko.one/about-%E5%85%B3%E4%BA%8E.html</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://blog.shiroko.one/about-%E5%85%B3%E4%BA%8E.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-mist.webp" alt="Featured image of post About | 关于" />&lt;p>欢迎来到狼的公告板！&lt;br>
 本站主要分享我的一些乱七八糟的奇思妙想，以及到处旅游的所见所闻，如果博客里的废话能够对你有用处，那再好不过了。&lt;br>
 本站经历过WordPress、typecho到现在的hugo三个时期，一些文章因为服务器原因或者实在不堪入目已经被删除。&lt;br>
 改用hugo也是因为觉得静态博客更存粹，更适合我，花里胡哨才是好的时代已经过去了。&lt;del>当然最重要的是github+vercel方案不用占用服务器资源。&lt;/del>&lt;br>
@@ -7,7 +7,7 @@
 &lt;li>Github:https://github.com/tamakyi&lt;/li>
 &lt;li>Mail:tamabox#tama.guru,#替换为@&lt;/li>
 &lt;li>QQ群:http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&amp;amp;k=rRy9g5XY34LIzOITGGmQHjX6BIICFpam&amp;amp;authKey=EjyNjp60KyG8BtKZGN8BXJaf1jl8okkCcUhVF2zAnGPRjhvuSdopnVqOSfSymnGg&amp;amp;noverify=0&amp;amp;group_code=777163254&lt;/li>
-&lt;li>提问箱:https://box.tama.guru/_/tamakyi&lt;br>
+&lt;li>提问箱:https://box.shiroko.one/_/tamakyi&lt;br>
 你也可以直接在这个页面下面评论，有消息推送的。&lt;/li>
 &lt;/ul></description></item><item><title>Links | 链接</title><link>https://blog.shiroko.one/links-%E9%93%BE%E6%8E%A5.html</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://blog.shiroko.one/links-%E9%93%BE%E6%8E%A5.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-lake.webp" alt="Featured image of post Links | 链接" />&lt;p>To use this feature, add &lt;code>links&lt;/code> section to frontmatter.&lt;/p>
 &lt;p>This page&amp;rsquo;s frontmatter:&lt;/p>
@@ -32,26 +32,26 @@ height: 100px;
 &lt;/style>
 &lt;table>
 &lt;tr>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/nanning.html">南宁&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/liuzhou.html">柳州&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/guilin.html">桂林&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/beihai.html">北海&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/nanning.html">南宁&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/liuzhou.html">柳州&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/guilin.html">桂林&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/beihai.html">北海&lt;/a>&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/yulin.html">玉林&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/wuzhou.html">梧州&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/qinzou.html">钦州&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/baise.html">百色&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/yulin.html">玉林&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/wuzhou.html">梧州&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/qinzou.html">钦州&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/baise.html">百色&lt;/a>&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/hezhou.html">贺州&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/guigang.html">贵港&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/hechi.html">河池&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/fangchenggang.html">防城港&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/hezhou.html">贺州&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/guigang.html">贵港&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/hechi.html">河池&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/fangchenggang.html">防城港&lt;/a>&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/laibin.html">来宾&lt;/a>&lt;/td>
-&lt;td align="center">&lt;a href="https://blog.tama.guru/travel/guangxi/chongzuo.html">崇左&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/laibin.html">来宾&lt;/a>&lt;/td>
+&lt;td align="center">&lt;a href="https://blog.shiroko.one/travel/guangxi/chongzuo.html">崇左&lt;/a>&lt;/td>
 &lt;td>&lt;/td>
 &lt;td>&lt;/td>
 &lt;/tr>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>阿里云 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E9%98%BF%E9%87%8C%E4%BA%91.html</link><description>Recent content in 阿里云 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:45 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E9%98%BF%E9%87%8C%E4%BA%91/index.xml" rel="self" type="application/rss+xml"/><item><title>使用acme.sh申请通配ssl证书</title><link>https://blog.shiroko.one/record/acme-sh_zerossl.html</link><pubDate>Mon, 20 May 2024 21:04:00 +0800</pubDate><guid>https://blog.shiroko.one/record/acme-sh_zerossl.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 使用acme.sh申请通配ssl证书" />&lt;p>从今年3-4月起，国内主流的域名平台都开始把原来一年期的免费证书调整成三个月（参见：&lt;a class="link" href="https://help.aliyun.com/zh/ssl-certificate/user-guide/upgrade-a-free-certificate-upgrade-a-free-certificate" target="_blank" rel="noopener"
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>阿里云 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E9%98%BF%E9%87%8C%E4%BA%91.html</link><description>Recent content in 阿里云 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E9%98%BF%E9%87%8C%E4%BA%91/index.xml" rel="self" type="application/rss+xml"/><item><title>使用acme.sh申请通配ssl证书</title><link>https://blog.shiroko.one/record/acme-sh_zerossl.html</link><pubDate>Mon, 20 May 2024 21:04:00 +0800</pubDate><guid>https://blog.shiroko.one/record/acme-sh_zerossl.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-desk.webp" alt="Featured image of post 使用acme.sh申请通配ssl证书" />&lt;p>从今年3-4月起，国内主流的域名平台都开始把原来一年期的免费证书调整成三个月（参见：&lt;a class="link" href="https://help.aliyun.com/zh/ssl-certificate/user-guide/upgrade-a-free-certificate-upgrade-a-free-certificate" target="_blank" rel="noopener"
 >免费版SSL证书升级指南&lt;/a>），但是阿里另外给了个解决方案，单域名一年缴68元可以获得原来一样的一年证书。&lt;/p>
 &lt;blockquote>
 &lt;p>尊敬的阿里云用户：
@@ -41,10 +41,10 @@ export DP_Key=&amp;ldquo;QWERTYUIOPASADFGHJKL&amp;rdquo;
 acme.sh &amp;ndash;register-account -m &lt;a class="link" href="mailto:your@zerosslaccount.com" >your@zerosslaccount.com&lt;/a> &amp;ndash;server zerossl
 这里会生成一个&lt;code>ACCOUNT_THUMBPRINT&lt;/code>，一般用不到，可以忽略。
 到此就可以进行证书申请操作了：
-比如我要申请的证书域名是&lt;code>*.tama.guru&lt;/code>，那么需要执行：
-acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.tama.guru -d tama.guru
+比如我要申请的证书域名是&lt;code>*.shiroko.one&lt;/code>，那么需要执行：
+acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.shiroko.one -d tama.guru
 如果执行过程中报错可以执行：
-acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.tama.guru -d tama.guru &amp;ndash;debug
+acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.shiroko.one -d tama.guru &amp;ndash;debug
 来检查是什么步骤报错。
 如果没有任何错误，目录结构应该如下：&lt;/p>
 &lt;pre>&lt;code>-********- 8 root root 187 May 20 17:17 .
@@ -58,9 +58,9 @@ acme.sh &amp;ndash;dns dns_dp &amp;ndash;issue -d *.tama.guru -d tama.guru &amp;
 -********- 1 root root 221 May 20 17:17 fetch.sh
 -********- 1 root root 393 May 20 16:56 http.header
 -********- 2 root root 4096 May 20 16:29 notify
--********- 2 root root 162 May 20 16:56 '*.tama.guru_ecc'
+-********- 2 root root 162 May 20 16:56 '*.shiroko.one_ecc'
 &lt;/code>&lt;/pre>
-&lt;p>我们的证书就保存在&lt;code>'*.tama.guru_ecc'&lt;/code>内，配置&lt;code>*.tama.guru.key&lt;/code>和&lt;code>fullchain.cer&lt;/code>到nginx/apache上即可。&lt;/p>
+&lt;p>我们的证书就保存在&lt;code>'*.shiroko.one_ecc'&lt;/code>内，配置&lt;code>*.shiroko.one.key&lt;/code>和&lt;code>fullchain.cer&lt;/code>到nginx/apache上即可。&lt;/p>
 &lt;h3 id="自动化">自动化
 &lt;/h3>&lt;p>根据上面的步骤基本上就知道自动化脚本怎么写了:
 # nano /root/.acme.sh/autocert.sh&lt;/p>
@@ -69,7 +69,7 @@ cd /root/.acme.sh #根据acme安装路径选择
 export DP_Id=&amp;quot;XXXXXX&amp;quot;
 export DP_Key=&amp;quot;QWERTYUIOPASADFGHJKL&amp;quot;
 #./acme.sh --register-account -m your@zerosslaccount.com --server zerossl
-./acme.sh --dns dns_dp --issue -d *.tama.guru -d tama.guru
+./acme.sh --dns dns_dp --issue -d *.shiroko.one -d tama.guru
 &lt;/code>&lt;/pre>
 &lt;p>然后添加到crontab:
 0 23 1 * * sh nano /root/.acme.sh/autocert.sh #每月1号的23点执行以上脚本

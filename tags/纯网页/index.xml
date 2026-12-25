@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>纯网页 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E7%BA%AF%E7%BD%91%E9%A1%B5.html</link><description>Recent content in 纯网页 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 09:22:45 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E7%BA%AF%E7%BD%91%E9%A1%B5/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的日记本 上线了</title><link>https://blog.shiroko.one/record/dairy.html</link><pubDate>Mon, 30 Dec 2024 22:29:00 +0800</pubDate><guid>https://blog.shiroko.one/record/dairy.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 狼的日记本 上线了" />&lt;p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>纯网页 on 狼的公告板 ver.Hugo</title><link>https://blog.shiroko.one/tags/%E7%BA%AF%E7%BD%91%E9%A1%B5.html</link><description>Recent content in 纯网页 on 狼的公告板 ver.Hugo</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>tamakyi</copyright><lastBuildDate>Fri, 25 Dec 2026 10:33:48 +0000</lastBuildDate><atom:link href="https://blog.shiroko.one/tags/%E7%BA%AF%E7%BD%91%E9%A1%B5/index.xml" rel="self" type="application/rss+xml"/><item><title>狼的日记本 上线了</title><link>https://blog.shiroko.one/record/dairy.html</link><pubDate>Mon, 30 Dec 2024 22:29:00 +0800</pubDate><guid>https://blog.shiroko.one/record/dairy.html</guid><description>&lt;img src="https://blog.shiroko.one/img/post-covers/cover-bike.webp" alt="Featured image of post 狼的日记本 上线了" />&lt;p>
 &lt;div class="post-img-view">
 &lt;a data-fancybox="gallery" href="https://r2.337845818.best/oss-to-r2/2024/12/30/6772ae9f88f02.png">
 &lt;img src="https://r2.337845818.best/oss-to-r2/2024/12/30/6772ae9f88f02.png" alt="主界面" />
@@ -8,7 +8,7 @@
 loading="lazy"
 alt="主界面"
 >
-是的，又搭怪东西了，这次上线的是&lt;a class="link" href="https://diary.tama.guru/diary" target="_blank" rel="noopener"
+是的，又搭怪东西了，这次上线的是&lt;a class="link" href="https://diary.shiroko.one/diary" target="_blank" rel="noopener"
 >日记&lt;/a>。
 搭这玩意完全是因为昨晚上准备睡觉前突发奇想，我要不要记一下每天的生活和杂事，省得哪天突然会忘记什么重要的事情。但是日记这东西属于是比较隐私的东西，肯定不能直接往博客里扔，一是时间一长不打理后台会变得乱糟糟的，另一方面我不可能每次都要给文章上密码，就为了写几个字，那样太费劲了。我也曾想过去应用商店找一些APP，但很多都只提供云端备份服务，没办法本地导出，这意味着我需要注册一个账号，提供邮箱甚至手机号等信息，然后还要把我那些屁话上传，反正我是有点精神洁癖，不希望我比较隐私的数据不被自己管控。当然，最重要的一点是&lt;del>鸿蒙Next用户没那么多选择&lt;/del>。所以，我的需求就成了：&lt;/p>
 &lt;ul>
